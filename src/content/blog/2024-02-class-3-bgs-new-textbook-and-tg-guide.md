@@ -1,0 +1,65 @@
+---
+image: "./2024-02-class-3-bgs-new-textbook-and-tg-guide.webp"
+title: "Class 3 BGS Guide & Textbook (৩য় শ্রেণির বাংলাদেশ ও বিশ্বপরিচয় নতুন গাইড ও পাঠ্যবই পিডিএফ) 2026 PDF"
+description: "২০২৬ শিক্ষাবর্ষের জন্য তৃতীয় শ্রেণির বাংলাদেশ ও বিশ্বপরিচয় গাইড ও পাঠ্যবই পিডিএফ ডাউনলোড করুন। Abswer.com থেকে সব অধ্যায়ের সৃজনশীল সমাধান ও নোট সংগ্রহ"
+pubDate: 2025-01-02T12:16:00.014Z
+tags: ["Class 3"]
+slug: "/2024/02/class-3-bgs-new-textbook-and-tg-guide"
+---
+## Class Three Bangladesh and Global Studies New Textbook and TG Guide 2026 PDF - তৃতীয় শ্রেণির বাংলাদেশ ও বিশ্বপরিচয় নতুন পাঠ্যবই ও গাইড বই ২০২৬ পিডিএফ
+
+সুপ্রিয় শিক্ষার্থী বন্ধুরা, Abswer.com-এ আপনাদের স্বাগতম! তৃতীয় শ্রেণির শিক্ষাজীবনে 'বাংলাদেশ ও বিশ্বপরিচয়' বিষয়টি শিশুদের মনে দেশপ্রেম, নৈতিকতা এবং সামাজিক দায়িত্ববোধ জাগ্রত করতে সাহায্য করে। ২০২৬ শিক্ষাবর্ষের নতুন কারিকুলাম অনুযায়ী এই বইটিতে আমাদের পরিবেশ, জাতির পিতা, ইতিহাস ও সংস্কৃতি সম্পর্কে চমৎকার সব তথ্য ও ছবি অন্তর্ভুক্ত করা হয়েছে।
+
+শিক্ষার্থীদের সুবিধার্থে এবং পরীক্ষায় ভালো ফলাফলের লক্ষ্যে আমরা এই বইয়ের প্রতিটি অধ্যায়ের নির্ভুল গাইড ও পাঠ্যবইয়ের পিডিএফ সংস্করণ নিয়ে এসেছি। Abswer.com সব সময় আপনাদের পাশে আছে সেরা শিক্ষা উপকরণ নিয়ে। আমাদের এই পোস্টে আপনারা বাংলা এবং ইংরেজি উভয় ভার্সনের জন্য আলাদা আলাদা পিডিএফ ফাইল পাবেন, যা খুব সহজেই ডাউনলোড করে অনুশীলন করতে পারবেন।
+
+<center><img alt="Class 3 BGS Guide &amp; Textbook (৩য় শ্রেণির বাংলাদেশ ও বিশ্বপরিচয় নতুন গাইড ও পাঠ্যবই পিডিএফ) 2026 PDF" border="0" width="400" data-original-height="1024" data-original-width="1536" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrbe1BwzJIJHurlPdIqbGRjP2NjprLe5Stc_f1CE8fS4hKPIeYz1k0xKAW90RdM5r2SEPWH6fq0vfQaC5R7J5GV795vZZYyi3E85WRPNY0naK5Mo5jO-QfRWm3hOF4y_xAjRF6FpiEEqxCfTeP9gdp8V3YGVwafBHtH-RO-ZF6fI5tM34hlWk6lntelfc/s400/Class%203%20BGS%20Guide%20&amp;%20Textbook%202026%20PDF.webp"></center>
+
+৩য় শ্রেণির শিক্ষার্থীদের জন্য
+
+নতুন ক্লাস, নতুন পড়াশোনা! আমাদের সাথে যুক্ত হয়ে গাইড ও নোটগুলো সংগ্রহ করে নাও।
+
+[৩য় শ্রেণির WhatsApp স্টাডি গ্রুপ](https://chat.whatsapp.com/Hjk69XfOme40KPnjj08gAL) [৩য় শ্রেণির গাইড বই অ্যাপ](https://play.google.com/store/apps/details?id=com.abswer.class3allguide)
+
+### কীভাবে PDF ডাউনলোড করবেন?
+
+**পাঠ্যবই/গাইডবই কীভাবে ডাউনলোড করবো?**  
+৩য় শ্রেণির বাংলাদেশ ও বিশ্বপরিচয় বিষয়ের যে অধ্যায়ে ক্লিক করবেন সেটার পিডিএফ ওপেন হবে, অতপর ⋮ মেনু থেকে ডাউনলোড করতে পারবেন। (The PDF of the chapter you click on for Class 3 Bangladesh and Global Studies guide will open, then you can download it from the ⋮ menu.)
+
+### ৩য় শ্রেণির বাংলাদেশ ও বিশ্বপরিচয় গাইড (বাংলা ভার্সন)
+
+নিচে ২০২৬ সালের সিলেবাস অনুযায়ী বাংলা ভার্সনের অধ্যায়ভিত্তিক পিডিএফ ফাইল দেওয়া হলো:
+
+<table><thead><tr><th style="text-align:center; width:12%">ক্র.</th><th style="text-align:center; width:70%">৩য় শ্রেণির বাংলাদেশ ও বিশ্বপরিচয় গাইড অধ্যায়ের নাম (বাংলা ভার্সন)</th><th style="text-align:center; width:18%">পিডিএফ</th></tr></thead><tbody><tr><td colspan="3" style="text-align:center;background:#e8f0fe;"><b>অধ্যায় বা বিষয়ের নামের ডানে পিডিএফ আইকনে ক্লিক করলে ঐ অংশের পিডিএফ দেখা যাবে</b></td></tr><tr><td style="text-align:center">১</td><td><b>১ম অধ্যায়:</b> আমাদের পরিবেশ</td><td style="text-align:center"><a href="https://drive.google.com/file/d/1mt3rkh0EfVqUPFxF2P2OSpsc6kSnmXAU/view?usp=drive_link"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">২</td><td><b>২য় অধ্যায়:</b> আমরা সবাই মানুষ</td><td style="text-align:center"><a href="https://drive.google.com/file/d/1QucPgLyLn8k0IEugUbyHf4wry8wGCI5G/view?usp=drive_link"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">৩</td><td><b>৩য় অধ্যায়:</b> আমাদের ইতিহাস</td><td style="text-align:center"><a href="https://drive.google.com/file/d/1eEnvmfyEzLPZWq631GV0W1d-ikj7_yiO/view?usp=drive_link"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">৪</td><td><b>৪র্থ অধ্যায়:</b> আমাদের সংস্কৃতি</td><td style="text-align:center"><a href="https://drive.google.com/file/d/1ERfUq7JraarIRNsNezfPQ01DS2W9XZ8C/view?usp=drive_link"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">৫</td><td><b>৫ম অধ্যায়:</b> মহাদেশ ও মহাসাগর</td><td style="text-align:center"><a href="https://drive.google.com/file/d/1sXg_IUSsPLlubWLCRmruKwEpM9QrLtgS/view?usp=drive_link"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">৬</td><td><b>৬ষ্ঠ অধ্যায়:</b> পরিবার ও বিদ্যালয়ে শিশুর ভূমিকা</td><td style="text-align:center"><a href="https://drive.google.com/file/d/1tEn1UoplpENNRBXZVGbXe-vSAurzaGMy/view?usp=drive_link"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">৭</td><td><b>৭ম অধ্যায়:</b> শিশু অধিকার ও নিরাপত্তা</td><td style="text-align:center"><a href="https://drive.google.com/file/d/1DZIvT1mwR1rSKnHzX0rmytJ0xQZMhoPI/view?usp=drive_link"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">৮</td><td><b>৮ম অধ্যায়:</b> নৈতিক ও মানবিক গুণ</td><td style="text-align:center"><a href="https://drive.google.com/file/d/15jZIrLIZVx_se5spK7J6bn0q4xRfg38J/view?usp=drive_link"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">৯</td><td><b>৯ম অধ্যায়:</b> আমাদের দেশ</td><td style="text-align:center"><a href="https://drive.google.com/file/d/10sTzXzkwQIaqTVDFSlNv_nQX7wc1dH0S/view?usp=drive_link"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">১০</td><td><b>১০ম অধ্যায়:</b> বিভিন্ন পেশা</td><td style="text-align:center"><a href="https://drive.google.com/file/d/1xnE_y3ibKg7OJqsEcA1vCNKiyqTccOam/view?usp=drive_link"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">১১</td><td><b>১১শ অধ্যায়:</b> টাকার ব্যবহার</td><td style="text-align:center"><a href="https://drive.google.com/file/d/1XehHD2qwkNfFqJ2E2O0shLtYUyuB9kMq/view?usp=drive_link"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">১২</td><td><b>১২শ অধ্যায়:</b> জরুরি পরিস্থিতি মোকাবিলা ও শব্দভাণ্ডার</td><td style="text-align:center"><a href="https://drive.google.com/file/d/1YnxbqHObu-nDTFJnqf8jlf0OrdbhC2QN/view?usp=drive_link"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">১৩</td><td><b>মডেল টেস্ট:</b> লিখিত পরীক্ষা ও উত্তরমালা</td><td style="text-align:center"><a href="https://drive.google.com/file/d/17snEWWIbsRjl1o7zGPdDWiQFcz1PIk4W/view?usp=drive_link"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr></tbody></table>
+
+  
+  
+
+### Class 3 BGS Guide 2026 (English Version)
+
+For English version students, here are the chapter-wise PDF solutions and guides for the 2026 academic year:
+
+<table><thead><tr><th style="text-align:center; width:12%">SL.</th><th style="text-align:center; width:70%">Class 3 BGS Guide Chapter Title (English Version)</th><th style="text-align:center; width:18%">PDF</th></tr></thead><tbody><tr><td style="text-align:center">1</td><td>Chapter-01: Our Environment</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1K0efpM9mFKLKakiqYgrn-3oGxmr8TZgk&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">2</td><td>Chapter-02: We All Are Human</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1btytG_QZo4PyLa0GqLFmqQjADNbu082L&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">3</td><td>Chapter-03: Our Father of the Nation</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1pX9gkzzKNoqSH2mVxeLZURpLu3vuScan&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">4</td><td>Chapter-04: Our History</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1NhDrE45twGvapvgnQ4gFNCxpr3fYouxQ&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">5</td><td>Chapter-05: Our Culture</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1n-xq3rcPutjSDED_hQDIwO40rKcLdEEL&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">6</td><td>Chapter-06: Continents and Oceans</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1zZx5fgqfn-rJki97C8BJm3hij_5fD0uW&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">7</td><td>Chapter-07: Child's Role at Family and School</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1NmxFmmbpjpy29f_zrgVGG6u3h6uRY1CR&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">8</td><td>Chapter-08: Child Rights and Safety</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1-fWxzvNKECiHt73M-__xn4N8PeZDDt6I&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">9</td><td>Chapter-09: Moral and Human Qualities</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1sj_fUeReFskQsEsRvivDb0U-rK7CkaUa&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">10</td><td>Chapter-10: Our Country</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1xyTK3YaXD_1OOObfWtEZlGpZPK2Dn0ah&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">11</td><td>Chapter-11: Different Occupations</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1RYAIneNWq7WxWz2nmkt7s3hacb9KExfY&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">12</td><td>Chapter-12: Use of Money</td><td style="text-align:center"><a href="https://drive.google.com/open?id=16QWDp_DkwJecM9rsSJBt_MT0Zk-sBBlQ&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">13</td><td>Chapter-13: Addressing Emergency Situations</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1TS62Vm5Ku6u66ve5_gSEjMFpmfcm9NFn&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">14</td><td>Chapter-14: Model Tests</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1frKrb-cci3S_XU5WgEnS-txS9NZDvq1i&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr></tbody></table>
+
+  
+
+বাংলাদেশ ও বিশ্বপরিচয় বিষয়টি আমাদের দেশপ্রেম ও নাগরিক সচেতনতা বৃদ্ধিতে গুরুত্বপূর্ণ ভূমিকা পালন করে। আশা করি, আমাদের দেওয়া এই গাইড ও পাঠ্যবইগুলো আপনাদের পড়াশোনায় নতুন মাত্রা যোগ করবে। Abswer.com সবসময় আপনাদের পাশে আছে, যাতে আপনারা ঘরে বসেই সেরা শিক্ষা উপকরণ বিনামূল্যে পেতে পারেন।
+
+### উপসংহার (Conclusion)
+
+আশা করি, Abswer.com-এর এই পোস্টটি তৃতীয় শ্রেণির শিক্ষার্থীদের জন্য ২০২৬ শিক্ষাবর্ষে বাংলাদেশ ও বিশ্বপরিচয় বিষয়ে ভালো ফলাফল করতে সহায়ক হবে। নিয়মিত অনুশীলন এবং অধ্যায়ভিত্তিক প্রস্তুতির মাধ্যমে আপনারা পরীক্ষায় ভালো করবেন এবং একজন সুনাগরিক হিসেবে গড়ে উঠবেন। যদি অন্য কোনো বিষয়ের গাইড প্রয়োজন হয়, তবে নির্দ্বিধায় কমেন্ট করে জানান। নিয়মিত আপডেটের জন্য আমাদের সাইটটি বুকমার্ক করে রাখুন। সবার জন্য শুভকামনা।
+
+### প্রায়শই জিজ্ঞাসিত প্রশ্নাবলী (FAQ)
+
+**১. এই পিডিএফগুলো কি ২০২৬ সালের নতুন সিলেবাস অনুযায়ী?**  
+হ্যাঁ, জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (NCTB) কর্তৃক প্রণীত ২০২৬ সালের সর্বশেষ সিলেবাস অনুযায়ী এই গাইডগুলো আপডেট করা হয়েছে।
+
+**২. বাংলা ও ইংরেজি ভার্সনের জন্য কি আলাদা ফাইল আছে?**  
+জি, আমরা শিক্ষার্থীদের সুবিধার জন্য বাংলা এবং ইংরেজি উভয় ভার্সনের জন্য আলাদা আলাদা টেবিল ও ডাউনলোড লিংক প্রদান করেছি।
+
+**৩. ফাইলগুলো ডাউনলোড করতে কি কোনো ফি দিতে হবে?**  
+না, Abswer.com-এর সকল স্টাডি মেটেরিয়াল এবং গাইড সম্পূর্ণ বিনামূল্যে ডাউনলোড করা যায়।
+
+**৪. আমি কি এই গাইডগুলো অফলাইনে পড়তে পারব?**  
+অবশ্যই। পিডিএফগুলো ডাউনলোড করে নিলে আপনি ইন্টারনেট ছাড়াই যেকোনো সময় স্মার্টফোন বা কম্পিউটারে পড়তে পারবেন।
+
+Abswer.com এর সাথেই থাকুন এবং নিয়মিত ভিজিট করুন। এই পোস্টটি আপনার বন্ধুদের সাথে শেয়ার করে তাদেরও পড়াশোনায় সাহায্য করুন। ধন্যবাদ!

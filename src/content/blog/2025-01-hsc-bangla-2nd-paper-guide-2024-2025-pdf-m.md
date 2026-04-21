@@ -1,0 +1,61 @@
+---
+image: "./2025-01-hsc-bangla-2nd-paper-guide-2024-2025-pdf.png"
+title: "HSC Bangla 2nd Paper Guide (এইচএসসি বাংলা ২য় পত্র-বাংলা ব্যাকরণ ও নির্মিতি গাইড পিডিএফ) 2024-2025 PDF"
+description: "উচ্চমাধ্যমিক বাংলা ২য় পত্র গাইড,আলিম বাংলা ২য় পত্র গাইড,বিএমটি বাংলা ২য় পত্র গাইড,HSC Bangla 2nd Paper Guide PDF,এইচএসসি বাংলা ব্যাকরণ ও নির্মিতি"
+pubDate: 2025-01-29T03:22:00.003Z
+tags: ["HSC Science", "HSC Humanities", "HSC Business", "HSC English Version"]
+slug: "/2025/01/hsc-bangla-2nd-paper-guide-2024-2025-pdf"
+---
+<center><div hidden="" aria-hidden="true"><img alt="HSC Bangla 2nd Paper Guide (এইচএসসি বাংলা ২য় পত্র-বাংলা ব্যাকরণ ও নির্মিতি গাইড পিডিএফ) 2024-2025 PDF" border="0" data-original-height="720" data-original-width="1280" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgV9n9EYI6M0rbMVAbgk-oUen-i7BLa5cKDxbA5AAMmL3Zn4GLdWK7-Wq6GsPeCtZGU43iNFiA6EGY2hy2k-AbWAahsYGFenqJQIhB1XEGcWjcOLfpP5S0rqYMWDeUkFsu6kVat1u2s-Dkhz3Kkao5C9XSNjqTTOnzmTfRQHb4fvUkeQW45A1PiLS7tVJc/s1600/HSC%20Bangla%202nd%20Paper%20Guidebook.png"></div><h2 class="bhead">উচ্চমাধ্যমিক/আলিম বাংলা ২য় পত্র/বাংলা ব্যাকরণ ও নির্মিতি (২০২৪-২০২৫ শিক্ষাবর্ষ বাংলা-ইংরেজি ভার্সন এবং ভোকেশনাল বিএমটি সিলেবাস অনুযায়ী) গাইড/সহায়িকা বই</h2></center>
+
+### উচ্চমাধ্যমিক/আলিম বাংলা ২য় পত্র/বাংলা ব্যাকরণ ও নির্মিতি বইটির বৈশিষ্ট্য:
+
+*   NCTB প্রদত্ত সর্বশেষ পাঠ্যসূচি, প্রশ্ন কাঠামো ও মানবণ্টনের আলোকে রচিত।
+*   ব্যাকরণের প্রতিটি অধ্যায়ে রয়েছে সমৃদ্ধ প্র্যাকটিস অংশ। প্রতিটি বিষয়বস্তুর বিস্তারিত নিয়ম-কানুন উদাহরণসহ দেওয়া হয়েছে।
+*   প্রমিত বাংলা উচ্চারণের অডিও লিংক সংযোজন। এছাড়া ব্যাকরণ ও নির্মিতির প্রতিটি বিষয়বস্তুর জন্য রয়েছে অডিও লিংক।
+*   নির্মিতির প্রতিটি বিষয়বস্তুর রচনাশৈলী সম্পর্কে ধারণা দেওয়ার পাশাপাশি উত্তর লেখার সহজ কৌশল দেওয়া হয়েছে। এছাড়া অনুশীলনের জন্য রয়েছে আনসিন বিষয়ের ওপর পর্যাপ্ত প্রশ্নোত্তর।
+*   নির্মিতি পাঠ্যসূচিতে যুক্ত দিনলিপি, অভিজ্ঞতা বর্ণন, বৈদ্যুতিন চিঠি, খুদেবার্তা, সংলাপ, সারসংক্ষেপ, খুদেগল্প ইত্যাদি সঠিক কাঠামো অনুযায়ী নির্দিষ্ট কলেবরে লেখা হয়েছে।
+*   নির্মিতির প্রতিটি অধ্যায়ে কোভিড-১৯সহ দেশে-বিদেশে ঘটে যাওয়া অতি সাম্প্রতিক ঘটনার ওপর প্রশ্নোত্তর অর্ন্তভুক্ত হয়েছে।
+*   ব্যাকরণ ও নির্মিতির প্রতিটি অংশে শীর্ষস্থানীয় কলেজের নির্বাচনি পরীক্ষা ও বিগত ১০ বছরের বোর্ড পরীক্ষার প্রশ্নোত্তর সংযোজিত হয়েছে।
+
+### বইয়ের পরিচিতি
+
+*   **বইয়ের নাম:** উচ্চমাধ্যমিক/আলিম বাংলা ২য় পত্র গাইড
+*   **সিলেবাস:** ২০২৪-২০২৫ শিক্ষাবর্ষ (বাংলা-ইংরেজি ভার্সন ও ভোকেশনাল বিএমটি)
+*   **বিষয়:** বাংলা ব্যাকরণ ও নির্মিতি
+*   **ফরম্যাট:** PDF (ডাউনলোডযোগ্য)
+*   **প্রকাশনা:** Abswer.com
+
+### বইটিতে যা পাবেন
+
+**ব্যাকরণের সম্পূর্ণ গাইড**
+
+*   বাংলা ভাষার উৎপত্তি ও বিকাশ
+*   শব্দ, বর্ণ, ধ্বনি, সন্ধি, সমাস
+*   পদ ও বাক্য গঠন
+*   ক্রিয়া, বিশেষণ, সর্বনাম, অব্যয়
+*   বাক্যরূপান্তর (সরল, জটিল, যৌগিক বাক্য)
+*   বাক্যের শ্রেণিবিন্যাস ও বিশ্লেষণ
+
+**নির্মিতি ও রচনা অংশ**
+
+*   নির্দেশিত রচনা ও অনুচ্ছেদ
+*   চিঠি, দরখাস্ত, প্রতিবেদন রচনা
+*   সংবাদ প্রতিবেদন ও বিজ্ঞাপন লেখার কৌশল
+*   প্রবন্ধ ও সংক্ষিপ্তসার লেখার নিয়ম
+
+**পরীক্ষার জন্য বিশেষ সহায়তা**
+
+*   বোর্ড পরীক্ষায় বেশি আসা প্রশ্নসমূহ
+*   বহুনির্বাচনী (MCQ) ও লিখিত প্রশ্ন সমাধান
+*   সৃজনশীল প্রশ্ন ও নমুনা উত্তর
+*   সময়ের সেরা প্রস্তুতির কৌশল
+
+<table><tbody><tr><th style="text-align: center; width: 12%;">ক্র.</th><th style="text-align: center; width: 70%;">এইচএসসি বাংলা ২য় পত্র সহায়িকা বিষয়ের নাম</th><th style="text-align: center; width: 18%;">পিডিএফ</th></tr></tbody><tbody><tr><td colspan="3" style="background: rgb(232, 240, 254); text-align: center;"><b><span style="color:#D2042D;">বাংলা ২য় পত্র/ বাংলা ব্যাকরণ ও নির্মিতি</span> NCTB সিলেবাসের সহায়িকা পিডিএফ</b></td></tr><tr><td style="text-align: center;">০১</td><td><b>প্রশ্ন-১: বাংলা উচ্চারণের নিয়ম</b></td><td style="text-align: center;"><a href="https://drive.google.com/open?id=13-NXHi4bDJN9hrFbomfcvBiZZps8f_0L&amp;usp=drive_copy"><i class="fa fa-file-pdf-o" style="color: var(--linkC); font-size: 36px;"></i></a></td></tr><tr><td style="text-align: center;">০২</td><td><b>প্রশ্ন-২: বাংলা বানানের নিয়ম</b></td><td style="text-align: center;"><a href="https://drive.google.com/open?id=13KdeiuWu6ZysQR1yNRNf1LtJ2waCTdHt&amp;usp=drive_copy"><i class="fa fa-file-pdf-o" style="color: var(--linkC); font-size: 36px;"></i></a></td></tr><tr><td style="text-align: center;">০৩</td><td><b>প্রশ্ন-৩: ব্যাকরণিক শব্দশ্রেণি</b></td><td style="text-align: center;"><a href="https://drive.google.com/open?id=1304Sw_XxAYq5J9A5k8zjNmKGZWiNMWBx&amp;usp=drive_copy"><i class="fa fa-file-pdf-o" style="color: var(--linkC); font-size: 36px;"></i></a></td></tr><tr><td style="text-align: center;">০৪</td><td><b>প্রশ্ন-৪: উপসর্গ, প্রত্যয়, সমাস</b></td><td style="text-align: center;"><a href="https://drive.google.com/open?id=13C_cBQOopukUF4JHAgak5pUzA03CgO8K&amp;usp=drive_copy"><i class="fa fa-file-pdf-o" style="color: var(--linkC); font-size: 36px;"></i></a></td></tr><tr><td style="text-align: center;">০৫</td><td><b>প্রশ্ন-৫: বাক্যতত্ত্ব</b></td><td style="text-align: center;"><a href="https://drive.google.com/open?id=13azG7OBzs6POuGH0duuOk435QRMSFdeZ&amp;usp=drive_copy"><i class="fa fa-file-pdf-o" style="color: var(--linkC); font-size: 36px;"></i></a></td></tr><tr><td style="text-align: center;">০৬</td><td><b>প্রশ্ন-৬: বাংলা ভাষার অপপ্রয়োগ ও শুদ্ধ প্রয়োগ</b></td><td style="text-align: center;"><a href="https://drive.google.com/open?id=13MBEub4H4mwGPbq1A6o5UUhM8CbNrSwV&amp;usp=drive_copy"><i class="fa fa-file-pdf-o" style="color: var(--linkC); font-size: 36px;"></i></a></td></tr><tr><td style="text-align: center;">০৭</td><td><b>প্রশ্ন-৭: পারিভাষিক শব্দ/অনুবাদ</b></td><td style="text-align: center;"><a href="https://drive.google.com/open?id=13R4v5o1BAeZeOXk9GPjTrh-j_xx0aPvI&amp;usp=drive_copy"><i class="fa fa-file-pdf-o" style="color: var(--linkC); font-size: 36px;"></i></a></td></tr><tr><td style="text-align: center;">০৮</td><td><b>প্রশ্ন-৮: দিনলিপি লিখন/ অভিজ্ঞতা বর্ণন এবং ভাষণ/ প্রতিবেদন</b></td><td style="text-align: center;"><a href="https://drive.google.com/open?id=13nxKsMUETDK-hf4cGpHx8GFcqvZlwHsn&amp;usp=drive_copy"><i class="fa fa-file-pdf-o" style="color: var(--linkC); font-size: 36px;"></i></a></td></tr><tr><td style="text-align: center;">০৯</td><td><b>প্রশ্ন-৯: বৈদ্যুতিন চিঠি/ খুদে বার্তা এবং পত্রলিখন/ আবেদনপত্র</b></td><td style="text-align: center;"><a href="https://drive.google.com/open?id=13HYoQYifXSZ2LZvIupu_i_fbwbgNBAxB&amp;usp=drive_copy"><i class="fa fa-file-pdf-o" style="color: var(--linkC); font-size: 36px;"></i></a></td></tr><tr><td style="text-align: center;">১০</td><td><b>প্রশ্ন-৯: পত্র লিখন</b></td><td style="text-align: center;"><a href="https://drive.google.com/open?id=13Jlpmcm1T8zyt6zDIVgXxhD-CcOtkIWH&amp;usp=drive_copy"><i class="fa fa-file-pdf-o" style="color: var(--linkC); font-size: 36px;"></i></a></td></tr><tr><td style="text-align: center;">১১</td><td><b>প্রশ্ন-৯: আবেদনপত্র লিখন</b></td><td style="text-align: center;"><a href="https://drive.google.com/open?id=13L5IfBpBNUxG7A3Hubb24iDQe9XEhRj2&amp;usp=drive_copy"><i class="fa fa-file-pdf-o" style="color: var(--linkC); font-size: 36px;"></i></a></td></tr><tr><td style="text-align: center;">১২</td><td><b>প্রশ্ন-১০: সারাংশ, সারমর্ম ও ভাবসম্প্রসারণ</b></td><td style="text-align: center;"><a href="https://drive.google.com/open?id=13xCGUTktxQCn3Z74xp9AFJYPAi_ahZy4&amp;usp=drive_copy"><i class="fa fa-file-pdf-o" style="color: var(--linkC); font-size: 36px;"></i></a></td></tr><tr><td style="text-align: center;">১৩</td><td><b>প্রশ্ন-১১: সংলাপ রচনা/ খুদেগল্প রচনা</b></td><td style="text-align: center;"><a href="https://drive.google.com/open?id=13fmK0XjPfKeUL6wWCyVxm6XZ1l_6tUdb&amp;usp=drive_copy"><i class="fa fa-file-pdf-o" style="color: var(--linkC); font-size: 36px;"></i></a></td></tr><tr><td style="text-align: center;">১৪</td><td><b>প্রশ্ন-১২: প্রবন্ধ-নিবন্ধ রচনা</b></td><td style="text-align: center;"><a href="https://drive.google.com/open?id=132qiGcw-hfJiDdrQDqKmCE4WV1RY6jn6&amp;usp=drive_copy"><i class="fa fa-file-pdf-o" style="color: var(--linkC); font-size: 36px;"></i></a></td></tr><tr><td colspan="3" style="background: rgb(232, 240, 254); text-align: center;"><b><span style="color:#D2042D;">বাংলা ২য় পত্র/ বাংলা ব্যাকরণ ও নির্মিতি</span> NCTB সিলেবাসের মডেলটেস্ট পিডিএফ</b></td></tr><tr><td style="text-align: center;">০১</td><td><b>প্রশ্ন-১: বাংলা উচ্চারণের নিয়ম</b></td><td style="text-align: center;"><a href="https://drive.google.com/open?id=12Ka4qr1GXK71o6j-tnOvb4dtSttwD5-H&amp;usp=drive_copy"><i class="fa fa-file-pdf-o" style="color: var(--linkC); font-size: 36px;"></i></a></td></tr><tr><td style="text-align: center;">০২</td><td><b>প্রশ্ন-২: বাংলা বানানের নিয়ম</b></td><td style="text-align: center;"><a href="https://drive.google.com/open?id=12g2F_XmhlWge7wlgjmdVffdtP_UF_8K8&amp;usp=drive_copy"><i class="fa fa-file-pdf-o" style="color: var(--linkC); font-size: 36px;"></i></a></td></tr><tr><td style="text-align: center;">০৩</td><td><b>প্রশ্ন-৩: ব্যাকরণিক শব্দশ্রেণি</b></td><td style="text-align: center;"><a href="https://drive.google.com/open?id=12IOibVHe-Ea2rC7cOlaCSNG0B6shpw3Y&amp;usp=drive_copy"><i class="fa fa-file-pdf-o" style="color: var(--linkC); font-size: 36px;"></i></a></td></tr><tr><td style="text-align: center;">০৪</td><td><b>প্রশ্ন-৪: উপসর্গ, প্রত্যয়, সমাস</b></td><td style="text-align: center;"><a href="https://drive.google.com/open?id=12OGzGciFnMgy76i5meDUElfppYPjwmsi&amp;usp=drive_copy"><i class="fa fa-file-pdf-o" style="color: var(--linkC); font-size: 36px;"></i></a></td></tr><tr><td style="text-align: center;">০৫</td><td><b>প্রশ্ন-৫: বাক্যতত্ত্ব</b></td><td style="text-align: center;"><a href="https://drive.google.com/open?id=12njfGWVZvdrND-Bc-IYFmNUF1zTXFkmS&amp;usp=drive_copy"><i class="fa fa-file-pdf-o" style="color: var(--linkC); font-size: 36px;"></i></a></td></tr><tr><td style="text-align: center;">০৬</td><td><b>প্রশ্ন-৬: বাংলা ভাষার অপপ্রয়োগ ও শুদ্ধ প্রয়োগ</b></td><td style="text-align: center;"><a href="https://drive.google.com/open?id=12r4gwYZ30pTDHny3xl_MrwQ8Pck-AWtp&amp;usp=drive_copy"><i class="fa fa-file-pdf-o" style="color: var(--linkC); font-size: 36px;"></i></a></td></tr><tr><td style="text-align: center;">০৭</td><td><b>প্রশ্ন-৭: পারিভাষিক শব্দ/অনুবাদ</b></td><td style="text-align: center;"><a href="https://drive.google.com/open?id=12I64URUkRjCKYxIgwYZpnPMTFFfb4kBh&amp;usp=drive_copy"><i class="fa fa-file-pdf-o" style="color: var(--linkC); font-size: 36px;"></i></a></td></tr><tr><td style="text-align: center;">০৮</td><td><b>প্রশ্ন-৮: দিনলিপি লিখন/ অভিজ্ঞতা বর্ণন এবং ভাষণ/ প্রতিবেদন</b></td><td style="text-align: center;"><a href="https://drive.google.com/open?id=12b-3pJC3yBGBdZEZrSJKGQrtS5zLTt99&amp;usp=drive_copy"><i class="fa fa-file-pdf-o" style="color: var(--linkC); font-size: 36px;"></i></a></td></tr><tr><td style="text-align: center;">০৯</td><td><b>প্রশ্ন-৯: বৈদ্যুতিন চিঠি/ খুদে বার্তা এবং পত্রলিখন/ আবেদনপত্র</b></td><td style="text-align: center;"><a href="https://drive.google.com/open?id=12VvvRXdhNaCNaf22S_7nWXl6FuiRX1To&amp;usp=drive_copy"><i class="fa fa-file-pdf-o" style="color: var(--linkC); font-size: 36px;"></i></a></td></tr><tr><td style="text-align: center;">১০</td><td><b>প্রশ্ন-১০: সারাংশ, সারমর্ম ও ভাবসম্প্রসারণ</b></td><td style="text-align: center;"><a href="https://drive.google.com/open?id=12jNqJFgQqhyYb5eO99MsCHpX-ST0E57n&amp;usp=drive_copy"><i class="fa fa-file-pdf-o" style="color: var(--linkC); font-size: 36px;"></i></a></td></tr><tr><td style="text-align: center;">১১</td><td><b>প্রশ্ন-১১: সংলাপ রচনা/ খুদেগল্প রচনা</b></td><td style="text-align: center;"><a href="https://drive.google.com/open?id=12nH8ibO4VQe1A1r7suecxvql7BMRazBo&amp;usp=drive_copy"><i class="fa fa-file-pdf-o" style="color: var(--linkC); font-size: 36px;"></i></a></td></tr><tr><td style="text-align: center;">১২</td><td><b>প্রশ্ন-১২: প্রবন্ধ-নিবন্ধ রচনা</b></td><td style="text-align: center;"><a href="https://drive.google.com/open?id=12p1ROI6vat1yids_0JbHSeqMd4fca3hX&amp;usp=drive_copy"><i class="fa fa-file-pdf-o" style="color: var(--linkC); font-size: 36px;"></i></a></td></tr></tbody></table>
+
+### কেন এই গাইডটি ব্যবহার করবেন?
+
+*   বোর্ড পরীক্ষার সিলেবাস অনুযায়ী সাজানো
+*   সহজ ভাষায় ব্যাকরণ ও নির্মিতির ব্যাখ্যা
+*   পরীক্ষায় ভালো নম্বর পাওয়ার সহায়ক
+*   শিক্ষক ও শিক্ষার্থীদের জন্য উপযোগী

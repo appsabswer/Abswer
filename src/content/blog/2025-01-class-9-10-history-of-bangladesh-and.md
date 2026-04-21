@@ -1,0 +1,45 @@
+---
+image: "./2025-01-class-9-10-history-of-bangladesh-and.png"
+title: "Class 9-10 History of Bangladesh and World Civilization Guide & Textbook (৯ম-১০ম শ্রেণির বাংলাদেশের ইতিহাস ও বিশ্বসভ্যতা গাইড) 2025 PDF"
+description: "SSC Class Nine-Ten History of Bangladesh New Textbook and TG Guide 2025 PDF,এসএসসি নবম-দশম শ্রেণির বাংলাদেশের ইতিহাস ও বিশ্বসভ্যতা নতুন পাঠ্যবই ও গাইড"
+pubDate: 2025-01-10T16:33:00.006Z
+tags: ["Class 9-10"]
+slug: "/2025/01/class-9-10-history-of-bangladesh-and"
+---
+<center><img alt="Class 9-10 History of Bangladesh and World Civilization Guide &amp; Textbook (৯ম-১০ম শ্রেণির বাংলাদেশের ইতিহাস ও বিশ্বসভ্যতা গাইড) 2025 PDF" border="0" data-original-height="720" data-original-width="1280" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjahLJxkQTGVR7DfZMNdm4_Kc7unVDd0_IlKhfdfRb9m0WK58jcj3q9ayZO4QZaoODpuXWw80GH3CGdD13KG4pLOwVUwlqsxLLgrahZF8c4jhbVJ_ZJU-J_27FhhxLC9Ol7_Qzyvz3BaVvQ_6zCf0V9ghP-VTiFgcpo9CdP9D2Sl_jR8BXlJryvYrCSDa4/s1600/SSC%20History%20Guide.png"><h2 class="bhead">SSC Class Nine-Ten History of Bangladesh and World Civilization New Textbook and TG Guide 2025 PDF - এসএসসি নবম-দশম শ্রেণির বাংলাদেশের ইতিহাস ও বিশ্বসভ্যতা নতুন পাঠ্যবই ও গাইড বই ২০২৫ পিডিএফ</h2></center>
+
+### বাংলাদেশের ইতিহাস ও বিশ্বসভ্যতা পাঠ্যবই - গাইড বই - শিক্ষক সহায়িকা পিডিএফ
+
+জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড কর্তৃক প্রণীত ২০২৫ শিক্ষাবর্ষ থেকে নবম-দশম শ্রেণির জন্য নির্ধারিত পাঠ্যপুস্তক বাংলাদেশের ইতিহাস ও বিশ্বসভ্যতা (Prescribed by the National Curriculum and Textbook Board As a textbook for Class Nine-Ten from the academic year 2025)
+
+**পাঠ্যবই/গাইডবই কীভাবে ডাউনলোড করবো?**  
+এসএসসি ৯ম-১০ম শ্রেণির বাংলাদেশের ইতিহাস ও বিশ্বসভ্যতা (সৃজনশীল ও বহুনির্বাচনী) বিষয়ের যে অধ্যায়ে ক্লিক করবেন সেটার পিডিএফ ওপেন হবে, অতপর ⋮ মেনু থেকে ডাউনলোড করতে পারবেন। (The PDF of the chapter you click on for SSC Class 9-10 History of Bangladesh and World Civilization guide will open, then you can download it from the ⋮ menu.)
+
+<table><tbody><tr><th style="text-align:center; width:12%">ক্র.</th><th style="text-align:center; width:70%">৯ম-১০ম শ্রেণির বাংলাদেশের ইতিহাস ও বিশ্বসভ্যতা বিষয়/অধ্যায়ের নাম</th><th style="text-align:center; width:18%">পিডিএফ</th></tr></tbody><tbody><tr><td colspan="3" style="text-align:center;background:#e8f0fe;"><b>বাংলাদেশের ইতিহাস ও বিশ্বসভ্যতা এর অধ্যায়ের নামের ডানে পিডিএফ আইকনে ক্লিক করলে ঐ অধ্যায়ের পিডিএফ দেখা যাবে</b></td></tr><tr><td style="text-align:center">১</td><td><b>১ম অধ্যায়:</b> ইতিহাস পরিচিতি (Introduction to History)</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1a33myssOzaQA7fwrld-nENmKFwlNuLuY&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">২</td><td><b>২য় অধ্যায়:</b> বিশ্বসভ্যতা (World Civilization)</td><td style="text-align:center"><a href="https://drive.google.com/open?id=12G_Wq32gDIHNzsSlZL8o1weDYRqNE5UQ&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">৩</td><td><b>৩য় অধ্যায়:</b> প্রাচীন বাংলার জনপদ (Janapadas of Ancient Bengal)</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1hU5Yr__c0l3pkuEQG4lIqDR6UkrRFYxf&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">৪</td><td><b>৪র্থ অধ্যায়:</b> প্রাচীন বাংলার রাজনৈতিক ইতিহাস (খ্রিষ্টপূর্বাব্দ ৩২৬-১২০৪ খ্রিষ্টাব্দ)</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1IkLQsc62_Mg2dTRQXlE7h2eSsM5ywked&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">৫</td><td><b>৫ম অধ্যায়:</b> প্রাচীন বাংলার সামাজিক, অর্থনৈতিক ও সাংস্কৃতিক ইতিহাস</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1VnvV42HjyBWyJjU8aufECLJoVu4Ql-wj&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">৬</td><td><b>৬ষ্ঠ অধ্যায়:</b> মধ্যযুগের বাংলার রাজনৈতিক ইতিহাস (১২০৪-১৭৫৭ খ্রিষ্টাব্দ)</td><td style="text-align:center"><a href="https://drive.google.com/open?id=146WFNq_D242-t1XdfMtJt6QCltES3NHW&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">৭</td><td><b>৭ম অধ্যায়:</b> মধ্যযুগের বাংলার সামাজিক, অর্থনৈতিক ও সাংস্কৃতিক ইতিহাস</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1fdZp5fuFmcnBgoB96bwIiTZFJAZpRRCJ&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">৮</td><td><b>৮ম অধ্যায়:</b> বাংলায় ইংরেজ শাসনের সূচনাপর্ব</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1mDOtbCOXVtQ9kAoS3IyezQpQWZ5qG15C&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">৯</td><td><b>৯ম অধ্যায়:</b> প্রতিরোধ, নবজাগরণ ও সংস্কার আন্দোলন</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1qPY-k-F7h9mS4Ggf9YmQMXFPo9f4-AJw&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">১০</td><td><b>১০ম অধ্যায়:</b> বাংলার স্বাধিকার আন্দোলন</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1aPjegTTyQBO1VmAf_yfktmWj8GgLxkYE&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">১১</td><td><b>১১শ অধ্যায়:</b> ভাষা আন্দোলন ও পরবর্তী ঘটনা</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1q9WnbiBz2MXMZp-hAzeYLZ0z8MVWlJzU&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">১২</td><td><b>১২শ অধ্যায়:</b> সামরিক শাসন ও স্বাধিকার আন্দোলন (১৯৫৮-১৯৬৯)</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1bWzUeVpj_hJAX4Rw_US6gQqaELD5KDPr&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">১৩</td><td><b>১৩শ অধ্যায়:</b> সত্তরের নির্বাচন এবং মুক্তিযুদ্ধ</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1wVapLIMdNLGhcHVuI3SSz-0o9reJQKE9&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">১৪</td><td><b>মডেল টেস্ট:</b> বাংলাদেশের ইতিহাস ও বিশ্বসভ্যতা</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1Esmkiq4jolSVkcPzaMCV-bDK1qVatkLi&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr></tbody></table>
+
+  
+
+* * *
+
+<table><tbody><tr><td colspan="3" style="text-align:center;background:#e8f0fe;"><b>৯ম-১০ম শ্রেণির বাংলাদেশের ইতিহাস ও বিশ্বসভ্যতা পাঠ্যপুস্তক/পাঠ সহায়িকা</b></td></tr><tr><td style="text-align:center">১</td><td>বাংলাদেশের ইতিহাস ও বিশ্বসভ্যতা <b>(স্কুলের পাঠ্যবই)</b></td><td style="text-align:center"><a href="https://drive.google.com/file/d/118hRgCsMBjoAxQ_vjTkoy7kPVE8DouH-/view"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">২</td><td>History of Bangladesh and World Civilization <b>(English Version Textbook)</b></td><td style="text-align:center"><a href="https://drive.google.com/file/d/11WJuVyR9EI04T_-3Fb7Y2hj0-JJqlTCO/view"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr></tbody></table>
+
+**Join Class 9-10 Studies Group!**  
+Class 9-10 (SSC) Textbook, TG Guide, Suggestions etc. PDF for Join WhatsApp Class 9-10 Studies Group - নবম-দশম শ্রেণির নতুন পাঠ্যবই, শিক্ষক সহায়িকা, গাইড বই, সাজেশন ইত্যাদি পিডিএফ পেতে হোয়াটস্‌এ্যাপে ৯ম-১০ম শ্রেণির স্টাডিজ গ্রুপে জয়েন করুন
+
+<center><div id="wrap"><a href="https://chat.whatsapp.com/GBe9OY4VRhKGvldDtipgqi" class="btn-slide2"><span class="circle2"><i class="fa fa-whatsapp"></i></span><span class="title2">Join Gorup</span> <span class="title-hover2">Click here</span></a></div></center>
+
+### বিষয়ের বিবরণ
+
+এসএসসি ৯ম-১০ম শ্রেণির শিক্ষার্থীদের জন্য বাংলাদেশের ইতিহাস ও বিশ্বসভ্যতা অত্যন্ত গুরুত্বপূর্ণ একটি বিষয়। এই সহায়িকায় রয়েছে সৃজনশীল প্রশ্ন ও বহুনির্বাচনী প্রশ্নের সঠিক সমাধান। শিক্ষার্থীরা যাতে সহজেই বিষয়বস্তুর গভীরতা বুঝতে পারে, তার জন্য প্রতিটি অধ্যায় অত্যন্ত সুন্দরভাবে সাজানো হয়েছে
+
+### এই সহায়িকার বৈশিষ্ট্য
+
+*   সকল অধ্যায়ের বিস্তারিত আলোচনা।
+*   সৃজনশীল প্রশ্নের ধাপে ধাপে সমাধান।
+*   বহুনির্বাচনী প্রশ্নের সহজ সমাধান।
+*   গুরুত্বপূর্ণ তথ্যের তালিকা।
+*   পরীক্ষার জন্য প্রস্তুতির দিকনির্দেশনা।
+
+### যাদের জন্য এই সহায়িকা উপযোগী
+
+এই সহায়িকা বিশেষভাবে এসএসসি ৯ম ও ১০ম শ্রেণির শিক্ষার্থীদের জন্য তৈরি করা হয়েছে। শিক্ষকগণও এই সহায়িকা ব্যবহার করে শিক্ষার্থীদের আরও কার্যকরভাবে শেখাতে পারবেন।

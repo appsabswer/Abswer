@@ -1,0 +1,9 @@
+---
+image: "./2022-04-urdu-ki-doosri-kitab-urdu-bangla.png"
+title: "সহজ উর্দূ কী দোছরী কিতাব (উর্দূ - বাংলা পিডিএফ) - Urdu Ki Doosri Kitab (Urdu - Bangla Pdf)"
+description: "সহজ উর্দূ কী দোছরী কিতাব (উর্দূ - বাংলা পিডিএফ), Urdu Ki Doosri Kitab (Urdu - Bangla Pdf)"
+pubDate: 2024-03-10T03:37:00.004Z
+tags: ["Taiseer Jamaat"]
+slug: "/2022/04/urdu-ki-doosri-kitab-urdu-bangla"
+---
+<center><img alt="সহজ উর্দূ কী দোছরী কিতাব (উর্দূ - বাংলা পিডিএফ) - Urdu Ki Doosri Kitab (Urdu - Bangla Pdf)" border="0" data-original-height="720" data-original-width="1280" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjAH1Kv1vQiqH7drNTHiWLfBIvSTXlfZBlG3cI6wAm8e0pSvfHnlRxjr3iW-8QNEOLDvpCan5OzImTvN6mG7xcvjZketDX6VREGAgw0Q_szF0hJtXHTxaNTSbu9t8UIDka9hveITQRPsvYFt173rAWtbRBHxmKhg0MEL-OjFjFxbw8pNfvq_bhmpZA5VEU/s1600/Urdu%20Ki%20Dosri%20Kitab%20Post%20Cover.png" title="সহজ উর্দূ কী দোছরী কিতাব (উর্দূ - বাংলা পিডিএফ) - Urdu Ki Doosri Kitab (Urdu - Bangla Pdf)"><h2 class="bhead">সহজ উর্দূ কী দোছরী কিতাব</h2><h4 class="ahead">সহজ উর্দূ কী দোছরী কিতাব (উর্দূ - বাংলা পিডিএফ) - Urdu Ki Doosri Kitab (Urdu - Bangla Pdf)</h4><div id="wrap"><a class="btn-slide" href="//drive.google.com/file/d/1tFoMcURqrFqYSrG8lHYJ0cn-3l9ZaqRE/view"><span class="circle"><i class="fa fa-book"></i></span><span class="title">Read</span> <span class="title-hover">Click here</span> </a><a class="btn-slide2" href="//drive.google.com/u/0/uc?id=1tFoMcURqrFqYSrG8lHYJ0cn-3l9ZaqRE&amp;export=download"><span class="circle2"><i class="fa fa-cloud-download"></i></span><span class="title2">Download</span> <span class="title-hover2">Click here</span></a></div><br><iframe height="600px" span="" src="https://drive.google.com/file/d/1tFoMcURqrFqYSrG8lHYJ0cn-3l9ZaqRE/preview?usp=sharing" width="100%"></iframe><div><hr></div></center>

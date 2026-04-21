@@ -1,0 +1,62 @@
+---
+image: "./2025-03-ntrca-school-level-2-preliminary.png"
+title: "NTRCA School Level-2 Preliminary Question Bank 2014-2024 (শিক্ষক নিবন্ধন স্কুল পর্যায়-২ ১০ম থেকে ১৮তম পর্যন্ত সমাধান ও ব্যাখ্যাসহ বিগত বছরের) Complete Guide PDF"
+description: "NTRCA School Level-2 Preliminary Question Bank 2014-2024, শিক্ষক নিবন্ধন স্কুল পর্যায়-২ ১০ম থেকে ১৮তম পর্যন্ত সমাধান ও ব্যাখ্যাসহ বিগত বছরের Complete"
+pubDate: 2025-03-06T11:14:00.008Z
+tags: ["NTRCA Exam", "Job Preparation"]
+slug: "/2025/03/ntrca-school-level-2-preliminary"
+---
+<center><img alt="NTRCA School Level-2 Preliminary Question Bank 2014-2024 (শিক্ষক নিবন্ধন স্কুল পর্যায়-২ ১০ম থেকে ১৮তম পর্যন্ত সমাধান ও ব্যাখ্যাসহ বিগত বছরের) Complete Guide PDF" border="0" data-original-height="720" data-original-width="1280" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEga1MjqqriGoIHLBSCtLpdP1Zcr5jFqdV0HHQOMalhVAWK5D3MPg5KFu07U5J8FqmgLnz9OP9-SWuyc-XcF1cqis2SAis-mZnhyz16489cILjPWXh7uI-yKmCc5p2AFUSCsHRTbpdSJkT-NM82Ap9HumVIl0xPRyy6YrCFisNvNGEBgfneBeFXChKsRkYA/s1600/NTRCA%20School-2%20Question%20Banks%20With%20Solutions%20and%20Explanation.png"><h2 class="bhead">NTRCA School Level-2 Preliminary Question Bank 2014-2024 (10th to 18th Previous Years) With Solutions and Explanation</h2></center>
+
+### শিক্ষক নিবন্ধন পরীক্ষার সম্পূর্ণ গাইড: ২০১৪-২০২৪ সালের সমাধানসহ প্রশ্নব্যাংক
+
+বাংলাদেশে শিক্ষক নিবন্ধন পরীক্ষা পাস করা শিক্ষকতার জন্য একটি গুরুত্বপূর্ণ যোগ্যতা। এটি বেসরকারি স্কুল, কলেজ, মাদ্রাসা ও কারিগরি শিক্ষাপ্রতিষ্ঠানে শিক্ষক হিসেবে নিয়োগ পাওয়ার জন্য বাধ্যতামূলক। পরীক্ষার্থীদের জন্য বিগত বছরের প্রশ্নপত্রের সমাধান ও ব্যাখ্যাসহ সংকলন অত্যন্ত কার্যকর হতে পারে, যা তাদের প্রস্তুতিকে সুসংগঠিত ও শক্তিশালী করবে।
+
+*   ১৮তম স্কুল-২/সমপর্যায় নিবন্ধন প্রিলিমিনারি টেস্ট-2023 (পরীক্ষার তারিখ: 15/03/2024)
+*   ১৭তম স্কুল-২/সমপর্যায় নিবন্ধন প্রিলিমিনারি টেস্ট-2022 (পরীক্ষার তারিখ: 30/12/2022)
+*   ১৬তম স্কুল-২/সমপর্যায় নিবন্ধন প্রিলিমিনারি টেস্ট-2020 (পরীক্ষার তারিখ: 30/08/2019)
+*   ১৫তম স্কুল-২/সমপর্যায় নিবন্ধন প্রিলিমিনারি টেস্ট-2019 (পরীক্ষার তারিখ: 19/04/2019)
+*   ১৪তম স্কুল-২/সমপর্যায় নিবন্ধন প্রিলিমিনারি টেস্ট-2017 (পরীক্ষার তারিখ: 25/08/2017)
+*   ১৩তম স্কুল-২/সমপর্যায় নিবন্ধন প্রিলিমিনারি টেস্ট-2016 (পরীক্ষার তারিখ: 12/06/2016)
+*   ১২তম স্কুল-২/সমপর্যায় নিবন্ধন প্রিলিমিনারি টেস্ট-2015 (পরীক্ষার তারিখ: 12/06/2015)
+*   ১১তম স্কুল-২/সমপর্যায় নিবন্ধন প্রিলিমিনারি টেস্ট-2014 (পরীক্ষার তারিখ: 12/12/2014)
+*   ১০ম স্কুল-২/সমপর্যায় নিবন্ধন প্রিলিমিনারি টেস্ট-2014 (পরীক্ষার তারিখ: 30/05/2014)
+
+### কেন বিগত বছরের প্রশ্নব্যাংক প্রয়োজন?
+
+*   পরীক্ষার কাঠামো বোঝা: বিগত বছরের প্রশ্ন বিশ্লেষণ করলে পরীক্ষার ধরণ, প্রশ্নের প্যাটার্ন ও গুরুত্বপূর্ণ টপিক সম্পর্কে ধারণা পাওয়া যায়।
+*   গুরুত্বপূর্ণ বিষয়বস্তু চিহ্নিত করা: কোন বিষয় থেকে বেশি প্রশ্ন আসে তা বুঝে সেগুলোতে অধিক মনোযোগ দেওয়া যায়।
+*   সম্ভাব্য প্রশ্ন অনুধাবন: পূর্ববর্তী প্রশ্নের বিশ্লেষণের মাধ্যমে ভবিষ্যতে আসতে পারে এমন প্রশ্ন অনুমান করা সহজ হয়।
+*   সময় ব্যবস্থাপনা উন্নয়ন: পরীক্ষায় সময়ের সঠিক ব্যবহার কীভাবে করতে হবে, তা অনুশীলনের মাধ্যমে বোঝা যায়।
+
+### প্রশ্নব্যাংকের বৈশিষ্ট্য
+
+*   ২০১৪-২০২৪ সালের সমস্ত প্রশ্ন সংকলন: বিগত বছরের শিক্ষক নিবন্ধন পরীক্ষার প্রশ্নগুলো একত্রে রাখা হয়েছে।
+*   পূর্ণাঙ্গ সমাধান ও ব্যাখ্যা: প্রতিটি প্রশ্নের বিস্তারিত ব্যাখ্যা ও সমাধান দেওয়া হয়েছে, যাতে পরীক্ষার্থীরা সহজে বুঝতে পারেন।
+*   বিষয়ভিত্তিক শ্রেণিবদ্ধ প্রশ্ন: বাংলা, ইংরেজি, গণিত, সাধারণ জ্ঞান ও পেডাগজি (শিক্ষা মনস্তত্ত্ব) আলাদা আলাদা ভাগে সাজানো হয়েছে।
+*   প্র্যাকটিস সেট ও মডেল টেস্ট: পরীক্ষার্থীদের অনুশীলনের জন্য অতিরিক্ত মডেল টেস্ট সংযুক্ত রয়েছে।
+*   আপডেট তথ্য সংযোজন: সাম্প্রতিক শিক্ষা নীতিমালা ও পরিবর্তিত সিলেবাস অনুযায়ী তথ্য অন্তর্ভুক্ত করা হয়েছে।
+
+### শিক্ষক নিবন্ধন পরীক্ষার কাঠামো
+
+শিক্ষক নিবন্ধন পরীক্ষা প্রধানত তিনটি ধাপে অনুষ্ঠিত হয়:
+
+*   প্রাথমিক পরীক্ষা (MCQ ভিত্তিক): বাংলা, ইংরেজি, গণিত ও সাধারণ জ্ঞান
+*   লিখিত পরীক্ষা: বিষয়ভিত্তিক বিস্তারিত প্রশ্ন
+*   মৌখিক পরীক্ষা (Viva Voce): সাক্ষাৎকারের মাধ্যমে পরীক্ষার্থীদের দক্ষতা মূল্যায়ন করা হয়।
+
+### প্রস্তুতির কার্যকর কৌশল
+
+*   বিগত প্রশ্নব্যাংক থেকে নিয়মিত অনুশীলন করা।
+*   সময় ধরে পরীক্ষার মতো পরিবেশে প্র্যাকটিস টেস্ট দেওয়া।
+*   কম গুরুত্বপূর্ণ টপিক বাদ না দিয়ে গুরুত্বপূর্ণ টপিকে বেশি মনোযোগ দেওয়া।
+*   বই, অনলাইন রিসোর্স এবং ভিডিও লেকচার থেকে বাড়তি জ্ঞান আহরণ করা।
+*   কারেন্ট অ্যাফেয়ার্স সম্পর্কে আপডেট থাকা।
+
+### শিক্ষক নিবন্ধন স্কুল পর্যায়-২ ১০ম থেকে ১৮তম পর্যন্ত প্রশ্নব্যাংক ব্যাখ্যাসহ সমাধান পিডিএফ (NTRCA School Level-2 Question bank 10th to 18th PDF With Solutions and Explanation)
+
+<table><tbody><tr><th colspan="2" style="text-align:center; width:80%">শিক্ষক নিবন্ধন প্রশ্নব্যাংক সমাধানের নাম</th><th style="text-align:center; width:20%">পিডিএফ</th></tr><tr></tr></tbody><tbody><tr><td style="text-align:center;"><i class="fas fa-hashtag" style="font-size:20px;color:var(--linkC)"></i></td><td>১৮তম শিক্ষক নিবন্ধন স্কুল-২/সমপর্যায় ব্যাখ্যাসহ সমাধান (18th NTRCA School Level-2 Explanation Solutions)</td><td style="text-align:center"><a href="https://drive.google.com/open?id=13vEJTV2Xyv247tf_8UfkVGB13T3Ot4ve&amp;usp=drive_copy"><i class="fa fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center;"><i class="fas fa-hashtag" style="font-size:20px;color:var(--linkC)"></i></td><td>১৭তম শিক্ষক নিবন্ধন স্কুল-২/সমপর্যায় ব্যাখ্যাসহ সমাধান (17th NTRCA School Level-2 Explanation Solutions)</td><td style="text-align:center"><a href="https://drive.google.com/open?id=17MBHO6lBCX4oFKPih-TMMCNCJ-p0eCil&amp;usp=drive_copy"><i class="fa fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center;"><i class="fas fa-hashtag" style="font-size:20px;color:var(--linkC)"></i></td><td>১৬তম শিক্ষক নিবন্ধন স্কুল-২/সমপর্যায় ব্যাখ্যাসহ সমাধান (16th NTRCA School Level-2 Explanation Solutions)</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1xPFwC60jBCqwIZSZke6sGVEezaoPwXvh&amp;usp=drive_copy"><i class="fa fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center;"><i class="fas fa-hashtag" style="font-size:20px;color:var(--linkC)"></i></td><td>১৫তম শিক্ষক নিবন্ধন স্কুল-২/সমপর্যায় ব্যাখ্যাসহ সমাধান (15th NTRCA School Level-2 Explanation Solutions)</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1XoC7zj3zTwD1jbrgbN8AagTbi7kAzz9v&amp;usp=drive_copy"><i class="fa fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center;"><i class="fas fa-hashtag" style="font-size:20px;color:var(--linkC)"></i></td><td>১৪তম শিক্ষক নিবন্ধন স্কুল-২/সমপর্যায় ব্যাখ্যাসহ সমাধান (14th NTRCA School Level-2 Explanation Solutions)</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1br14wc0T30ueGT3SoJ_-NcVcMo6wBfMS&amp;usp=drive_copy"><i class="fa fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center;"><i class="fas fa-hashtag" style="font-size:20px;color:var(--linkC)"></i></td><td>১৩তম শিক্ষক নিবন্ধন স্কুল-২/সমপর্যায় ব্যাখ্যাসহ সমাধান (13th NTRCA School Level-2 Explanation Solutions)</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1BAtfWtpyaRPx0ne6YVMBjDZL_Yk9ZemG&amp;usp=drive_copy"><i class="fa fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center;"><i class="fas fa-hashtag" style="font-size:20px;color:var(--linkC)"></i></td><td>১২তম শিক্ষক নিবন্ধন স্কুল-২/সমপর্যায় ব্যাখ্যাসহ সমাধান (12th NTRCA School Level-2 Explanation Solutions)</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1dJm_KKkz3fw6eele6y11TQWSxfRKvkob&amp;usp=drive_copy"><i class="fa fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center;"><i class="fas fa-hashtag" style="font-size:20px;color:var(--linkC)"></i></td><td>১১তম শিক্ষক নিবন্ধন স্কুল-২/সমপর্যায় ব্যাখ্যাসহ সমাধান (11th NTRCA School Level-2 Explanation Solutions)</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1gAWYLZ4SX7Qrl8gkxiz3in9W1kEPmI4u&amp;usp=drive_copy"><i class="fa fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center;"><i class="fas fa-hashtag" style="font-size:20px;color:var(--linkC)"></i></td><td>১০ম শিক্ষক নিবন্ধন স্কুল-২/সমপর্যায় ব্যাখ্যাসহ সমাধান (10th NTRCA School Level-2 Explanation Solutions)</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1f0j7EYFKHcS1AL5HUkZgk4a-bOeZ6K0h&amp;usp=drive_copy"><i class="fa fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr></tbody></table>
+
+### উপসংহার
+
+শিক্ষক নিবন্ধন পরীক্ষায় ভালো করতে হলে পূর্ববর্তী বছরের প্রশ্নপত্র বিশ্লেষণ এবং সঠিক প্রস্তুতি গ্রহণ করা জরুরি। “সমাধান ও ব্যাখ্যাসহ শিক্ষক নিবন্ধন (২০১৪-২৪ সাল) বিগত বছরের প্রশ্নব্যাংক” পরীক্ষার্থীদের জন্য একটি দুর্দান্ত গাইড হিসেবে কাজ করবে। যারা শিক্ষক নিবন্ধন পরীক্ষায় উত্তীর্ণ হতে চান, তাদের জন্য এটি একটি অনন্য সহায়ক উপকরণ হবে।

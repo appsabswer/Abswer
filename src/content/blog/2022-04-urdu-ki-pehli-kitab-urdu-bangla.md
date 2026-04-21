@@ -1,0 +1,9 @@
+---
+image: "./2022-04-urdu-ki-pehli-kitab-urdu-bangla.png"
+title: "সহজ উর্দূ কী পহেলী কিতাব (উর্দূ - বাংলা পিডিএফ) - Urdu Ki Pehli Kitab (Urdu - Bangla Pdf)"
+description: "সহজ উর্দূ কী পহেলী কিতাব (উর্দূ - বাংলা পিডিএফ), Urdu Ki Pehli Kitab (Urdu - Bangla Pdf)"
+pubDate: 2024-03-10T03:44:00.001Z
+tags: ["Taiseer Jamaat"]
+slug: "/2022/04/urdu-ki-pehli-kitab-urdu-bangla"
+---
+<center><img alt="সহজ উর্দূ কী পহেলী কিতাব (উর্দূ - বাংলা পিডিএফ) - Urdu Ki Pehli Kitab (Urdu - Bangla Pdf)" border="0" data-original-height="720" data-original-width="1280" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjz7rOMImfRfRUH6uNMA-mSIAzb9igyGFyLgxHUnYslUM6AmbprKO3bbURvxAUOAJ1LOp4YP3ATT0w8_9172G1mqSqG1W9ljCOH8OACUPjhjc10GQ2UkhHcFlIToj_hfTssbNykYwsFbxK7DHNJBpKCsVJcZic-UYaDAfRE1kutR9ruxie_SXo-cU3Gyfw/s1600/Urdu%20Ki%20Paheli%20Kitab%20Post%20Cover.png" title="সহজ উর্দূ কী পহেলী কিতাব (উর্দূ - বাংলা পিডিএফ) - Urdu Ki Pehli Kitab (Urdu - Bangla Pdf)"><h2 class="bhead">সহজ উর্দূ কী পহেলী কিতাব</h2><h4 class="ahead">সহজ উর্দূ কী পহেলী কিতাব (উর্দূ - বাংলা পিডিএফ) - Urdu Ki Pehli Kitab (Urdu - Bangla Pdf)</h4><div id="wrap"><a href="//drive.google.com/file/d/1eV25K9kaLPlea2bW4GS-cyWZ5ztEJsrj/view" class="btn-slide"><span class="circle"><i class="fa fa-book"></i></span><span class="title">Read</span> <span class="title-hover">Click here</span> </a><a href="//drive.google.com/u/0/uc?id=1eV25K9kaLPlea2bW4GS-cyWZ5ztEJsrj&amp;export=download" class="btn-slide2"><span class="circle2"><i class="fa fa-cloud-download"></i></span><span class="title2">Download</span> <span class="title-hover2">Click here</span></a></div><br><iframe height="600px" span="" src="https://drive.google.com/file/d/1eV25K9kaLPlea2bW4GS-cyWZ5ztEJsrj/preview?usp=sharing" width="100%"></iframe><div><hr></div></center>

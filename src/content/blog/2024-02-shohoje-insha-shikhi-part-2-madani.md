@@ -1,0 +1,13 @@
+---
+image: "./2024-02-shohoje-insha-shikhi-part-2-madani.png"
+title: "সহজে ইন্‌শা শিখি ২য় খণ্ড (মাদানী নিসাব) বই পিডিএফ - Shohoje Insha Shikhi Part 2 (Madani Nesab) Book Pdf"
+description: "সহজে ইন্‌শা শিখি ২য় খণ্ড (মাদানী নিসাব) বই পিডিএফ, Shohoje Insha Shikhi Part 2 (Madani Nesab) Book Pdf"
+pubDate: 2024-03-17T10:24:00.001Z
+tags: ["Madani Nesab"]
+slug: "/2024/02/shohoje-insha-shikhi-part-2-madani"
+---
+<center><img alt="সহজে ইন্‌শা শিখি ২য় খণ্ড (মাদানী নিসাব) বই পিডিএফ - Shohoje Insha Shikhi Part 2 (Madani Nesab) Book Pdf" border="0" data-original-height="720" data-original-width="1280" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj_7toWnhFqx-iSQGDeTK3j80qs30DkYK_XoDlx1U3QaBIXE4UHmRWu1UF66flXWuIqUYtBIMJDDcML0SU0srsQdxL7QtLFxRpjKskxUJgpo7TQ0t_-7UkKErkuItpfdO-mB0fQZ7sTDnt8OLXUUwYAp_uJn86hc1q9mAeeuIW3yGgGoN8DFkTqsJ6EiDU/s1600/Shohoje%20Insha%20Shikhi%20Part%202%20%28Madani%20Nesab%29%20Book%20Post%20Cover.png" title="সহজে ইন্‌শা শিখি ২য় খণ্ড (মাদানী নিসাব) বই পিডিএফ - Shohoje Insha Shikhi Part 2 (Madani Nesab) Book Pdf"><h2 style="background: rgb(255, 255, 255); border-left: 10px solid rgb(255, 0, 119); border-radius: 55px; border-right: 10px solid rgb(255, 0, 119); box-shadow: rgb(202, 201, 201) 0px 2px 10px 0px; color: black; font-size: 18px; font-weight: 600; line-height: 1.7em; padding: 5px; text-align: center; user-select: none;">সহজে ইন্‌শা শিখি ২য় খণ্ড (মাদানী নিসাব) বই</h2><h4>সহজে ইন্‌শা শিখি ২য় খণ্ড (মাদানী নিসাব) বই পিডিএফ - Shohoje Insha Shikhi Part 2 (Madani Nesab) Book Pdf</h4></center>
+
+<table style="width:90%"><tbody><tr><td>বইয়ের নামঃ</td><td>সহজে ইন্‌শা শিখি ২য় খণ্ড</td></tr><tr><td>বিষয়ঃ</td><td>আরবী সাহিত্য</td></tr><tr><td>লেখক / অনুবাদকঃ</td><td>মাওলানা সফিউল্লাহ ফুআদ</td></tr><tr><td>প্রকাশনীঃ</td><td>তাসনীম প্রকাশনী</td></tr><tr><td>সাইজঃ</td><td>৩ এমবি</td></tr></tbody></table>
+
+<center><div id="wrap"><a href="//drive.google.com/file/d/10jvDnd61iWIaK86gZubBj_pHfS3i5-AA/view" class="btn-slide"><span class="circle"><i class="fa fa-book"></i></span><span class="title">Read</span> <span class="title-hover">Click here</span> </a><a href="//drive.google.com/u/0/uc?id=10jvDnd61iWIaK86gZubBj_pHfS3i5-AA&amp;export=download" class="btn-slide2"><span class="circle2"><i class="fa fa-cloud-download"></i></span><span class="title2">Download</span> <span class="title-hover2">Click here</span></a></div><br><iframe height="600px" span="" src="https://drive.google.com/file/d/10jvDnd61iWIaK86gZubBj_pHfS3i5-AA/preview?usp=sharing" width="100%"></iframe><div><hr></div></center>

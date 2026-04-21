@@ -1,0 +1,13 @@
+---
+image: "./2024-03-kisasun-nabeen-vol-2-madani-nesab-book.png"
+title: "সহজ কাসাসুন্‌ নাবিয়্যীন ২য় খণ্ড (মাদানী নিসাব) বই পিডিএফ - Kisasun Nabeen Vol-2 (Madani Nesab) Book Pdf"
+description: "সহজ কাসাসুন্‌ নাবিয়্যীন ২য় খণ্ড (মাদানী নিসাব) বই পিডিএফ, Kisasun Nabeen Vol-2 (Madani Nesab) Book Pdf"
+pubDate: 2024-03-17T11:03:00.005Z
+tags: ["Madani Nesab"]
+slug: "/2024/03/kisasun-nabeen-vol-2-madani-nesab-book"
+---
+<center><img alt="সহজ কাসাসুন্‌ নাবিয়্যীন ২য় খণ্ড (মাদানী নিসাব) বই পিডিএফ - Kisasun Nabeen Vol-2 (Madani Nesab) Book Pdf" border="0" data-original-height="720" data-original-width="1280" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKqO8ImZJKsVkbnvWFKPBhbKjpS1EwIzHmczLPQU9IJDtEkSj2t7IYU0nprF95e-k-CHIAhSIsKk6yc6X1osV0FvC5sJ_NpDctNOlpO-t4AQEmsuwzJl2YAyzKgThLYZT7XQqKH7SqDc4WGUzA5Zlw1rMzGC4qbOFQri-iALolKEyjkTXxgoH9TuCF4Hc/s1600/Kisasun%20Nabeen%20Vol-2%20%28Madani%20Nesab%29%20Book%20Post%20Cover.png" title="সহজ কাসাসুন্‌ নাবিয়্যীন ২য় খণ্ড (মাদানী নিসাব) বই পিডিএফ - Kisasun Nabeen Vol-2 (Madani Nesab) Book Pdf"><h2 style="background: rgb(255, 255, 255); border-left: 10px solid rgb(255, 0, 119); border-radius: 55px; border-right: 10px solid rgb(255, 0, 119); box-shadow: rgb(202, 201, 201) 0px 2px 10px 0px; color: black; font-size: 18px; font-weight: 600; line-height: 1.7em; padding: 5px; text-align: center; user-select: none;">সহজ কাসাসুন্‌ নাবিয়্যীন ২য় খণ্ড (মাদানী নিসাব) বইড</h2><h4>সহজ কাসাসুন্‌ নাবিয়্যীন ২য় খণ্ড (মাদানী নিসাব) বই পিডিএফ - Kisasun Nabeen Vol-2 (Madani Nesab) Book Pdf</h4></center>
+
+<table style="width:90%"><tbody><tr><td>বইয়ের নামঃ</td><td>সহজ কাসাসুন্‌ নাবিয়্যীন দ্বিতীয় খন্ড</td></tr><tr><td>বিষয়ঃ</td><td>আরবী সাহিত্য</td></tr><tr><td>লেখক / অনুবাদকঃ</td><td>মাওলানা আশরাফ হালীমী</td></tr><tr><td>প্রকাশনীঃ</td><td>আল কাউসার প্রকাশনী</td></tr><tr><td>সাইজঃ</td><td>২.৪ এমবি</td></tr></tbody></table>
+
+<center><div id="wrap"><a href="//drive.google.com/file/d/10iCbjz0v8TrmOAFHm5dJUo494kQ1no1Z/view" class="btn-slide"><span class="circle"><i class="fa fa-book"></i></span><span class="title">Read</span> <span class="title-hover">Click here</span> </a><a href="//drive.google.com/u/0/uc?id=10iCbjz0v8TrmOAFHm5dJUo494kQ1no1Z&amp;export=download" class="btn-slide2"><span class="circle2"><i class="fa fa-cloud-download"></i></span><span class="title2">Download</span> <span class="title-hover2">Click here</span></a></div><br><iframe height="600px" span="" src="//drive.google.com/file/d/10iCbjz0v8TrmOAFHm5dJUo494kQ1no1Z/preview?usp=sharing" width="100%"></iframe><div><hr></div></center>

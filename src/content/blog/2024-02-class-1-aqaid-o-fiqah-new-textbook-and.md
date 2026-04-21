@@ -1,0 +1,21 @@
+---
+image: "./2024-02-class-1-aqaid-o-fiqah-new-textbook-and.png"
+title: "Class 1 Akaid Fiqh Guide & Textbook (১ম শ্রেণির আকাইদ ও ফিকহ নতুন গাইড ও পাঠ্যবই পিডিএফ) 2025 PDF"
+description: "Class 2 Aqaid o Fiqah New Textbook and TG Guide 2025 PDF, ১ম শ্রেণির আকাইদ ও ফিকহ নতুন পাঠ্যবই ও গাইড বই ২০২৫ পিডিএফ"
+pubDate: 2025-01-24T12:53:00.001Z
+tags: ["MD Class 1"]
+slug: "/2024/02/class-1-aqaid-o-fiqah-new-textbook-and"
+---
+<center><div hidden="" aria-hidden="true"><img alt="Class 1 Akaid Fiqh Guide &amp; Textbook (১ম শ্রেণির আকাইদ ও ফিকহ নতুন গাইড ও পাঠ্যবই পিডিএফ) 2025 PDF" border="0" data-original-height="720" data-original-width="1280" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKbf5C9S3AuOrQWIvHvucokrZ_EQ1YQsBh_7dgF1w0npZ9LJD0fklM-L21POBMH7cXZirPJixm2abQQr9DLCGfcOEHgB3kdQYf5FVPiAaxiWjysLO0QgPHD9rmDrYfe0a4fAS60-qvU1wSCbjjnqlT5k2-fjsGdo1v6k9txSwcPxETvIYyMH0OeJKM-pg/s1600/Class%201%20Fiqh.png"></div><h2 class="bhead">Class One Akaid and Fiqh New Textbook and TG Guide 2025 PDF - প্রথম শ্রেণির আকাইদ ও ফিকহ নতুন পাঠ্যবই ও গাইড বই ২০২৫ পিডিএফ</h2></center>
+
+### ইবতেদায়ি আকাইদ ও ফিকহ পাঠ্যবই - গাইড বই - শিক্ষক সহায়িকা পিডিএফ: জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড কর্তৃক প্রণীত ২০২৫ শিক্ষাবর্ষ থেকে প্রথম শ্রেণির জন্য নির্ধারিত পাঠ্যপুস্তক আদদুরূসুল আরাবিয়্যাহ
+
+قرر مجلس التعليم المدارس بنغلاديش تدريس هذا الكتاب للصف الأول الابتدائي من عام ٢٠١٤ م - বাংলাদেশ মাদ্রাসা শিক্ষা বোর্ড কর্তৃক ২০১৪ শিক্ষাবর্ষ থেকে ইবতেদায়ি ১ম শ্রেণির পাঠ্যপুস্তকরূপে নির্ধারিত -العقائد والفقه - لِلصَّفِّ الأول الْابْتِدَائِيَ
+
+**পাঠ্যবই/গাইডবই কীভাবে ডাউনলোড করবো?** ইবতেদায়ি ১ম শ্রেণির আদদুরূসুল আরাবিয়্যাহ বিষয়ের যে অধ্যায়ে ক্লিক করবেন সেটার পিডিএফ ওপেন হবে, অতপর ⋮ মেনু থেকে ডাউনলোড করতে পারবেন। (The PDF of the chapter you click on for Class 1 Aqaid and Fikh guide will open, then you can download it from the ⋮ Menu.)
+
+<table><tbody><tr><th style="text-align:center; width:12%">ক্র.</th><th style="text-align:center; width:70%">১ম শ্রেণির আকাইদ ও ফিকহ বিষয় অধ্যায়ের নাম</th><th style="text-align:center; width:18%">পিডিএফ</th></tr></tbody><tbody><tr><td style="text-align:center"><i class="fas fa-book-open" style="font-size:20px;color:var(--linkC)"></i></td><td><b>১ম শ্রেণির আকাইদ ও ফিকহ পাঠ্যবই </b>(العقائد والفقه - لِلصَّفِّ الأول الْابْتِدَائِيَ)</td><td style="text-align:center"><a href="https://drive.google.com/file/d/1swNHksMRhc0ypKFJ10tAPcbTOZ-EglFE/view"><i class="fa fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">০১</td><td><b>আকাইদ বিভাগ:</b><br>১ম অধ্যায়- ইমান<br>২য় অধ্যায়- নবি-রাসুল, আসমানি কিতাব ও ফেরেশতা</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1A2Bv-eqQkShz2upj6yxiW-tiqAr4b3Qk&amp;usp=drive_copy"><i class="fa fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">০২</td><td><b>ফিকহ বিভাগ:</b><br>৩য় অধ্যায়- অজু ও গোসল<br>৪র্থ অধ্যায়- আজান ও সালাত</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1A0zu5mE82fG12bNFml4FJ66t8fEf3ThP&amp;usp=drive_copy"><i class="fa fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">০৩</td><td><b>আখলাক ও দোয়া বিভাগ:</b><br>৫ম অধ্যায়- আখলাক<br>৬ষ্ঠ অধ্যায়- দোআ</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1A5UsLXaZpbDLFqxEH62G3MUq6g6G0L3B&amp;usp=drive_copy"><i class="fa fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">০৪</td><td><b>নমুনা প্রশ্নপত্র</b></td><td style="text-align:center"><a href="https://drive.google.com/open?id=1A43vyGo1fkBUqTMUvRWt1gjsulZv4tBJ&amp;usp=drive_copy"><i class="fa fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr></tbody></table>
+
+**Join Class 1 Studies Group!** Class 1 New Curriculums Textbook, TG Guide, Suggestions etc. PDF for Join Telegram Class 1 Studies Group - ১ম শ্রেণির নতুন পাঠ্যবই, শিক্ষক সহায়িকা, গাইড বই, সাজেশন ইত্যাদি পিডিএফ পেতে টেলিগ্রাম ১ম শ্রেণির স্টাডিজ গ্রুপে জয়েন করুন
+
+<center><div id="wrap"><a href="https://t.me/studyinallclasses/11" class="btn-slide2"><span class="circle2"><i class="fa fa-telegram"></i></span><span class="title2">Join Gorup</span> <span class="title-hover2">Click here</span></a></div></center>

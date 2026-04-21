@@ -1,0 +1,13 @@
+---
+image: "./2024-04-46th-bcs-preliminary-test-2024.png"
+title: "46th BCS Preliminary Test 2024 ‍Answer/Solved PDF - ৪৬তম বিসিএস প্রিলিমিনারি টেস্ট ২০২৪ এর প্রশ্নের সমাধান/উত্তর পিডিএফ"
+description: "46th BCS Preliminary Test 2024 ‍Answer/Solved, ৪৬তম বিসিএস প্রিলিমিনারি টেস্ট ২০২৪ এর প্রশ্নের সমাধান/উত্তর"
+pubDate: 2024-04-26T09:55:00.005Z
+tags: ["Job Preparation"]
+slug: "/2024/04/46th-bcs-preliminary-test-2024"
+---
+<center><img alt="46th BCS Preliminary Test 2024 ‍Answer/Solved - ৪৬তম বিসিএস প্রিলিমিনারি টেস্ট ২০২৪ এর প্রশ্নের সমাধান/উত্তর" border="0" data-original-height="720" data-original-width="1280" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg44Dx6053fb8_XgRUiOQilv3j-KxzDXCuS65nYef3q9308qwT6x3sZOczUZZaEThyVEKetr6cOOlVGRhtRXiQ73X0iHh4xCMZq2nsId-RMVCzb2hJDfgD7hnFQlI6iEVRgl20582-w6wtx8k7xYoZafLVM1v48vvvR5UbO2hSbO4AtL32ZssTqjMZ47tc/s1600/46th%20BCS%20Preliminary%20Test%202024%20Post.png" title="46th BCS Preliminary Test 2024 ‍Answer/Solved - ৪৬তম বিসিএস প্রিলিমিনারি টেস্ট ২০২৪ এর প্রশ্নের সমাধান/উত্তর"><h2 style="background: rgb(255, 255, 255); border-left: 10px solid rgb(255, 0, 119); border-radius: 55px; border-right: 10px solid rgb(255, 0, 119); box-shadow: rgb(202, 201, 201) 0px 2px 10px 0px; color: black; font-size: 18px; font-weight: 600; line-height: 1.7em; padding: 5px; text-align: center; user-select: none;">৪৬তম বিসিএস প্রিলিমিনারি টেস্ট ২০২৪ এর প্রশ্নের সমাধান</h2><h4>46th BCS Preliminary Test 2024 MCQ ‍Answer/Solved/Solution held on 26/04/2024 - ৪৬তম বিসিএস প্রিলিমিনারি টেস্ট ২০২৪ এর এমসিকিউ/নৈব্যত্তিক প্রশ্নের সমাধান/উত্তর অনুষ্ঠিত পরীক্ষা ২৬/০৪/২০২৪ ইং</h4></center>
+
+মোট প্রশ্ন ২০০ (দুইশত)টি। প্রতিটি প্রশ্নের ৪টি উত্তরের মধ্যে একটি সঠিক উত্তর রয়েছে। প্রার্থী প্রতিটি শুদ্ধ উত্তরের জন্য ১ (এক) নম্বর পাবেন; তবে ভুল উত্তর দিলে প্রতিটি ভুল উত্তরের জন্য মোট প্রাপ্ত নম্বর থেকে ০.৫ (শূন্য দশমিক পাঁচ) নম্বর করে কাটা যাবে। সেট নম্বর-২, কোড নাম: কপোতাক্ষ
+
+<center><div id="wrap"><a href="//drive.google.com/file/d/11u-p1lC-ylAQ-z9MSXjz-2IG0L28XzQC/view" class="btn-slide"><span class="circle"><i class="fa fa-book"></i></span><span class="title">Read</span> <span class="title-hover">Click here</span> </a><a href="//drive.google.com/u/0/uc?id=11u-p1lC-ylAQ-z9MSXjz-2IG0L28XzQC&amp;export=download" class="btn-slide2"><span class="circle2"><i class="fa fa-cloud-download"></i></span><span class="title2">Download</span> <span class="title-hover2">Click here</span></a></div><br><iframe height="600px" span="" src="//drive.google.com/file/d/11u-p1lC-ylAQ-z9MSXjz-2IG0L28XzQC/preview?usp=sharing" width="100%"></iframe></center>

@@ -1,0 +1,13 @@
+---
+image: "./2024-02-at-tamrin-al-kitabi-madani-nesab-book.png"
+title: "আল তামরীন আল কিতাবী (মাদানী নিসাব) বই পিডিএফ - At Tamrin Al Kitabi (Madani Nesab) Book Pdf"
+description: "আল তামরীন আল কিতাবী (মাদানী নিসাব) বই পিডিএফ, At Tamrin Al Kitabi (Madani Nesab) Book Pdf"
+pubDate: 2024-03-17T10:23:00.002Z
+tags: ["Madani Nesab"]
+slug: "/2024/02/at-tamrin-al-kitabi-madani-nesab-book"
+---
+<center><img alt="আল তামরীন আল কিতাবী (মাদানী নিসাব) বই পিডিএফ - At Tamrin Al Kitabi (Madani Nesab) Book Pdf" border="0" data-original-height="720" data-original-width="1280" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhdlYPE5Z9ecnKCNiEG6arjQLOg1pHrk40lQBf3yce_SnGz5pADf5aOQoZBZHiKudPWjuobvBi7vaGtckM1SMhLXWnWHmKA6ym1tGsSsI68V7BGvVWFB9u9lWGD2Qw0AnADd1_b9dFlQwSihDF31pHRkuQLxpSkXBVEKxRkj71D04wFYQe293YVVbSRs9E/s1600/At%20Tamrin%20Al%20Kitabi%20%28Madani%20Nesab%29%20Book%20Post%20Cover.png" title="আল তামরীন আল কিতাবী (মাদানী নিসাব) বই পিডিএফ - At Tamrin Al Kitabi (Madani Nesab) Book Pdf"><h2 style="background: rgb(255, 255, 255); border-left: 10px solid rgb(255, 0, 119); border-radius: 55px; border-right: 10px solid rgb(255, 0, 119); box-shadow: rgb(202, 201, 201) 0px 2px 10px 0px; color: black; font-size: 18px; font-weight: 600; line-height: 1.7em; padding: 5px; text-align: center; user-select: none;">আল তামরীন আল কিতাবী (মাদানী নিসাব) বই</h2><h4>আল তামরীন আল কিতাবী (মাদানী নিসাব) বই পিডিএফ - At Tamrin Al Kitabi (Madani Nesab) Book Pdf</h4></center>
+
+<table style="width:90%"><tbody><tr><td>বইয়ের নামঃ</td><td>আল তামরীন আল কিতাবী</td></tr><tr><td>বিষয়ঃ</td><td>আরবী সাহিত্য</td></tr><tr><td>লেখক / অনুবাদকঃ</td><td>মাওলানা আবু তাহের মেসবাহ</td></tr><tr><td>প্রকাশনীঃ</td><td>দারুল কলম</td></tr><tr><td>সাইজঃ</td><td>৪ এমবি</td></tr></tbody></table>
+
+<center><div id="wrap"><a href="//drive.google.com/file/d/10mD32FyGPxQvKTA1FFQ8SF6NtLkoWhjY/view" class="btn-slide"><span class="circle"><i class="fa fa-book"></i></span><span class="title">Read</span> <span class="title-hover">Click here</span> </a><a href="//drive.google.com/u/0/uc?id=10mD32FyGPxQvKTA1FFQ8SF6NtLkoWhjY&amp;export=download" class="btn-slide2"><span class="circle2"><i class="fa fa-cloud-download"></i></span><span class="title2">Download</span> <span class="title-hover2">Click here</span></a></div><br><iframe height="600px" span="" src="https://drive.google.com/file/d/10mD32FyGPxQvKTA1FFQ8SF6NtLkoWhjY/preview?usp=sharing" width="100%"></iframe><div><hr></div></center>

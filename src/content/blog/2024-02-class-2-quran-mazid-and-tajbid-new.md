@@ -1,0 +1,21 @@
+---
+image: "./2024-02-class-2-quran-mazid-and-tajbid-new.png"
+title: "Class 2 Quran Mazid Guide & Textbook (২য় শ্রেণির কুরআন মাজিদ ও তাজভিদ নতুন গাইড ও পাঠ্যবই পিডিএফ) 2025 PDF"
+description: "Class 2 Quran Mazid and Tajbid New Textbook and Guide 2025 PDF, ২য়  শ্রেণির কুরআন মাজিদ ও তাজভিদ নতুন পাঠ্যবই ও গাইড বই ২০২৫ পিডিএফ"
+pubDate: 2025-01-24T04:44:00.001Z
+tags: ["MD Class 2"]
+slug: "/2024/02/class-2-quran-mazid-and-tajbid-new"
+---
+<center><div hidden="" aria-hidden="true"><img alt="Class 2 Quran Mazid Guide &amp; Textbook (২য় শ্রেণির কুরআন মাজিদ ও তাজভিদ নতুন গাইড ও পাঠ্যবই পিডিএফ) 2025 PDF" border="0" data-original-height="720" data-original-width="1280" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgvWZCVqOXTbA_Mb5nQmBAF25kgcGFJinWadkefWHbA8ERStYr0LeK82XkCwqwmMuAyBxnVwDW1OANjPs2JKxNXHIpO5dLUWuqKGAFDBcm3as4n5rBCs0jfDNaa6Qm_i6D-wM2LtyFDRQebAS8Rm2cN7p4bCC7UpxHbtDJ5PNDV3lucb_vN23jaw6SNaKU/s1600/Class%202%20Quran.png"></div><h2 class="bhead">Class Two Quran Mazid and Tajwed New Textbook and Guide 2025 PDF - দ্বিতীয় শ্রেণির কুরআন মাজিদ ও তাজভিদ নতুন পাঠ্যবই ও গাইড বই ২০২৫ পিডিএফ</h2></center>
+
+### ইবতেদায়ি কুরআন মাজিদ ও তাজভিদ পাঠ্যবই - গাইড বই - শিক্ষক সহায়িকা পিডিএফ: জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড কর্তৃক প্রণীত ২০২৫ শিক্ষাবর্ষ থেকে দ্বিতীয় শ্রেণির জন্য নির্ধারিত পাঠ্যপুস্তক কুরআন মাজিদ ও তাজভিদ
+
+قرر مجلس التعليم المدارس بنغلاديش تدريس هذا الكتاب للصف الثاني الابتدائي من عام ٢٠١٤ م - বাংলাদেশ মাদ্রাসা শিক্ষা বোর্ড কর্তৃক ২০১৪ শিক্ষাবর্ষ থেকে ইবতেদায়ি ২য় শ্রেণির পাঠ্যপুস্তকরূপে নির্ধারিত -الْقُرْآنُ الْمَجِيدُ وَالتَّجْوِيدُ - لِلصَّفِّ الثاني الْابْتِدَائِيَ
+
+**পাঠ্যবই/গাইডবই কীভাবে ডাউনলোড করবো?** ইবতেদায়ি ২য় শ্রেণির কুরআন মাজিদ ও তাজভিদ বিষয়ের যে অধ্যায়ে ক্লিক করবেন সেটার পিডিএফ ওপেন হবে, অতপর ⋮ মেনু থেকে ডাউনলোড করতে পারবেন। (The PDF of the chapter you click on for Class 2 Quran Mazid and Tajbid guide will open, then you can download it from the ⋮ Menu.)
+
+<table><tbody><tr><th style="text-align:center; width:12%">ক্র.</th><th style="text-align:center; width:70%">২য় শ্রেণির কুরআন মাজিদ ও তাজভিদ বিষয় অধ্যায়ের নাম</th><th style="text-align:center; width:18%">পিডিএফ</th></tr></tbody><tbody><tr><td style="text-align:center"><i class="fas fa-book-open" style="font-size:20px;color:var(--linkC)"></i></td><td><b>২য় শ্রেণির কুরআন মাজিদ ও তাজভিদ পাঠ্যবই </b>(الْقُرْآنُ الْمَجِيدُ وَالتَّجْوِيدُ - لِلصَّفِّ الثاني الْابْتِدَائِيَ)</td><td style="text-align:center"><a href="https://drive.google.com/file/d/1s_OOln2QHyUGvpgTF_u2n5Uwxb3srUCW/view"><i class="fa fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">০১</td><td><b>প্রথম অধ্যায়:</b> কুরআন মাজিদ পঠন শিক্ষা</td><td style="text-align:center"><a href="https://drive.google.com/file/d/1AoNhj1WBXFIG6o10LJpgOCwbKJEA1U3_/view"><i class="fa fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">০২</td><td><b>দ্বিতীয় অধ্যায়:</b> হিফজ ও লেখা</td><td style="text-align:center"><a href="https://drive.google.com/file/d/1AmGc3538ljs7DrSn6YTbWre-0EFLWeH_/view"><i class="fa fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">০৩</td><td><b>তৃতীয় অধ্যায়:</b> তাজভিদ</td><td style="text-align:center"><a href="https://drive.google.com/file/d/1Al685PCBY7jvV2ElSjTrviCMZ9LrKBeq/view"><i class="fa fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">০৪</td><td><b>নমুনা প্রশ্নপত্র</b></td><td style="text-align:center"><a href="https://drive.google.com/file/d/1Anpb-62Ci2zZqZ7Un5-ONGF3DhEWxbMR/view"><i class="fa fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr></tbody></table>
+
+**Join Class 2 Studies Group!** Class 2 New Curriculums Textbook, TG Guide, Suggestions etc. PDF for Join Telegram Class 2 Studies Group - ২য় শ্রেণির নতুন পাঠ্যবই, শিক্ষক সহায়িকা, গাইড বই, সাজেশন ইত্যাদি পিডিএফ পেতে টেলিগ্রাম ২য় শ্রেণির স্টাডিজ গ্রুপে জয়েন করুন
+
+<center><div id="wrap"><a href="https://t.me/studyinallclasses/14" class="btn-slide2"><span class="circle2"><i class="fa fa-telegram"></i></span><span class="title2">Join Gorup</span> <span class="title-hover2">Click here</span></a></div></center>

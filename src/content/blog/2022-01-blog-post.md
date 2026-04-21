@@ -1,0 +1,15 @@
+---
+image: "./2022-01-blog-post.png"
+title: "শুদ্ধভাবে ইংরেজি উচ্চারণের নিয়ম (অর্থসহ)"
+description: ""
+pubDate: 2022-01-07T05:20:00.003Z
+tags: ["News & Notice"]
+slug: "/2022/01/blog-post"
+---
+[![](https://blogger.googleusercontent.com/img/a/AVvXsEgwP3nHmnMK11VH0jMPqh9VOtUb8MHk_z_kS5d7y-LeAoCEkfjpUPwtXGgyKaRXHkjQAKzGAAB6y2EIibaIOo65ov1ncJaEimfJl5v-M_YHSUd5E-uOrTJHljKxzUhv7x5l-BqWC8qkfytiZZ3Pb0xBNcYCX5Bkm7uMZiZcF6HnmS2fB8QLk3DspTIW=w356-h400)](https://blogger.googleusercontent.com/img/a/AVvXsEgwP3nHmnMK11VH0jMPqh9VOtUb8MHk_z_kS5d7y-LeAoCEkfjpUPwtXGgyKaRXHkjQAKzGAAB6y2EIibaIOo65ov1ncJaEimfJl5v-M_YHSUd5E-uOrTJHljKxzUhv7x5l-BqWC8qkfytiZZ3Pb0xBNcYCX5Bkm7uMZiZcF6HnmS2fB8QLk3DspTIW=s2854)
+
+[![](https://blogger.googleusercontent.com/img/a/AVvXsEjTkudzv61cMd8773BtO875iTSYKJqnLyYRWDG3RLuDSIX20Y_k-55NMQSInPSljNtU9SXNYI9d7yev4B7McSxiMVpws--s0G-DSJHhohynvihdHWF6Zk-6mjg4E1nPOft1xGQ_wE8js4lPtN_xp2jv1yfbP6Ts7OI_86Agxg_nYjjmOOuAUOWcKxPb=w356-h400)](https://blogger.googleusercontent.com/img/a/AVvXsEjTkudzv61cMd8773BtO875iTSYKJqnLyYRWDG3RLuDSIX20Y_k-55NMQSInPSljNtU9SXNYI9d7yev4B7McSxiMVpws--s0G-DSJHhohynvihdHWF6Zk-6mjg4E1nPOft1xGQ_wE8js4lPtN_xp2jv1yfbP6Ts7OI_86Agxg_nYjjmOOuAUOWcKxPb=s2854)
+
+[![](https://blogger.googleusercontent.com/img/a/AVvXsEgBqw4Mp7kKDC5MJpgIf0wixJgGTbtWj8tNYppTiExs7ZMOEjywP-m4mhNBOzy2zvNZmV59mN7DYWXQkp9YsKlfUUMD38ax7nKL0pWl9aHCmjdSd2NhaWK902TqxkWt2TfwBVtbeFW5uBWEZAnLkZaGuCB2LsL79WjeBq4IhFbx5HerKMAVcPpwRcQx=w356-h400)](https://blogger.googleusercontent.com/img/a/AVvXsEgBqw4Mp7kKDC5MJpgIf0wixJgGTbtWj8tNYppTiExs7ZMOEjywP-m4mhNBOzy2zvNZmV59mN7DYWXQkp9YsKlfUUMD38ax7nKL0pWl9aHCmjdSd2NhaWK902TqxkWt2TfwBVtbeFW5uBWEZAnLkZaGuCB2LsL79WjeBq4IhFbx5HerKMAVcPpwRcQx=s2854)
+
+[![](https://blogger.googleusercontent.com/img/a/AVvXsEiyUNrhBoAjcgzh8zvYZf4Dgi6iecJ4BPJ1Im5U3nQCmeX0P52zKXFOQ0fZjM4jo9ltkmaVw2ji4r5fr9_AWCfLQZ2s97ShPmJafdI9FhZgvYk007f2A-Fkk0IcJVRIxENJ4Z42EwcCS_0f6rTWuWAxo7PrfwrRR4Pf-IcWDuQD4OnesGpnyVZPAJMn=w356-h400)](https://blogger.googleusercontent.com/img/a/AVvXsEiyUNrhBoAjcgzh8zvYZf4Dgi6iecJ4BPJ1Im5U3nQCmeX0P52zKXFOQ0fZjM4jo9ltkmaVw2ji4r5fr9_AWCfLQZ2s97ShPmJafdI9FhZgvYk007f2A-Fkk0IcJVRIxENJ4Z42EwcCS_0f6rTWuWAxo7PrfwrRR4Pf-IcWDuQD4OnesGpnyVZPAJMn=s2854)

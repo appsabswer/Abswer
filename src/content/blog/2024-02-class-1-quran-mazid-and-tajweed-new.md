@@ -1,0 +1,21 @@
+---
+image: "./2024-02-class-1-quran-mazid-and-tajweed-new.png"
+title: "Class 1 Quran Mazid Guide & Textbook (১ম শ্রেণির কুরআন মাজিদ ও তাজভিদ নতুন গাইড ও পাঠ্যবই পিডিএফ) 2025 PDF"
+description: "Class 1 Quran Mazid and Tajweed New Textbook and TG Guide 2025 PDF, ১ম শ্রেণির কুরআন মাজিদ ও তাজভিদ নতুন পাঠ্যবই ও গাইড বই ২০২৫ পিডিএফ"
+pubDate: 2025-01-24T13:28:00.001Z
+tags: ["MD Class 1"]
+slug: "/2024/02/class-1-quran-mazid-and-tajweed-new"
+---
+<center><div hidden="" aria-hidden="true"><img alt="Class 1 Quran Mazid Guide &amp; Textbook (১ম শ্রেণির কুরআন মাজিদ ও তাজভিদ নতুন গাইড ও পাঠ্যবই পিডিএফ) 2025 PDF" border="0" data-original-height="720" data-original-width="1280" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPdnpHwSICxpcjb9d4-clJRkOrbjDc_CwrJd0aVBsLdSbKp-2ucHwcVsDKng-i1QstYi9TBDA8HpkSEyX6DkEe0dJvHv-gltaJfa_OXjI4_yg1S6lRtk3qwwTUB2Jn83us5tVC_2PWX5W8wvqgvs9RUzFTTfYJRt_tvJeggTQAfD8QXVnUPVuBC8sgi4g/s1600/Class%201%20Quran.png"></div><h2 class="bhead">Class One Quran Mazid and Tajwed New Textbook and Guide 2025 PDF - প্রথম শ্রেণির কুরআন মাজিদ ও তাজভিদ নতুন পাঠ্যবই ও গাইড বই ২০২৫ পিডিএফ</h2></center>
+
+### ইবতেদায়ি কুরআন মাজিদ ও তাজভিদ পাঠ্যবই - গাইড বই - শিক্ষক সহায়িকা পিডিএফ: জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড কর্তৃক প্রণীত ২০২৫ শিক্ষাবর্ষ থেকে প্রথম শ্রেণির জন্য নির্ধারিত পাঠ্যপুস্তক কুরআন মাজিদ ও তাজভিদ
+
+قرر مجلس التعليم المدارس بنغلاديش تدريس هذا الكتاب للصف الأول الابتدائي من عام ٢٠١٤ م - বাংলাদেশ মাদ্রাসা শিক্ষা বোর্ড কর্তৃক ২০১৪ শিক্ষাবর্ষ থেকে ইবতেদায়ি ১ম শ্রেণির পাঠ্যপুস্তকরূপে নির্ধারিত -الْقُرْآنُ الْمَجِيدُ وَالتَّجْوِيدُ - لِلصَّفِّ الأول الْابْتِدَائِيَ
+
+**পাঠ্যবই/গাইডবই কীভাবে ডাউনলোড করবো?** ইবতেদায়ি ১ম শ্রেণির কুরআন মাজিদ ও তাজভিদ বিষয়ের যে অধ্যায়ে ক্লিক করবেন সেটার পিডিএফ ওপেন হবে, অতপর ⋮ মেনু থেকে ডাউনলোড করতে পারবেন। (The PDF of the chapter you click on for Class 1 Quran Mazid and Tajbid guide will open, then you can download it from the ⋮ Menu.)
+
+<table><tbody><tr><th style="text-align:center; width:12%">ক্র.</th><th style="text-align:center; width:70%">১ম শ্রেণির কুরআন মাজিদ ও তাজভিদ বিষয় অধ্যায়ের নাম</th><th style="text-align:center; width:18%">পিডিএফ</th></tr></tbody><tbody><tr><td style="text-align:center"><i class="fas fa-book-open" style="font-size:20px;color:var(--linkC)"></i></td><td><b>১ম শ্রেণির কুরআন মাজিদ ও তাজভিদ পাঠ্যবই </b>(الْقُرْآنُ الْمَجِيدُ وَالتَّجْوِيدُ - لِلصَّفِّ الأول الْابْتِدَائِيَ)</td><td style="text-align:center"><a href="https://drive.google.com/file/d/1zf5MIClKLODj3VHOJ90WlziDVUgyUBRk/view"><i class="fa fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">০১</td><td><b>প্রথম অধ্যায়:</b> কুরআন মাজিদ পঠন শিক্ষা</td><td style="text-align:center"><a href="https://drive.google.com/open?id=19vJAFnTlOfT8MZgCw02lzzadPVCjJIFi&amp;usp=drive_copy"><i class="fa fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">০২</td><td><b>দ্বিতীয় অধ্যায়:</b> হিফজ ও লেখা</td><td style="text-align:center"><a href="https://drive.google.com/open?id=19yr0FK7UGBNEZ4alu_4WH6HqtrDf4VhU&amp;usp=drive_copy"><i class="fa fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">০৩</td><td><b>তৃতীয় অধ্যায়:</b> তাজভিদ</td><td style="text-align:center"><a href="https://drive.google.com/open?id=19zdNRhuv8iy6B1h1clgJSzDb-7JM-GJm&amp;usp=drive_copy"><i class="fa fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">০৪</td><td><b>নমুনা প্রশ্নপত্র</b></td><td style="text-align:center"><a href="https://drive.google.com/open?id=19ygnZabX0q_NAnXfEvSssv4v8kaH7xCk&amp;usp=drive_copy"><i class="fa fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr></tbody></table>
+
+**Join Class 1 Studies Group!** Class 1 New Curriculums Textbook, TG Guide, Suggestions etc. PDF for Join Telegram Class 1 Studies Group - ১ম শ্রেণির নতুন পাঠ্যবই, শিক্ষক সহায়িকা, গাইড বই, সাজেশন ইত্যাদি পিডিএফ পেতে টেলিগ্রাম ১ম শ্রেণির স্টাডিজ গ্রুপে জয়েন করুন
+
+<center><div id="wrap"><a href="https://t.me/studyinallclasses/11" class="btn-slide2"><span class="circle2"><i class="fa fa-telegram"></i></span><span class="title2">Join Gorup</span> <span class="title-hover2">Click here</span></a></div></center>

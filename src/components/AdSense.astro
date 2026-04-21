@@ -1,0 +1,74 @@
+---
+interface Props {
+	slot?: string;
+	client?: string;
+	format?: 'auto' | 'fluid';
+	responsive?: 'true' | 'false';
+}
+
+const { 
+	slot = "PLACEHOLDER_SLOT", 
+	client = "ca-pub-6432548070923873", 
+	format = "auto",
+	responsive = "true" 
+} = Astro.props;
+---
+
+<div class="adsense-container my-4 text-center min-h-[100px]">
+	<!-- AdSense Placeholder -->
+	<ins class="adsbygoogle"
+		style="display:block"
+		data-ad-client={client}
+		data-ad-slot={slot}
+		data-ad-format={format}
+		data-full-width-responsive={responsive}></ins>
+</div>
+
+<script is:inline>
+	// Lazy loading AdSense script to maintain Core Web Vitals
+	(function() {
+		const loadAdSense = () => {
+			if (window.adsenseLoaded) return;
+			const script = document.createElement('script');
+			script.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6432548070923873";
+			script.async = true;
+			script.crossOrigin = "anonymous";
+			document.head.appendChild(script);
+			window.adsenseLoaded = true;
+			console.log('AdSense script lazy-loaded');
+		};
+
+		// 1. Load on first user interaction (scroll/mouse/touch)
+		const events = ['scroll', 'mouseover', 'touchstart'];
+		const triggerLoad = () => {
+			loadAdSense();
+			events.forEach(e => window.removeEventListener(e, triggerLoad));
+		};
+		events.forEach(e => window.addEventListener(e, triggerLoad, { passive: true }));
+
+		// 2. Fallback: Load after 5 seconds if no interaction
+		// setTimeout(loadAdSense, 5000);
+
+		// Initialize existing ads
+		(adsbygoogle = window.adsbygoogle || []).push({});
+	})();
+</script>
+
+<style>
+	.adsense-container {
+		background-color: #f9fafb;
+		border: 1px dashed #e5e7eb;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		position: relative;
+	}
+	.adsense-container::before {
+		content: "Advertisement";
+		font-size: 10px;
+		color: #9ca3af;
+		position: absolute;
+		top: -15px;
+		left: 0;
+	}
+</style>

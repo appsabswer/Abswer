@@ -1,0 +1,9 @@
+---
+image: "./2022-04-karima-with-bengali-pronunciation-and.png"
+title: "কারিমা বই (বাংলা উচ্চারণ ও অর্থ সহ পিডিএফ) | Karima with Bengali pronunciation and meaning Book Pdf"
+description: "কারিমা বা কারীমা বই (বাংলা উচ্চারণ ও অর্থ সহ পিডিএফ), Karima with Bengali pronunciation and meaning Book Pdf"
+pubDate: 2024-03-09T15:22:00.001Z
+tags: ["Mizan Jamaat"]
+slug: "/2022/04/karima-with-bengali-pronunciation-and"
+---
+<center><img alt="কারিমা বই (বাংলা উচ্চারণ ও অর্থ সহ পিডিএফ) | Karima with Bengali pronunciation and meaning Book Pdf" border="0" data-original-height="720" data-original-width="1280" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgsP59wUWxYlO10LpGEDo3iu_icyOR82wV63YFvkwfGSicW0WaKE6FcJH3hLJXamBOIiQUEyecc6RAuJ4Aqfv84wnpITyPCMKQ0mxQa_185XibPxh7rxibeDFeQzXivKAlWmcbwTYxuPXt8WViWJniuSy8DiD2e5_CH6OHp1Keg5mg6GYZ24Y5P80-ueDI/s1600/Karima%20Bangla.png"><h2 class="bhead">কারিমা বই (বাংলা উচ্চারণ ও অর্থ)</h2><h4 class="ahead">করিমা (বাংলা উচ্চারণ ও অর্থ সহ) - হযরত শেখ মুসলেহ উদ্দীন সাদী (রাঃ) | Karima with Bengali pronunciation and meaning Download Karima PDF Book</h4><div id="wrap"><a href="//drive.google.com/file/d/1C1Rv-hKYsZjs1sUPIixwBV5g9gNrvqdB/view" class="btn-slide"><span class="circle"><i class="fa fa-book"></i></span><span class="title">Read</span> <span class="title-hover">Click here</span> </a><a href="//drive.google.com/u/0/uc?id=1C1Rv-hKYsZjs1sUPIixwBV5g9gNrvqdB&amp;export=download" class="btn-slide2"><span class="circle2"><i class="fa fa-cloud-download"></i></span><span class="title2">Download</span> <span class="title-hover2">Click here</span></a></div><br><iframe height="600px" span="" src="https://drive.google.com/file/d/1C1Rv-hKYsZjs1sUPIixwBV5g9gNrvqdB/preview?usp=sharing" width="100%"></iframe><div><hr></div></center>

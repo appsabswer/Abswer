@@ -1,0 +1,9 @@
+---
+image: "./2022-04-gulistan-persian-bengali-allama-sheikh.png"
+title: "গুলিস্তাঁ বই (ফার্সি - বাংলা পিডিএফ) - Gulista Book (Persian - Bengali Pdf)"
+description: "গুলিস্তাঁ বই (ফার্সি - বাংলা পিডিএফ), Gulista Book (Persian - Bengali Pdf)"
+pubDate: 2024-03-09T15:15:00.001Z
+tags: ["Nahubemir Jamaat"]
+slug: "/2022/04/gulistan-persian-bengali-allama-sheikh"
+---
+<center><img alt="গুলিস্তাঁ বই (ফার্সি - বাংলা পিডিএফ) - Gulista Book (Persian - Bengali Pdf)" border="0" data-original-height="720" data-original-width="1280" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjy3KOMVSrxSzaROAm2cYfE7RHRJlUc-EChW5-49RcNiD0Btmrd8VaUNuKmP30Qyuf_ElaCuRhNjyLXAkKaoM6bzJaunR55NGq3qsWwsl3AzonbQA0E0ZA-EAf2M5PnrobnEJKAM2g0zyfCcvYcFB-Q7KeZOEaOf_YTighLOJgH6RXlSdOVYAFBJy5mri0/s1600/Gulista%20Farsi%20Bangla%20pdf.png" title="গুলিস্তাঁ বই (ফার্সি - বাংলা পিডিএফ) - Gulista Book (Persian - Bengali Pdf)"><h2 class="bhead">গুলিস্তাঁ (ফার্সি - বাংলা)</h2><h4 class="ahead">গুলিসতা (ফার্সি - বাংলা) আল্লামা শেখ সা’দী (রহঃ) - Gulistan (Persian - Bengali) Allama Sheikh Saadi (RA)</h4><div id="wrap"><a href="//drive.google.com/file/d/1y15DSjxIE21OksDmP-dsGQld4uGmVenG/view" class="btn-slide"><span class="circle"><i class="fa fa-book"></i></span><span class="title">Read</span> <span class="title-hover">Click here</span> </a><a href="//drive.google.com/u/0/uc?id=1y15DSjxIE21OksDmP-dsGQld4uGmVenG&amp;export=download" class="btn-slide2"><span class="circle2"><i class="fa fa-cloud-download"></i></span><span class="title2">Download</span> <span class="title-hover2">Click here</span></a></div><br><iframe height="600px" span="" src="https://drive.google.com/file/d/1y15DSjxIE21OksDmP-dsGQld4uGmVenG/preview?usp=sharing" width="100%"></iframe><div><hr></div></center>

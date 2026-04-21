@@ -1,0 +1,68 @@
+---
+image: "./2025-01-class-7-science-guide-textbook-2025-pdf.webp"
+title: "Class 7 Science Guide & Textbook (৭ম শ্রেণির বিজ্ঞান নতুন গাইড ও পাঠ্যবই পিডিএফ) 2026 PDF"
+description: "২০২৬ শিক্ষাবর্ষের জন্য সপ্তম শ্রেণির বিজ্ঞান গাইড ও পাঠ্যবই পিডিএফ ডাউনলোড করুন। Abswer.com থেকে সব অধ্যায়ের সৃজনশীল সমাধান ও নোট সংগ্রহ করুন।"
+pubDate: 2025-01-15T16:46:00.011Z
+tags: ["Class 7"]
+slug: "/2025/01/class-7-science-guide-textbook-2025-pdf"
+---
+## Class Seven Science New Textbook and TG Guide 2026 PDF - সপ্তম শ্রেণির বিজ্ঞান নতুন পাঠ্যবই ও গাইড বই ২০২৬ পিডিএফ
+
+সুপ্রিয় শিক্ষার্থী বন্ধুরা, Abswer.com-এ আপনাদের স্বাগতম! বিজ্ঞান আমাদের চারপাশে ঘটে যাওয়া ঘটনার কারণ ও ফলাফল জানতে শেখায়। ২০২৬ শিক্ষাবর্ষের সপ্তম শ্রেণির নতুন বিজ্ঞান বইটিতে জীবজগত, শক্তি, পরিবেশ ও মহাবিশ্ব সম্পর্কে চমৎকার সব তথ্য ও পরীক্ষণ অন্তর্ভুক্ত করা হয়েছে। এই বিষয়গুলো গভীরভাবে বুঝতে হলে সঠিক নির্দেশনার প্রয়োজন।
+
+শিক্ষার্থীদের সুবিধার্থে এবং বিজ্ঞানকে আনন্দের সাথে শেখার জন্য আমরা এই বইয়ের প্রতিটি অধ্যায়ের নির্ভুল গাইড ও পাঠ্যবইয়ের পিডিএফ সংস্করণ নিয়ে এসেছি। Abswer.com সব সময় আপনাদের পাশে আছে সেরা শিক্ষা উপকরণ নিয়ে। আমাদের এই পোস্টে আপনারা বাংলা এবং ইংরেজি উভয় ভার্সনের জন্য আলাদা আলাদা পিডিএফ ফাইল পাবেন, যা খুব সহজেই ডাউনলোড করে অনুশীলন করতে পারবেন।
+
+<center><img alt="Class 7 Science Guide &amp; Textbook (৭ম শ্রেণির বিজ্ঞান নতুন গাইড ও পাঠ্যবই পিডিএফ) 2026 PDF" border="0" width="400" data-original-height="1024" data-original-width="1536" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrooUR9XqvgXWfrzlHb2fFn5JhO3r0XSB3RFbT1lmlrUl4FXAFiGViVDzc6QRtEoWUS85fsPHs0K-8Gt-EOMeS7RUCrnUbi105DWGSvYorWhvFbIdGVzALKb3UYrmL9NW36Bvcgg77OdqUw9mXI5aaN7axgfJCC8az3p6GGlBB8eGLEKQf-DYy7Kc0jXM/s400/Class%207%20Science%20Guide%20&amp;%20Textbook%20PDF.webp"></center>
+
+### কীভাবে PDF ডাউনলোড করবেন?
+
+**ডাউনলোড করার সহজ নিয়ম:**  
+১. নিচের তালিকা থেকে আপনার প্রয়োজনীয় অধ্যায়ের নামের পাশে থাকা পিডিএফ (PDF) আইকনে ক্লিক করুন।  
+২. ফাইলটি গুগল ড্রাইভে ওপেন হলে উপরে ডানদিকের থ্রি-ডট (⋮) মেনুতে ক্লিক করুন।  
+৩. এরপর 'Download' অপশনে ক্লিক করে ফাইলটি আপনার ডিভাইসে সেভ করে নিন।
+
+### ৭ম শ্রেণির বিজ্ঞান গাইড (বাংলা ভার্সন)
+
+নিচে ২০২৬ সালের সিলেবাস অনুযায়ী বাংলা ভার্সনের অধ্যায়ভিত্তিক পিডিএফ ফাইল দেওয়া হলো:
+
+                                                                                     
+
+<table><tbody><tr><th style="text-align:center; width:12%">ক্র.</th><th style="text-align:center; width:70%">৭ম শ্রেণির বিজ্ঞান গাইড অধ্যায়ের নাম (বাংলা ভার্সন)</th><th style="text-align:center; width:18%">পিডিএফ</th></tr></tbody><tbody><tr><td colspan="3" style="text-align:center;background:#e8f0fe;">&nbsp; <b>বিজ্ঞান এর অধ্যায়ের নামের ডানে পিডিএফ আইকনে ক্লিক করলে ঐ অধ্যায়ের পিডিএফ দেখা যাবে</b></td></tr><tr><td style="text-align:center">১</td><td>নিম্নশ্রেণির জীব</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1KxhPINazL1Q_cer4yJETHu8IB1tfnRT5&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">২</td><td>উদ্ভিদ ও প্রাণীর কোষীয় সংগঠন</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1h34ZMbMRO0M_AN_aJ6F9PXNDViWf0v6A&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">৩</td><td>উদ্ভিদের বাহ্যিক বৈশিষ্ট্য</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1yn6MhyY1BKZsgqlUkWjBVuZI0CLUijXz&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">৪</td><td>শ্বসন</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1BOmN10mqwTP5JTGKzLz_fNqY_OVeUYBi&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">৫</td><td>পরিপাকতন্ত্র এবং রক্ত সংবহনতন্ত্র</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1M4FTIT-FP218AKyOEp-jhUSE11BGF60o&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">৬</td><td>পদার্থের গঠন</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1Ac7UlVr46UOND3HsIicYnrbc9PdU1D1U&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">৭</td><td>শক্তির ব্যবহার</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1Jul1r4j2eK1M5u9-wVqSKvhi-6_HAclg&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">৮</td><td>শব্দের কথা</td><td style="text-align:center"><a href="https://drive.google.com/open?id=15m7AXMLVq1Iux1fK_pVLleHIGhUcql_8&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">৯</td><td>তাপ ও তাপমাত্রা</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1w4Td1TNhe3tn4Ck8IvHpehSHMZ1VDNLt&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">১০</td><td>বিদ্যুৎ ও চুম্বকের ঘটনা</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1jDJ3R71d7K61RGysL6YBMMDpZnA0w39h&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">১১</td><td>পারিপার্শ্বিক পরিবর্তন ও বিভিন্ন ঘটনা</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1KCXEVsc7Jpi4bSbP9dwpBBWK70fVMnAv&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">১২</td><td>সৌরজগৎ ও আমাদের পৃথিবী</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1KgCREBRaf38tIv2JxFMWCtkTE5fNwNXS&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">১৩</td><td>প্রাকৃতিক পরিবেশ এবং দূষণ</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1h9JIAsfYEK392RXJt-VwwI0zyRdToMhi&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">১৪</td><td>জলবায়ু পরিবর্তন</td><td style="text-align:center"><a href="https://drive.google.com/open?id=15ulhSXgOrD0yKtUG0LMnzxmitY7R5NlA&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">১৫</td><td>মডেল টেস্ট</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1ymE0vMrwh83zLYLqr00QK94uYMbxMjF9&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr></tbody></table>
+
+  
+
+* * *
+
+  
+
+### Class 7 Science Guide 2026 (English Version)
+
+For English version students, here are the chapter-wise PDF solutions and guides for the 2026 academic year:
+
+                                                                                     
+
+<table><tbody><tr><th style="text-align:center; width:12%">No.</th><th style="text-align:center; width:70%">Class 7 Science Guide Chapter Title (English Version)</th><th style="text-align:center; width:18%">PDF</th></tr></tbody><tbody><tr><td colspan="3" style="text-align:center;background:#e8f0fe;">&nbsp; <b>Click on the PDF icon to view the chapter</b></td></tr><tr><td style="text-align:center">1</td><td>Lower Organisms</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1pAe_INXvPNQSVyPFyurYRixI8UAEe5xu&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">2</td><td>Cellular Organisation of Plants and Animals</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1chXGS3Az5eK_MiBPwelwkaLStoxS-_43&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">3</td><td>External Morphology of Plants</td><td style="text-align:center"><a href="https://drive.google.com/open?id=19nwt6Ujihz2qohwFrAdVzn64Z8Tkue8i&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">4</td><td>Respiration</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1sPzQVm4SJjycWIjyLhEaqQnjmpX86Q05&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">5</td><td>Digestive System and Blood Circulation System</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1mB8coZQLjxAwAeSNZ-ALynU8zk9pCLl1&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">6</td><td>Structure of Matter</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1uLxIMptaw0R8Y9wgxSuLJSQ_PXi7kG4n&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">7</td><td>The Use of Energy</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1-2ly37gzpgIsPyF3gC77DCBxLM2OFXlD&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">8</td><td>About Sound</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1v6ZRzvZNONJlcS2ZxYicifjuOPOWRCnB&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">9</td><td>Heat and Temperature</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1plrBuN_T_uV9SKXL7t0xqS0KxNUfHDy7&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">10</td><td>Phenomena of Electricity and Magnet</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1UyXxUghSlVTll7XB58yQZHX-ibOhgC61&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">11</td><td>Change in Surrounding and Various Incidents</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1rR_P35bkPdDUIj6BKB-QqIfTSMAmzDwi&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">12</td><td>The Solar System and Our Earth</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1LnuQtcHXMj064CAmRNCIX-kAnwG0N4KZ&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">13</td><td>Environment and Pollution</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1u2C0yJDwLPU0582D6c5NiIRmD70Csp13&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">14</td><td>Change of Climate</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1nzVzhUEqDaM0fx87NXkXnvJxk3rpTwtR&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">15</td><td>Model Tests</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1cmciKr9nH3Mf6mb2pvM-eNzERAErloVy&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr></tbody></table>
+
+  
+
+বিজ্ঞান আমাদের যুক্তিবাদী হতে শেখায় এবং নতুন কিছু জানার আগ্রহ তৈরি করে। আশা করি, আমাদের দেওয়া এই গাইড ও পাঠ্যবইগুলো আপনাদের বিজ্ঞান শেখার যাত্রাকে আরও সহজ ও আনন্দদায়ক করবে। Abswer.com সবসময় আপনাদের পাশে আছে, যাতে আপনারা ঘরে বসেই সেরা শিক্ষা উপকরণ বিনামূল্যে পেতে পারেন।
+
+### উপসংহার (Conclusion)
+
+আশা করি, Abswer.com-এর এই পোস্টটি সপ্তম শ্রেণির শিক্ষার্থীদের জন্য ২০২৬ শিক্ষাবর্ষে বিজ্ঞান বিষয়ে ভালো ফলাফল করতে সহায়ক হবে। নিয়মিত অনুশীলন এবং ব্যবহারিক পরীক্ষণের মাধ্যমে আপনারা বিজ্ঞানের রহস্য উদঘাটন করতে পারবেন। যদি অন্য কোনো বিষয়ের গাইড প্রয়োজন হয়, তবে নির্দ্বিধায় কমেন্ট করে জানান। নিয়মিত আপডেটের জন্য আমাদের সাইটটি বুকমার্ক করে রাখুন। সবার জন্য শুভকামনা।
+
+### প্রায়শই জিজ্ঞাসিত প্রশ্নাবলী (FAQ)
+
+**১. এই পিডিএফগুলো কি ২০২৬ সালের নতুন সিলেবাস অনুযায়ী?**  
+হ্যাঁ, জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (NCTB) কর্তৃক প্রণীত ২০২৬ সালের সর্বশেষ সিলেবাস অনুযায়ী এই গাইডগুলো আপডেট করা হয়েছে।
+
+**২. বাংলা ও ইংরেজি ভার্সনের জন্য কি আলাদা ফাইল আছে?**  
+জি, আমরা শিক্ষার্থীদের সুবিধার জন্য বাংলা এবং ইংরেজি উভয় ভার্সনের জন্য আলাদা আলাদা টেবিল ও ডাউনলোড লিংক প্রদান করেছি।
+
+**৩. ফাইলগুলো ডাউনলোড করতে কি কোনো ফি দিতে হবে?**  
+না, Abswer.com-এর সকল স্টাডি মেটেরিয়াল এবং গাইড সম্পূর্ণ বিনামূল্যে ডাউনলোড করা যায়।
+
+**৪. আমি কি এই গাইডগুলো অফলাইনে পড়তে পারব?**  
+অবশ্যই। পিডিএফগুলো ডাউনলোড করে নিলে আপনি ইন্টারনেট ছাড়াই যেকোনো সময় স্মার্টফোন বা কম্পিউটারে পড়তে পারবেন।
+
+Abswer.com এর সাথেই থাকুন এবং নিয়মিত ভিজিট করুন। এই পোস্টটি আপনার বন্ধুদের সাথে শেয়ার করে তাদেরও পড়াশোনায় সাহায্য করুন। ধন্যবাদ!

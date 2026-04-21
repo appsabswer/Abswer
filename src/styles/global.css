@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #456;
+  --color-bg-blog: #aba;
+  --color-link: #258;
+  --color-link-hover: #c63;
+  --color-accent: #ded;
+  --font-blog: "Trebuchet MS", Verdana, Arial, Sans-serif;
+  --max-width-blog: 740px;
+}
+
+@layer base {
+  body {
+    @apply bg-[--color-bg-blog] text-[#333] font-[--font-blog] m-0 p-[20px_10px] text-center antialiased;
+  }
+  
+  a {
+    @apply text-[--color-link] no-underline transition-colors duration-200;
+  }
+  
+  a:hover {
+    @apply text-[--color-link-hover];
+  }
+}
+
+.blog-container {
+  max-width: var(--max-width-blog);
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+
+/* Rounded Header Styles */
+.header-rounded {
+  background-color: var(--color-primary);
+  color: white;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  padding: 8px 0 0 0;
+}
+
+.header-inner {
+  background-color: var(--color-primary);
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+  padding: 0 15px 8px;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+
+
+/* PDF Links */
+a[href$=".pdf"]::after {
+  content: " 📄";
+  font-size: 0.9em;
+}
+
+.post-body a {
+  @apply border-b border-dotted border-[--color-link] hover:border-solid hover:text-[--color-link-hover];
+}

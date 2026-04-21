@@ -1,0 +1,9 @@
+---
+image: "./2020-09-iu-fazil-2018-results.jpg"
+title: "ইসলামী বিশ্ববিদ্যালয়, কুষ্টিয়া এর অধিনে ফাযিল ৩য় বর্ষ পরীক্ষা ২০১৮ এর ফলাফল (প্রকাশ তারিখ: ০৭ সেপ্টেম্বর ২০২০) - Fazil 3rd year exam result 2018, Islamic University"
+description: "ইসলামী বিশ্ববিদ্যালয়, কুষ্টিয়া এর অধিনে ফাযিল ৩য় বর্ষ পরীক্ষা ২০১৮ এর ফলাফল (প্রকাশ তারিখ: ০৭ সেপ্টেম্বর ২০২০) - Fazil 3rd year exam result 2018, Is"
+pubDate: 2020-09-07T09:08:00.002Z
+tags: ["Exam Results"]
+slug: "/2020/09/iu-fazil-2018-results"
+---
+<center><img alt="ইসলামী বিশ্ববিদ্যালয়, কুষ্টিয়া এর অধিনে ফাযিল ৩য় বর্ষ পরীক্ষা ২০১৮ এর ফলাফল (প্রকাশ তারিখ: ০৭ সেপ্টেম্বর ২০২০) - Fazil 3rd year exam result 2018, Islamic University" border="0" data-original-height="720" data-original-width="960" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgFDPwiptiDEOOW-SEQpXH7nBSZhRey78-_OUCRu9pCb74ZyMZGKZLhvgsNKFXHYzsrM57Q1tTNmR26XLBbjrMbZvPnU0uLuw3ZJcJ5Etf2M-PbxdxNiCcU8Rr-IQzaK9weH61F08ohPDo_MaETcoK9Hyz37Xxl4QCmBTuk9QCHso8RBiyZeRe683nz/s16000/2018.jpg" title="ইসলামী বিশ্ববিদ্যালয়, কুষ্টিয়া এর অধিনে ফাযিল ৩য় বর্ষ পরীক্ষা ২০১৮ এর ফলাফল (প্রকাশ তারিখ: ০৭ সেপ্টেম্বর ২০২০) - Fazil 3rd year exam result 2018, Islamic University"><h2>ইসলামী বিশ্ববিদ্যালয়, কুষ্টিয়া এর অধিনে ফাযিল ৩য় বর্ষ পরীক্ষা ২০১৮ এর ফলাফল (প্রকাশ তারিখ: ০৭ সেপ্টেম্বর ২০২০) - Fazil 3rd year exam result 2018, Islamic University</h2><br><h2>ইসলামী বিশ্ববিদ্যালয়, কুষ্টিয়া এর অধিনে সকল মাদ্রাসার ফাযিল ৩য় বর্ষ পরীক্ষা ২০১৮ এর ফলাফল</h2><button class="download"><b><a href="https://drive.google.com/file/d/1FED9P3iy-Jk_h8tS-JeOs-TaV7CXBuli/view">ফাযিল ৩য় বর্ষ ২০১৮ এর ফলাফল ডাউনলোড করুণ</a></b></button></center>

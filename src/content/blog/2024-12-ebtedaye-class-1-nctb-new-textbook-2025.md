@@ -1,0 +1,18 @@
+---
+image: "./2024-12-ebtedaye-class-1-nctb-new-textbook-2025-1.png"
+title: "Ebtedaye Class 1 NCTB New Textbook 2025 PDF - ইবতেদায়ি ১ম শ্রেণির এনসিটিবি নতুন পাঠ্যপুস্তক ২০২৫ পিডিএফ"
+description: "Ebtedaye Class 1 NCTB New Textbook 2025 PDF, ইবতেদায়ি ১ম শ্রেণির এনসিটিবি নতুন পাঠ্যপুস্তক ২০২৫ পিডিএফ"
+pubDate: 2025-01-01T07:20:00Z
+tags: ["Textbooks", "MD Class 1"]
+slug: "/2024/12/ebtedaye-class-1-nctb-new-textbook-2025"
+---
+<center><img alt="Ebtedaye Class 1 NCTB New Textbook 2025 PDF - ইবতেদায়ি ১ম শ্রেণির এনসিটিবি নতুন পাঠ্যপুস্তক ২০২৫ পিডিএফ" border="0" data-original-height="1080" data-original-width="1920" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgT4yZyXsGWOfRH7Tvx9h-5Y6iFGkTjx_XfdIH-wGv-FnQq4ev8KHjoA7mHGkGrxaujOHIKcRVvMoai1ZHRmNxiYlRkKwlTWfAAMmOq8751M93U6SYiymFlGkMQVwDr5mQosivssCFL5nJfGAYhr6IXCohvpQMkJ9UPDPQJYgV8uQYfG27INdOiwtYMCkU/s1600/NCTB%20Ebtedaye%20Class%201%20Textbook%202025%20PDF.PNG"><h2 class="bhead">জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (NCTB) ২০২৫ সালের নতুন শিক্ষাবর্ষের মাদ্রাসার ইবতেদায়ি প্রথম শ্রেণীর পাঠ্যবইয়ের পিডিএফ ডাউনলোড</h2></center>
+
+জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (NCTB) ২০২৫ সালের নতুন শিক্ষাবর্ষের জন্য মাদ্রাসার ইবতেদায়ি ১ম শ্রেণীর পাঠ্যবই প্রকাশ করেছে। এই পাঠ্যবইগুলো শিক্ষার্থীদের পড়াশোনা সহজ ও সৃজনশীলভাবে এগিয়ে নেওয়ার জন্য গুরুত্বপূর্ণ ভূমিকা পালন করবে।  
+আমরা www.abswer.com-এ শিক্ষার্থীদের সুবিধার্থে এই বইগুলোর পিডিএফ ডাউনলোডের সুযোগ প্রদান করছি। এখন, আপনি সহজেই মাদ্রাসার ইবতেদায়ি ১ম শ্রেণীর সকল পাঠ্যবই ডাউনলোড করতে পারবেন।  
+শিক্ষার্থীদের পড়াশোনার প্রতি আগ্রহ সৃষ্টি করতে এবং তাদের জ্ঞান বৃদ্ধি করতে এই বইগুলো সহায়ক হবে। অভিভাবকরা এই সুযোগ গ্রহণ করে সন্তানের শিক্ষার প্রথম ধাপ সঠিকভাবে শুরু করতে পারেন।  
+তাহলে আর দেরি কেন? www.abswer.com-এ ভিজিট করে আজই ২০২৫ সালের ১ম শ্রেণীর পাঠ্যবইয়ের পিডিএফ ডাউনলোড করুন।
+
+### Madrahsa Ebtedaye Class One New NCTB Textbook 2025 PDF Download
+
+<table><tbody><tr><th style="text-align:center; width:12%">ক্র</th><th style="text-align:center; width:70%">পাঠ্যপুস্তকের নাম</th><th style="text-align:center; width:18%">পিডিএফ</th></tr></tbody><tbody><tr><td style="text-align:center">১</td><td>আমার বাংলা বই</td><td style="text-align:center"><a href="https://drive.google.com/file/d/1MTbykaBdc1bTfeqNN5_W0RzPNlG_EVak/view?usp=drive_link"><i class="fa fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">২</td><td>English for Today</td><td style="text-align:center"><a href="https://drive.google.com/file/d/1vLgwbT2DOz8NoVgdZHoSpWvHzYpPPZ-n/view?usp=drive_link"><i class="fa fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">৩</td><td>গণিত</td><td style="text-align:center"><a href="https://drive.google.com/file/d/1UZ0x1s4AGar08nVm9ui71cERwv_MB1rk/view?usp=drive_link"><i class="fa fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">৪</td><td>কুরআন মাজিদ ও তাজভিদ</td><td style="text-align:center"><a href="https://drive.google.com/file/d/1zf5MIClKLODj3VHOJ90WlziDVUgyUBRk/view?usp=drive_link"><i class="fa fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">৫</td><td>আকাইদ ও ফিকহ</td><td style="text-align:center"><a href="https://drive.google.com/file/d/1swNHksMRhc0ypKFJ10tAPcbTOZ-EglFE/view?usp=drive_link"><i class="fa fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">৬</td><td>আদদুরুসুল আরাবিয়্যাহ</td><td style="text-align:center"><a href="https://drive.google.com/file/d/1Vll8p6RZUF9kWOnrG0ZDeU9rPvjevHqK/view?usp=drive_link"><i class="fa fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr></tbody></table>

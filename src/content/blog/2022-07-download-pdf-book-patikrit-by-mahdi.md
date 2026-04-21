@@ -1,0 +1,11 @@
+---
+image: "./2022-07-download-pdf-book-patikrit-by-mahdi.png"
+title: "পথিকৃৎ - আলা হযরত ইমাম আহমাদ রেযা খান (র.) এর সংক্ষিপ্ত পরিচিতি - Patikrit : A short Biography of Ala Hazra Imam Ahmad Reza Khan Book Pdf"
+description: "পথিকৃৎ - আলা হযরত ইমাম আহমাদ রেযা খান (র.) এর সংক্ষিপ্ত পরিচিতি, Patikrit : A short Biography of Ala Hazra Imam Ahmad Reza Khan Book Pdf"
+pubDate: 2024-03-16T09:51:00Z
+tags: ["Islamic E-Books"]
+slug: "/2022/07/download-pdf-book-patikrit-by-mahdi"
+---
+<center><img alt="পথিকৃৎ - আলা হযরত ইমাম আহমাদ রেযা খান (র.) এর সংক্ষিপ্ত পরিচিতি - Patikrit : A short Biography of Ala Hazra Imam Ahmad Reza Khan Book Pdf" border="0" data-original-height="720" data-original-width="1280" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjig-vjobfbHD3cm7iN4tkLVekH9PaXG5jkZufAgV6iIsbM6wkLQ9A7PkvpbBqprjWnB0HgqXDa8fVHBV8YfCtVgGBrwRj0w_XJMqA5qhXKGKsC3V39q7HTtwjTRsrgYJViuurJpKtQhKNiSZMMm2Fb85Dlklln-m0poyX7tfflPTduuoaLPruNjcmuz5c/s1600/Patikrit-%20A%20short%20Biography%20of%20Ala%20Hazra%20Imam%20Ahmad%20Reza%20Khan%20Book%20Pdf.png" title="পথিকৃৎ - আলা হযরত ইমাম আহমাদ রেযা খান (র.) এর সংক্ষিপ্ত পরিচিতি - Patikrit : A short Biography of Ala Hazra Imam Ahmad Reza Khan Book Pdf"><h2 style="background: rgb(255, 255, 255); border-left: 10px solid rgb(255, 0, 119); border-radius: 55px; border-right: 10px solid rgb(255, 0, 119); box-shadow: rgb(202, 201, 201) 0px 2px 10px 0px; color: black; font-size: 18px; font-weight: 600; line-height: 1.7em; padding: 5px; text-align: center; user-select: none;">পথিকৃৎ : জীবনীমূলক বই</h2><h4>পথিকৃৎ - আলা হযরত ইমাম আহমাদ রেযা খান (র.) এর সংক্ষিপ্ত পরিচিতি : লেখক- মাহ্দী গালিব</h4></center>
+
+<center><div id="wrap"><a href="//drive.google.com/file/d/1--gruDpxgEqZZ7nTAwRMA_D8oA9EPKfF/view" class="btn-slide"><span class="circle"><i class="fa fa-book"></i></span><span class="title">Read</span> <span class="title-hover">Click here</span> </a><a href="//drive.google.com/u/0/uc?id=1--gruDpxgEqZZ7nTAwRMA_D8oA9EPKfF&amp;export=download" class="btn-slide2"><span class="circle2"><i class="fa fa-cloud-download"></i></span><span class="title2">Download</span> <span class="title-hover2">Click here</span></a></div><br><iframe height="600px" span="" src="https://drive.google.com/file/d/1--gruDpxgEqZZ7nTAwRMA_D8oA9EPKfF/preview?usp=sharing" width="100%"></iframe><div><hr></div></center>

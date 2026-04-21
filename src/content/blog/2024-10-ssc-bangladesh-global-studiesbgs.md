@@ -1,0 +1,13 @@
+---
+image: "./2024-10-ssc-bangladesh-global-studiesbgs.png"
+title: "এসএসসি বাংলাদেশ ও বিশ্বপরিচয় প্রশ্ন ব্যাংক পিডিএফ - SSC Bangladesh & Global Studies/BGS Questions Bank Pdf"
+description: "এসএসসি বাংলাদেশ ও বিশ্বপরিচয় প্রশ্ন ব্যাংক পিডিএফ, SSC Bangladesh & Global Studies/BGS Questions Bank Pdf"
+pubDate: 2024-10-25T15:24:00.003Z
+tags: ["SSC Supplement"]
+slug: "/2024/10/ssc-bangladesh-global-studiesbgs"
+---
+<center><img alt="এসএসসি স্পেশাল সাপ্লিমেন্ট বাংলাদেশ ও বিশ্বপরিচয় মডেল টেস্ট/টেস্ট পেপার প্রশ্ন-উত্তর পিডিএফ | SSC Special Supplement Bangladesh &amp; Global Studies Model Test/Test Paper Question and Answer PDF" border="0" data-original-height="540" data-original-width="960" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRijOp2NCva235pHk9BUUtsQWTslAJumxG2Urkmoc_huzjcjQlXeiN2-CSG3GJ-oz-x1NzcKrshnD5N1uj6y36_9NwEugN4hRYgOnPth7Tm92Jix5nRdZDzTz96Pid1nyvx9q7b4Vt7m3PdHdFYJHvk6y1z2uJUa3bb97270DaC4LOSbdNBJQc2TqVPTw/s1600/SSC%20Special%20Supplement%20Bangladesh%20&amp;%20Global%20Studies%20Model%20Test%20Question%20and%20Answer%20PDF.png"><h2 class="bhead">এসএসসি স্পেশাল সাপ্লিমেন্ট বাংলাদেশ ও বিশ্বপরিচয় মডেল টেস্ট/টেস্ট পেপার প্রশ্ন-উত্তর পিডিএফ | SSC Special Supplement Bangladesh &amp; Global Studies Model Test/Test Paper Question and Answer PDF</h2></center>
+
+### এসএসসি স্পেশাল সাপ্লিমেন্ট বাংলাদেশ ও বিশ্বপরিচয় অধ্যায়ভিত্তিক মাধ্যমিক ও উচ্চ মাধ্যমিক শিক্ষা বোর্ড ঢাকা, রাজশাহী, কুমিল্লা, যশোর, চট্টগ্রাম, বরিশাল, সিলেট, দিনাজপুর, ময়মনসিংহ বোর্ড এর পরীক্ষার প্রশ্ন ও সমাধান (মূল বইয়ের বাইরে অধ্যায়ভিত্তিক আরও সৃজনশীল প্রশ্ন ও উত্তর এবং বোর্ড প্রশ্নপত্র, মডেল টেস্ট ও শীর্ষস্থানীয় স্কুলের প্রশ্নপত্র ও উত্তরমালা)
+
+<center><div id="wrap"><a href="//drive.google.com/file/d/1r1A5h9pfF_NP-v1cvLZZyNjZgDN1oX1y/view" class="btn-slide"><span class="circle"><i class="fa fa-file-pdf-o"></i></span><span class="title">Read</span> <span class="title-hover">Click here</span> </a><a href="//drive.google.com/u/0/uc?id=1r1A5h9pfF_NP-v1cvLZZyNjZgDN1oX1y&amp;export=download" class="btn-slide2"><span class="circle2"><i class="fa fa-cloud-download"></i></span><span class="title2">Download</span> <span class="title-hover2">Click here</span></a></div><br><iframe height="600px" span="" src="//drive.google.com/file/d/1r1A5h9pfF_NP-v1cvLZZyNjZgDN1oX1y/preview?usp=sharing" width="100%" allow="autoplay" sandbox="allow-forms allow-scripts allow-same-origin allow-downloads"></iframe></center>

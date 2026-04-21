@@ -1,0 +1,13 @@
+---
+image: "./2024-02-esho-fiqah-shikhi-madani-nesab-book-pdf.png"
+title: "এসো ফিকহ শিখি (মাদানী নিসাব) বই পিডিএফ - Esho Fiqah Shikhi (Madani Nesab) Book Pdf"
+description: "এসো ফিক্‌হ শিখি (মাদানী নিসাব) বই পিডিএফ, Esho Fiqah Shikhi (Madani Nesab) Book Pdf"
+pubDate: 2024-03-17T10:23:00.004Z
+tags: ["Madani Nesab"]
+slug: "/2024/02/esho-fiqah-shikhi-madani-nesab-book-pdf"
+---
+<center><img alt="এসো ফিকহ শিখি (মাদানী নিসাব) বই পিডিএফ - Esho Fiqah Shikhi (Madani Nesab) Book Pdf" border="0" data-original-height="720" data-original-width="1280" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZKi1qOuElRXt6SpGq9pL86H5O4-7D6BgjBWcemq0M29wFJNyltViabdy3LVNZ3Q7IEalNE3kbsoMk6ER2dKO-7O1ewiFVVpq7nyqos5YN-QvKa0BHNPdqismmZ4eTMdbQXpGzIvvoLEcPbOvQUFm5WOH-s_qrjFth4WliL2bp9bpE5Hi6jhZg28HTJ14/s1600/Esho%20Fiqah%20Shikhi%20%28Madani%20Nesab%29%20Book%20Post%20Cover.png" title="এসো ফিকহ শিখি (মাদানী নিসাব) বই পিডিএফ - Esho Fiqah Shikhi (Madani Nesab) Book Pdf"><h2 style="background: rgb(255, 255, 255); border-left: 10px solid rgb(255, 0, 119); border-radius: 55px; border-right: 10px solid rgb(255, 0, 119); box-shadow: rgb(202, 201, 201) 0px 2px 10px 0px; color: black; font-size: 18px; font-weight: 600; line-height: 1.7em; padding: 5px; text-align: center; user-select: none;">এসো ফিক্‌হ শিখি (মাদানী নিসাব) বই</h2><h4>এসো ফিক্‌হ শিখি (মাদানী নিসাব) বই পিডিএফ - Esho Fiqah Shikhi (Madani Nesab) Book Pdf</h4></center>
+
+<table style="width:90%"><tbody><tr><td>বইয়ের নামঃ</td><td>এসো ফিক্‌হ শিখি</td></tr><tr><td>বিষয়ঃ</td><td>ফিক্‌হ</td></tr><tr><td>লেখক / অনুবাদকঃ</td><td>আবু তাহের মিসবাহ</td></tr><tr><td>প্রকাশনীঃ</td><td>দারুল কলম</td></tr><tr><td>সাইজঃ</td><td>৪ এমবি</td></tr></tbody></table>
+
+<center><div id="wrap"><a href="//drive.google.com/file/d/1112qplJDNI2cWkDeJ_gERY4-LXregCl7/view" class="btn-slide"><span class="circle"><i class="fa fa-book"></i></span><span class="title">Read</span> <span class="title-hover">Click here</span> </a><a href="//drive.google.com/u/0/uc?id=1112qplJDNI2cWkDeJ_gERY4-LXregCl7&amp;export=download" class="btn-slide2"><span class="circle2"><i class="fa fa-cloud-download"></i></span><span class="title2">Download</span> <span class="title-hover2">Click here</span></a></div><br><iframe height="600px" span="" src="https://drive.google.com/file/d/1112qplJDNI2cWkDeJ_gERY4-LXregCl7/preview?usp=sharing" width="100%"></iframe><div><hr></div></center>

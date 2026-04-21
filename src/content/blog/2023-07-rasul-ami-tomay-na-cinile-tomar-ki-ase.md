@@ -1,0 +1,8 @@
+---
+title: "রাসুল আমি তোমায় না চিনিলে তোমার কি আসে যায় - মাওলানা সেলিম রিয়াদ হক্কানী | Rasul Ami Tomay Na Cinile Tomar Ki Ase Zay - Maulana Selim Riyad Haqqany"
+description: "রাসুল আমি তোমায় না চিনিলে তোমার কি আসে যায় - মাওলানা সেলিম রিয়াদ হক্কানী, Rasul Ami Tomay Na Cinile Tomar Ki Ase Zay - Maulana Selim Riyad Haqqany"
+pubDate: 2023-07-26T16:40:00.008Z
+tags: ["Islamic Lyrics", "Videos"]
+slug: "/2023/07/rasul-ami-tomay-na-cinile-tomar-ki-ase"
+---
+<center><iframe allowfullscreen="true" class="BLOG_video_class" height="350" src="https://www.youtube.com/embed/bYfONPqILqU" width="480" youtube-src-id="bYfONPqILqU"></iframe><br><div style="text-align: center;"><h2>রাসুল আমি তোমায় না চিনিলে তোমার কি আসে যায়<br>কথাঃ মাওলানা সেলিম রিয়াদ হক্কানী</h2><span style="font-size: large;">ইয়া রাসুলাল্লাহ, ইয়া হাবিবাল্লাহ<br>রাসুল আমি তোমায় না চিনিলে, তোমার কি আসে যায়,<br>মোরা তোমায় না চিনিলে, তোমার কি আসে যায়,<br>দোনো জাহান তোমারি, নুরী চরণে ঝুকায় (ঐ)</span></div><div style="text-align: center;"><span style="font-size: large;"><br>তুমি ছিলে জমিনে আর<br>চন্দ্র ছিল আসমানে,<br>মক্কার কাফেরগণে<br>নবুওয়ত প্রমাণে<br>করে তোমায় আবেদন<br>চন্দ্র করতে দ্বিখন্দন<br>দেখে তোমার তরজনি- ইয়া<br>রাসুলাল্লাহ (দ:)<br>চাঁদ হয়ে যায় কোরবানি<br>আশেকের পরিচয় মিলে<br>চির অম্লান হয়ে যায় (ঐ)</span></div><div style="text-align: center;"><span style="font-size: large;"><br>বন-জঙ্গলের বাঘ হরিণ<br>মনে আনতে সুখের বিন<br>তোমার নামে প্রতিদিন<br>দরুদ পড়ে সিমাহীণ<br>তোমায় চিনার মত যে চিনেছে- ইয়া<br>রাসুলাল্লাহ (দ:)<br>পাওয়ার মত সে পেয়েছে,<br>এমন পাওয়া পেয়েছে সে<br>যে পাওয়ার উপমা নাই (ঐ)</span></div></center>

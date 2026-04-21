@@ -1,0 +1,9 @@
+---
+image: "./2022-04-persi-paheli-bengali-urdu-download-pdf.png"
+title: "ফারসী পহেলী বই (বাংলা-উর্দু পিডিএফ) - Persi Paheli Book (Bengali-Urdu Pdf)"
+description: "ফারসী পহেলী বই (বাংলা-উর্দু পিডিএফ), Persi Paheli Book (Bengali-Urdu Pdf)"
+pubDate: 2024-03-09T15:03:00.001Z
+tags: ["Taiseer Jamaat"]
+slug: "/2022/04/persi-paheli-bengali-urdu-download-pdf"
+---
+<center><img alt="ফারসী পহেলী বই (বাংলা-উর্দু পিডিএফ) - Persi Paheli Book (Bengali-Urdu Pdf)" border="0" data-original-height="720" data-original-width="1280" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1teI5fInF8_csROXiIAtpepjidOEPh2FCkczRC2-TD7tyCmcv8DAd5sCPRpuFp20FzwkMg6kDyVBJJY2OkM5_G8GJ6HQzyewIwqgpHvrmsTyAk1sEmHDXCLlp8NH9USaCiXeGoSZ1UrmIwEKoT3Xt-aCnk_K1QrG2WRbNQbPTgpvU81t-5kFYLhg7xpA/s1600/Farsi%20Paheli%20Urdu%20Bangla.png" title="ফারসী পহেলী বই (বাংলা-উর্দু পিডিএফ) - Persi Paheli Book (Bengali-Urdu Pdf)"><h2 class="bhead">ফারসী পহেলী বই</h2><h4 class="ahead">ফারসী পহেলী বই (বাংলা-উর্দু পিডিএফ) মাওলানা সিরাজুল ইসলাম - Persi Paheli Book (Bengali-Urdu Pdf)</h4><div id="wrap"><a href="//drive.google.com/file/d/1816grmZurLOoBfeqWBnPutLwInVNXWbh/view" class="btn-slide"><span class="circle"><i class="fa fa-book"></i></span><span class="title">Read</span> <span class="title-hover">Click here</span> </a><a href="//drive.google.com/u/0/uc?id=1816grmZurLOoBfeqWBnPutLwInVNXWbh&amp;export=download" class="btn-slide2"><span class="circle2"><i class="fa fa-cloud-download"></i></span><span class="title2">Download</span> <span class="title-hover2">Click here</span></a></div><br><iframe height="600px" span="" src="https://drive.google.com/file/d/1816grmZurLOoBfeqWBnPutLwInVNXWbh/preview?usp=sharing" width="100%"></iframe><div><hr></div></center>

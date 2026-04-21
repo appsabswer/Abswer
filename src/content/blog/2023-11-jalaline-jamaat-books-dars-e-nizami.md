@@ -1,0 +1,53 @@
+---
+image: "./2023-11-jalaline-jamaat-books-dars-e-nizami.png"
+title: "Dars e Nizami Jalalain Jamat Book PDF (দরসে নিজামী জালালাইন জামাতের বই - الكتب الدرس النظامي للصف الجلالين)"
+description: "Dars e Nizami Jalalayn Jamat Book PDF, দরসে নিজামী জালালাইন জামাতের বই পিডিএফ,  الكتب الدرس النظامي للصف الجلالين"
+pubDate: 2025-01-31T17:09:00.001Z
+tags: ["Jalaline Jamaat", "Dars-E Nizami"]
+slug: "/2023/11/jalaline-jamaat-books-dars-e-nizami"
+---
+<center><div hidden="" aria-hidden="true"><img alt="Dars e Nizami Jalalain Jamat Book PDF (দরসে নিজামী জালালাইন জামাতের বই - الكتب الدرس النظامي للصف الجلالين)" border="0" data-original-height="1080" data-original-width="1920" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgy4lHo2Vv1nIhAqFsu1DLVdZ9MbfylUKhhxpKDQQqEXcbqj3_F5w9FIfHjohy2Vr0OKa6ozU744htj_hN2Btv1-NjQSgOAqkHCioRDJ3nwvvs4pgV0MXakvzC4q51aVXSH1WIq-DaTJ7RxoEQ_ErU2PJ3jBPmL_YKjlVnNepMavV4KdNFO6i7Vsa33uGE/s1600/Dars-E%20Nizami%20Jalalayn%20Jamat%20Kitab%20Thumbnail.png"></div><h2 class="bhead">Dars e Nizami Jalalayn Jamat Kitab (দরসে নিজামী জালালাইন জামাতের বই - الكتب الدرس النظامي للصف الجلالين)</h2></center>
+
+## দরসে নিজামী কী?
+
+দরসে নিজামী হল মাদ্রাসায় প্রচলিত একটি ঐতিহ্যবাহী ইসলামি শিক্ষা পদ্ধতি, যা মূলত ১৭শ শতকে মোল্লা নিজামউদ্দীন (রহ.) প্রণয়ন করেন। এটি ভারতীয় উপমহাদেশের ইসলামি শিক্ষার একটি গুরুত্বপূর্ণ কাঠামো যা কুরআন, হাদিস, ফিকহ, তাফসীর, উসূল, যুক্তিবিদ্যা, সাহিত্য ইত্যাদির সমন্বয়ে গঠিত।
+
+## জালালাইন জামাত কী?
+
+জালালাইন জামাত দরসে নিজামীর একটি উচ্চ স্তরের জামাত বা শ্রেণি। সাধারণত এটি দরসে নিজামীর ষষ্ঠ বা সপ্তম বর্ষের সমতুল্য। এই স্তরে মূলত কুরআনের তাফসীর, ফিকহ, উসূলুল ফিকহ, আরবি সাহিত্য ও অন্যান্য গুরুত্বপূর্ণ বিষয় শেখানো হয়।
+
+## জালালাইন জামাতের পাঠ্যসূচি ও কিতাবসমূহ
+
+### ১. তাফসীর (কুরআনের ব্যাখ্যা ও বিশ্লেষণ)
+
+*   **তাফসীরে জালালাইন** – ইমাম জালালুদ্দীন মাহালি ও ইমাম জালালুদ্দীন সিউতীর সংকলিত তাফসীর।
+*   **আল-ফাওজুল কাবীর** – শাহ ওয়ালীউল্লাহ (রহ.) এর লিখিত উসূলুত তাফসীর সম্পর্কিত কিতাব।
+
+### ২. ফিকহ (ইসলামি আইন ও বিধান)
+
+*   **আল-হিদায়া (প্রথম ও দ্বিতীয় খণ্ড)** – ইমাম মারগিনানীর প্রসিদ্ধ ফিকহগ্রন্থ।
+*   **কুদুরি শরীফ** – ফিকহের প্রাথমিক পাঠ্যবই।
+
+### ৩. উসূলুল ফিকহ (ফিকহের মূলনীতি ও ব্যাখ্যা)
+
+*   **নূরুল আনওয়ার** – উসূলুল ফিকহের গুরুত্বপূর্ণ কিতাব।
+
+### ৪. আকীদা (বিশ্বাস)
+
+*   **আকীদাতুত তাহাবী** – ইসলামী আকীদার ব্যাখ্যাসমৃদ্ধ কিতাব।
+
+### ৫. আরবি সাহিত্য ও ব্যাকরণ
+
+*   **দিওয়ানে মুতানাব্বী** – আরবি ভাষার শ্রেষ্ঠ কবি মুতানাব্বীর কবিতাসমগ্র।
+
+### জালালাইন জামাতের বৈশিষ্ট্য ও গুরুত্ব
+
+*   গভীর ইসলামি জ্ঞান অর্জন।
+*   শরীয়াহ বিশেষজ্ঞ হওয়ার প্রস্তুতি।
+*   আরবি ভাষায় দক্ষতা বৃদ্ধি।
+
+<script>const books = [ { cover: "//blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiY1lx1VPQwloLNNGpJnav8wfaMTmlj4aHg4ywmJoUQa_9JyVBq5hfU8ua3pABUP-S9MyJVsTU9VrEqE4a_uFodparg-eNVXxY6sY6_WDeDGW0Ri7lwazXQPFt1Mejk_OtvRTgmYNXoaJlOF4WYl1YnTKtAXaRkIFpHsEMSkqsjp89CGKhxaXcPNuqRBug/s200/01.%20Shane%20Nuzul.jpg", nameBengali: "শানে নুযূল", nameArabic: "شان النزول", nameEnglish: "Shane Nuzul", downloadLink: "//drive.google.com/open?id=1Gl4FHajOWTRlpfVy4HVQ9HrrMGHw5H21&amp;usp=drive_copy" },{ cover: "//blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg37DKyCV4MrmIMq5j89mmbsKuNRI42ygZ9NGHghVIyai0yli1NOeWFOlZ8rP90AE5LKqmzHNHESX5mhj40oSshVP9s7J9Mfb1eM_ITubxA_f_TDagJq3QPY2tEqnFgr_PXQ9VR32GdFyAf0PvDRf74ALZ1RETAwJZhlvMQ2yurRXyASu3bTOGceMqVLcA/s200/02.%20Tafseer%20E%20Jalaline.jpg", nameBengali: "তাফসীরে জালালাইন", nameArabic: "تفسير الجلالين", nameEnglish: "Tafseer Jalalain", downloadLink: "/2017/11/tafseer-e-jalalaine-bangla.html" },{ cover: "//blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgg3U5RsVMnm4d-5RAHA4CJEMGdJCzHjfDYYn-CmCVfcfrXF9mL2_0His15cyNm8cWDK8UNU_etxi_hskBECh6qk-z6pjW7CzpSMgCfljlWQ0QZnNbndm5JRNm7tMGewBsBIPAXVvBttX46T8ARpwMaUjAvawFiEZpX1c6t4qIVm09u66I51i1sXPkk6-Q/s200/03.%20Al%20Hidaya%201st%20Part.jpg", nameBengali: "আল হিদায়া", nameArabic: "الهداية", nameEnglish: "Al Hidayah", downloadLink: "/2023/11/al-hidayah-book-1st-2nd-part.html" },{ cover: "//blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEihXBQ5_7qqWz5Xl_pqQ1rt5RqCc3tMIuFWdJtSxD4HMXweUuxQoKUUlh8BKYJkOW7Bdr2_5bhz8DYQ-38Mid023eKQwnoSfPC2wlW3C1arnkmtdRes74G4QNdJ3iEfLLVJ_G4NLiimZDrX1yIvce507kRpmfdq3TVOHWuNEZkGrpGKdPjpMJ_bUwzABTc/s200/05.%20Kashfur%20Razi.jpg", nameBengali: "কাশফুর রাজী", nameArabic: "كشفور راجي", nameEnglish: "Kashfur Raji", downloadLink: "//drive.google.com/open?id=1lLnLIud5a220B2rtCW9tcyFnprSHyUej&amp;usp=drive_copy" },{ cover: "//blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh5RLaZK7ly3uVTMLD3Zgx4EJqoNWOVv-eXm0wsuCUvpj7iE0d_9oIjHHha_OAmEexH6TMKf0m3pfEbtTsknW3aMidI_bCyN5HAJs5nkFbkbPEjJwJwZ53U7zejx_o6l05NIxgcX94tXOT73r_LKBZ5sAUff91OxNBLNlRjSLNb11TGjzVk1Hjx0ksk7Zk/s200/06.%20Al%20Fawzul%20Kabir.jpg", nameBengali: "উসুলিত তাফসীর", nameArabic: "أصول التفسير", nameEnglish: "Usulit Tafsir", downloadLink: "//drive.google.com/open?id=1_KFA-iXgfmiUL41Pq9Eziy9KMWT4A-Wd&amp;usp=drive_copy" },{ cover: "//blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgyULrYDDcWw1VrxTPh6c3eMOTXVf8idYM1hzAsQ7pTt2emZzKFlAMi6or0YfxhX_XlvR5pVFTb-EYj1HRjtvWM9xH0QYAynOdY7pKg2mD0flh9hUUklDVwHj1zQzQerj8mjuzcF4vxC5NUvyDIxOykkCMh-pagGwj8oSnN6TpEHQIjljX5cGZSfTqBmz4/s200/07.%20Dewane%20Mutanabbi.jpg", nameBengali: "দীওয়ানুল মুতানাব্বী", nameArabic: "ديوان المتنبي", nameEnglish: "Diwanul Mutanabbi", downloadLink: "//drive.google.com/open?id=1h4b1PKlkUfwfzhhI3rNQICJ4Lepq-hUL&amp;usp=drive_copy" },{ cover: "//blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4DPqFMiu5rlDC-pTU8GmNU4RZwWcFt7uJRu8BBkZjHRaaiSkBFkbbdJRckWW2BAscobfS0wzb1CTxPnjWPNR8u8BeCBswRAew2Xs9FNU8oI65ky_GmZPV4vCNrBR6vcvg5xFBrR3IMLnYYjZ_V4YDlL-UCmS8ylpHk346c-hX5k1w2j4kmW941rzL0Ac/s200/08.%20Talimul%20Mutallim.jpg", nameBengali: "তালীমুল মুতাআল্লিম", nameArabic: "تعليم المتعلم", nameEnglish: "Talimul Mutallim", downloadLink: "//drive.google.com/open?id=1i6XeD0Dbu7uCVvM_znoIbuF3bR-P0ecW&amp;usp=drive_copy" },{ cover: "//blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi9E9OpueNCJz7jpifM_MIpfsFadU1-HXZQZwFjoTnoxXJn94QPdjnxiiL1pvl2w-lukipSDln-WzftyFcDn0BMUHCxtDv9_vJ8xiJZnw9-QS1aeIFtsYXRNaYwEByJ5h_waJf5hfTIRGrAxBtyDnSmDQw9KRMU9J471GDpfZhFe_nAMcdoUIeV5wLuZ1g/s200/09.%20Kutul%20Akhyar%2001.jpg", nameBengali: "নুরুল আনওয়ার ১ম খন্ড", nameArabic: "نور الانوار الأول", nameEnglish: "Nurul Anwar 1st", downloadLink: "//drive.google.com/open?id=1R2l-NPAqH7p6F3iE4iW-gL0HD4KB3iqP&amp;usp=drive_copy" },{ cover: "//blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhs9U6b4K4ika0aNxdjRwsJ6Z7wRhvmd_8MTp8MoRwSIghyphenhyphen2PBsm7ARaaGqldXbfiFOPACWvkbVw-F-xzXGAnGqOjgRFXKxIOOmcoKvPD-orsuyQiq7z8M9R_62MRGAieKy_1NQMF52g6NEhxTX650ijJnzC1EeSPX4hjKwUOs9eASnI0qrC5YPVtQYzo4/s200/10.%20Lamia.jpg", nameBengali: "লামিয়াতুল মুজিযাত", nameArabic: "لامية المعجزات", nameEnglish: "Lamiatul Mujizat", downloadLink: "//drive.google.com/open?id=1fZpDWFLr6cBGdWDgCK-MNRCZfHaqGrkA&amp;usp=drive_copy" },{ cover: "//blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSPlVbuFJljiqY39vbP0ZelsAWQci1aZ6IYSr7ng9YGBl1z9AiYa5pkpylfrxIMKlxnGnCSQ7L3qxD0wIjXqPMLk9kbMeiQbKFGMAvcZZOAMUoFJn22IqSWXqxiDybCdWPXJ_v1GUnVX-e3FALnliVn3Y0z7eLmExJ0e4e9vr0xMVw08Q1fe-X38Y9ARU/s200/11.%20Mukhtasarul%20Maa-ni.jpg", nameBengali: "মুখতাসারুল মাআনী", nameArabic: "مختصر المعاني", nameEnglish: "Mukhtasarul Maani", downloadLink: "//drive.google.com/open?id=1nTGes-DxOW3VfhaHvY0M_dmJuMgTGfYq&amp;usp=drive_copy" },{ cover: "//blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjik5JWC_iOABgcr10OrqeSMdyXaeFPuBLIfhtCG6MM-vA0PpVyxdZXhdpd_WrKKF4Z7tppYLm8LZ9K7gyyeqOSQlYQqTNdFK0ZPK1BYjzxUf9Dr7ojOsfCpFVMK-A04kBeWIsaXOxVkDKQajseLkY94E0Lq9kc_jPhP4z7TtZNqKcKHH-OSY-zN70vrqU/s200/12.%20Al%20Faizul%20Kaseer.jpg", nameBengali: "আল-ফাওযুল কাবীর", nameArabic: "الفوز الكبير", nameEnglish: "Al-Fauzul Kabir", downloadLink: "//drive.google.com/open?id=1LWhOK1W_fXGg3yZE9Lwgpti6S-cuaSbH&amp;usp=drive_copy" },{ cover: "//blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1n6uJCdm_luiw20Hmtt-NrnxYyoSKlbuUrVtBPtiP93SboJcoHPAseRCiqHYBmr2Dd0HWRRkZ93xMVgWye1473GiMU6mFV8iW5SWcq16MYBmdHBkFmPLwialEEHfqpshyphenhyphenDtw3ZYHSc5G96sEOcgdieMO2mBxTfM8uWwEbPo76cPrbpg8xUGF9ej49mdg/s200/13.%20Seerajee.jpg", nameBengali: "শরহে সিরাজী", nameArabic: "شرح سراجی", nameEnglish: "Sharhe Siraji", downloadLink: "//drive.google.com/open?id=1xWGEuas7gCYxhe-c-NnloSqnuy27_jI6&amp;usp=drive_copy" },{ cover: "//blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiDVEEkJrsF4SoZWO35im1rS8ZvZ7WTsYsomEVMH8KGVQxonwvhosRLmUkhxO9OSGnqFPazsgJJW0aFOfRZ-NiIPODMvm9kYHazMF-3NI192EhTZfaT04tA2U2WPpEh-5fcPrIZ0H6gHZKjctdCzzT-hVOuz9dXLISGDwUTsq9NMDJLV-NHDWFsyA3yT6o/s200/14.%20Anwarul%20Manar%2001.jpg", nameBengali: "আনওয়ারুল মানার ১ম খন্ড", nameArabic: "أنوار المنار الأول", nameEnglish: "Anwarul Manar 1st", downloadLink: "//drive.google.com/open?id=19T2v814mcJXlUdA-CTWZb_bGarxtQjbn&amp;usp=drive_copy" },{ cover: "//blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhggxx5lK89TyNd1UiX3rZHNlaiWnOIQBCx55drR-rvUyoIrn74dbx5lLgdyns1OHFtFIx1FVTQENTrKcQkgZrU19s90P9u89KYN3DGUw-P9XGGr2YV5YvuMi1Iy1OnG8lb8cdy_VIDQZlzg6UlZWQY2yx6OTyJI3wqLJ-GPy0hMs274ydn-cTBZC-dtLI/s200/15.%20Islam%20O%20Adhunik%20Ortho%20Bebostha.jpg", nameBengali: "ইসলাম ও আধুনিক অর্থ ব্যবস্থা", nameArabic: "الإسلام والنظام المالي الحديث", nameEnglish: "Islam o Adhunik Ortha Babosta", downloadLink: "//drive.google.com/open?id=1XEX9u-KkQqTP8ONDTzEYF351gYhgq3Ud&amp;usp=drive_copy" },{ cover: "//blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjC7FicA807DLoGpbl7jx4GfljKcrcSlxLfogZxrJ3PVT0VDTOfekik5YucA7ABldYExeFDtXwoQa03vrwqFcciJsHJY5_ztXix-8L9snxEvy-tbvvL_5lMVqSevE23xI1PY0eyrK8e4tVRsfkdZA5yh9e6S8FjYRf4EvqTG31tJwqXhYXhicQyzrcvoA/s200/16.%20Ashraful%20Hedaya.jpg", nameBengali: "আশরাফুল হিদায়া", nameArabic: "أشرف الهداية", nameEnglish: "Ashraful Hidaya", downloadLink: "/2023/11/ashraful-hedayah-1st-2nd-3rd-4th-part.html" }, ]; const bookContainer = document.getElementById("bookContainer"); books.forEach(book => { const bookCard = document.createElement("div"); bookCard.className = "book-card"; bookCard.innerHTML = ` <img class="book-cover" src="${book.cover}" alt="Book Cover"> <div class="book-details"> <div class="book-title">${book.nameEnglish}</div> <div class="book-name">${book.nameBengali}</div> <div class="book-class">${book.nameArabic}</div> <a class="download-button" href="${book.downloadLink}">Download</a> </div> `; bookContainer.appendChild(bookCard); });</script>
+
+### উপসংহার
+
+দরসে নিজামীর জালালাইন জামাত ইসলামি শিক্ষার একটি গুরুত্বপূর্ণ স্তর, যেখানে কুরআন, হাদিস, ফিকহ, আকীদাহ, আরবি সাহিত্যসহ অন্যান্য বিষয় অধ্যয়ন করা হয়।

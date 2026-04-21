@@ -1,0 +1,67 @@
+---
+image: "./2023-02-math-guide-pdf-ibtedaie-class-3.webp"
+title: "Class 3 Math Solution Guide & Textbook (৩য় শ্রেণির গণিত নতুন সমাধান ও পাঠ্যবই পিডিএফ) 2026 PDF"
+description: "২০২৬ শিক্ষাবর্ষের জন্য তৃতীয় শ্রেণির প্রাথমিক গণিত গাইড ও পাঠ্যবই পিডিএফ ডাউনলোড করুন। Abswer.com থেকে সব অধ্যায়ের সৃজনশীল সমাধান ও অনুশীলনীর উত্তর..."
+pubDate: 2025-01-02T12:41:00.015Z
+tags: ["Class 3"]
+slug: "/2023/02/math-guide-pdf-ibtedaie-class-3"
+---
+## Class Three Elementary Math New Textbook and TG Guide 2025 PDF - তৃতীয় শ্রেণির প্রাথমিক গণিত নতুন পাঠ্যবই ও গাইড বই ২০২৫ পিডিএফ
+
+সুপ্রিয় শিক্ষার্থী বন্ধুরা, Abswer.com-এ আপনাদের স্বাগতম! গণিত ভীতি দূর করে একে আনন্দের বিষয় হিসেবে গ্রহণ করার জন্য সঠিক নির্দেশিকা প্রয়োজন। ২০২৬ শিক্ষাবর্ষের তৃতীয় শ্রেণির নতুন প্রাথমিক গণিত বইটিতে যোগ, বিয়োগ, গুণ, ভাগ এবং জ্যামিতির মতো মৌলিক বিষয়গুলো অত্যন্ত সুন্দরভাবে উপস্থাপন করা হয়েছে।
+
+শিক্ষার্থীদের সুবিধার্থে এবং কঠিন অঙ্কগুলোকে সহজভাবে বোঝার জন্য আমরা এই বইয়ের প্রতিটি অধ্যায়ের নির্ভুল সমাধান ও পাঠ্যবইয়ের পিডিএফ সংস্করণ নিয়ে এসেছি। Abswer.com সব সময় আপনাদের পাশে আছে সেরা শিক্ষা উপকরণ নিয়ে। আমাদের এই পোস্টে আপনারা বাংলা এবং ইংরেজি উভয় ভার্সনের জন্য আলাদা আলাদা পিডিএফ ফাইল পাবেন, যা খুব সহজেই ডাউনলোড করে অনুশীলন করা যাবে।
+
+<center><img alt="Class 3 Math Solution Guide &amp; Textbook (৩য় শ্রেণির গণিত নতুন সমাধান ও পাঠ্যবই পিডিএফ) 2026 PDF" border="0" width="400" data-original-height="1024" data-original-width="1536" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRFG3PYjt4WQ0LondrUE68n_izoWS7WgmxAQwy3hnSt87bYeo_YiV_dhtqXVtdiK6Xcn7YSBCO6wSTMAJJb4WpojAgvtMQeAwJB3I_C4Krrh3ASjEbf-wJcbaMQ2SmCafpir6olThFZmo1svVbcS-tuf61LpD8mD6mW4Xs79EXvLwmMYzMKcuLxs-kMqs/s400/Class%203%20Math%20Solution%20Guide%20&amp;%20Textbook%202026%20PDF.webp"></center>
+
+৩য় শ্রেণির শিক্ষার্থীদের জন্য
+
+নতুন ক্লাস, নতুন পড়াশোনা! আমাদের সাথে যুক্ত হয়ে গাইড ও নোটগুলো সংগ্রহ করে নাও।
+
+[৩য় শ্রেণির WhatsApp স্টাডি গ্রুপ](https://chat.whatsapp.com/Hjk69XfOme40KPnjj08gAL) [৩য় শ্রেণির গাইড বই অ্যাপ](https://play.google.com/store/apps/details?id=com.abswer.class3allguide)
+
+### কীভাবে PDF ডাউনলোড করবেন?
+
+**পাঠ্যবই/গাইডবই কীভাবে ডাউনলোড করবো?**  
+৩য় শ্রেণির প্রাথমিক গণিত বিষয়ের যে অধ্যায়ে ক্লিক করবেন সেটার পিডিএফ ওপেন হবে, অতপর ⋮ মেনু থেকে ডাউনলোড করতে পারবেন। (The PDF of the chapter you click on for Class 3 Elementary Math guide will open, then you can download it from the ⋮ menu.)
+
+### ৩য় শ্রেণির প্রাথমিক গণিত গাইড (বাংলা ভার্সন)
+
+নিচে ২০২৬ সালের সিলেবাস অনুযায়ী বাংলা ভার্সনের অধ্যায়ভিত্তিক পিডিএফ ফাইল দেওয়া হলো:
+
+<table><tbody><tr><th style="text-align:center; width:12%">ক্র.</th><th style="text-align:center; width:70%">৩য় শ্রেণির প্রাথমিক গণিত গাইড অধ্যায়ের নাম (বাংলা ভার্সন)</th><th style="text-align:center; width:18%">পিডিএফ</th></tr></tbody><tbody><tr><td colspan="3" style="text-align:center;background:#e8f0fe;"><b>অধ্যায় বা বিষয়ের নামের ডানে পিডিএফ আইকনে ক্লিক করলে ঐ অংশের পিডিএফ দেখা যাবে</b></td></tr><tr><td style="text-align:center">১</td><td><b>১ম অধ্যায়:</b> সংখ্যা</td><td style="text-align:center"><a href="https://drive.google.com/file/d/1PmtfVPbO7Lbz3ZxTTw9x95t5hF7sAEcO/view?usp=drive_link"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">২</td><td><b>২য় অধ্যায়:</b> যোগ</td><td style="text-align:center"><a href="https://drive.google.com/file/d/1bGUbpCw7AufMCejVSY5aP9iMRVb1huQq/view?usp=drive_link"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">৩</td><td><b>৩য় অধ্যায়:</b> বিয়োগ</td><td style="text-align:center"><a href="https://drive.google.com/file/d/1At3rNkcZxH56xHH2HsArOWMJTJE_-NXI/view?usp=drive_link"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">৪</td><td><b>৪র্থ অধ্যায়:</b> যোগ ও বিয়োগের সম্পর্ক</td><td style="text-align:center"><a href="https://drive.google.com/file/d/19acM3dcl-eWU20Nvcfr3LbUyBNTte0yN/view?usp=drive_link"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">৫</td><td><b>৫ম অধ্যায়:</b> গুণ</td><td style="text-align:center"><a href="https://drive.google.com/file/d/1o4Ygwwty6heZJvC-LaPiKhpJAdiGWod1/view?usp=drive_link"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">৬</td><td><b>৬ষ্ঠ অধ্যায়:</b> ভাগ</td><td style="text-align:center"><a href="https://drive.google.com/file/d/1DhmZUmk07g4CSeD76TuQceYoCQiWrqEM/view?usp=drive_link"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">৭</td><td><b>৭ম অধ্যায়:</b> গুণ ও ভাগের সম্পর্ক</td><td style="text-align:center"><a href="https://drive.google.com/file/d/1pt7ej5AAmgXsYb_LyTK4pnIb1PeCBk13/view?usp=drive_link"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">৮</td><td><b>৮ম অধ্যায়:</b> যোগ, বিয়োগ, গুণ ও ভাগসংক্রান্ত সমস্যা</td><td style="text-align:center"><a href="https://drive.google.com/file/d/1TzZzUAjwFWZlqcmL5QI_dyKYohVth2Vt/view?usp=drive_link"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">৯</td><td><b>৯ম অধ্যায়:</b> ভগ্নাংশ</td><td style="text-align:center"><a href="https://drive.google.com/file/d/1r4vPcoddqtGiyzqKTGq8--RLuhmi4xkK/view?usp=drive_link"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">১০</td><td><b>১০ম অধ্যায়:</b> বাংলাদেশি মুদ্রা</td><td style="text-align:center"><a href="https://drive.google.com/file/d/13rqr_mxpLtu8744hpR02NaqwHBLqUhwi/view?usp=drive_link"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">১১</td><td><b>১১শ অধ্যায়:</b> পরিমাপ</td><td style="text-align:center"><a href="https://drive.google.com/file/d/1XprR_OWbone6GRuqU-hhjAdzpsdHApT0/view?usp=drive_link"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">১২</td><td><b>১২শ অধ্যায়:</b> জ্যামিতি</td><td style="text-align:center"><a href="https://drive.google.com/file/d/1CT7h3lSfXuumR8tzb5_LLvkN3ie6l2yP/view?usp=drive_link"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">১৩</td><td><b>১৩শ অধ্যায়:</b> উপাত্ত সংগ্রহ ও বিন্যস্তকরণ</td><td style="text-align:center"><a href="https://drive.google.com/file/d/1MYiIDyXu44-vgN6qZY3kibs4grcN8d3d/view?usp=drive_link"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">১৪</td><td><b>মডেল টেস্ট:</b> লিখিত পরীক্ষা ও উত্তরমালা</td><td style="text-align:center"><a href="https://drive.google.com/file/d/1yAyNJU_1lzajIen-iVSm9Zi-lpY2ZOkq/view?usp=drive_link"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr></tbody></table>
+
+  
+  
+
+### Class 3 Elementary Mathematics Guide 2026 (English Version)
+
+For English version students, here are the chapter-wise PDF solutions and guides for the 2026 academic year:
+
+   
+
+<table><tbody><tr><th style="text-align:center; width:12%">SL.</th><th style="text-align:center; width:70%">Class 3 Primary Mathematics Guide Chapter Titles (English Version)</th><th style="text-align:center; width:18%">PDF</th></tr></tbody><tbody><tr><td style="text-align:center">01</td><td><b>Chapter 1:</b> Numbers</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1AJaqgmNA1w52TwBjxlz1ure9hKl_QSVT&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">02</td><td><b>Chapter 2:</b> Addition</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1L3QqtMwnxLyqOCcr_hQRO4DxX2m8gXgO&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">03</td><td><b>Chapter 3:</b> Subtraction</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1zpOMvUeH83VUzBTgS5cUc7rFav_Fz7Id&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">04</td><td><b>Chapter 4:</b> Relation between addition and subtraction</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1ubjoMbHKnmCDI0iZdG7sLyEKnksNGCM-&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">05</td><td><b>Chapter 5:</b> Multiplication</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1K2uHKXXtZHonhZ-EuXYamTT5Kjq0GJpq&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">06</td><td><b>Chapter 6:</b> Division</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1RdgOTVKOBDPsvQtnsvy59DJoQdBWLQaY&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">07</td><td><b>Chapter 7:</b> Relation between multiplication and division</td><td style="text-align:center"><a href="https://drive.google.com/open?id=14iq0u8xOm502TGiBi8vTrD1Kl3FXYphH&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">08</td><td><b>Chapter 8:</b> Problems related to addition, subtraction, multiplication and division</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1O2iu7PPo08td6fWVHx0bpaqgiE05dndi&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">09</td><td><b>Chapter 9:</b> Fraction</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1Mbh6NSR2q_wvUJ1e1wGwi-9j7TfDmpiA&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">10</td><td><b>Chapter 10:</b> Bangladeshi currency</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1R2_Ln6WCgzxcgAfopz3DqIw5p816zsjX&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">11</td><td><b>Chapter 11:</b> Measurement</td><td style="text-align:center"><a href="https://drive.google.com/open?id=191H9T4TGCEjSQn1wDQXNK5NcfP56Ydqc&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">12</td><td><b>Chapter 12:</b> Geometry</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1oHzJWu_5tDQXcAJgxnzGEHEUI4U4nFE-&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">13</td><td><b>Chapter 13:</b> Data collection and arrangement</td><td style="text-align:center"><a href="https://drive.google.com/open?id=1E-lwi_UAkET5vyTaGZNcUojp8IMiz-5F&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr><tr><td style="text-align:center">14</td><td><b>Model Tests:</b> EV Class 3 Math</td><td style="text-align:center"><a href="https://drive.google.com/open?id=18O9S5dNB3vImhtkt3Dr-ATsZ5N1DBsYb&amp;usp=drive_copy"><i class="fas fa-file-pdf-o" style="font-size:36px;color:var(--linkC)"></i></a></td></tr></tbody></table>
+
+  
+
+গণিত চর্চার বিষয়। আশা করি, আমাদের দেওয়া এই গাইড ও পাঠ্যবইগুলো আপনাদের নিয়মিত অনুশীলনে এবং গাণিতিক দক্ষতা বৃদ্ধিতে গুরুত্বপূর্ণ ভূমিকা পালন করবে। Abswer.com সবসময় আপনাদের পাশে আছে, যাতে আপনারা ঘরে বসেই সেরা শিক্ষা উপকরণ বিনামূল্যে পেতে পারেন।
+
+### উপসংহার (Conclusion)
+
+আশা করি, Abswer.com-এর এই পোস্টটি তৃতীয় শ্রেণির শিক্ষার্থীদের জন্য ২০২৬ শিক্ষাবর্ষে গণিত বিষয়ে ভালো ফলাফল করতে সহায়ক হবে। নিয়মিত অনুশীলন এবং সঠিক পদ্ধতি অনুসরণ করলে গণিত হয়ে উঠবে আপনাদের প্রিয় বিষয়। যদি অন্য কোনো বিষয়ের গাইড প্রয়োজন হয়, তবে নির্দ্বিধায় কমেন্ট করে জানান। নিয়মিত আপডেটের জন্য আমাদের সাইটটি বুকমার্ক করে রাখুন। সবার জন্য শুভকামনা।
+
+### প্রায়শই জিজ্ঞাসিত প্রশ্নাবলী (FAQ)
+
+**১. এই পিডিএফগুলো কি ২০২৬ সালের নতুন সিলেবাস অনুযায়ী?**  
+হ্যাঁ, জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (NCTB) কর্তৃক প্রণীত ২০২৬ সালের সর্বশেষ সিলেবাস অনুযায়ী এই গাইডগুলো আপডেট করা হয়েছে।
+
+**২. বাংলা ও ইংরেজি ভার্সনের জন্য কি আলাদা ফাইল আছে?**  
+জি, আমরা শিক্ষার্থীদের সুবিধার জন্য বাংলা এবং ইংরেজি উভয় ভার্সনের জন্য আলাদা আলাদা টেবিল ও ডাউনলোড লিংক প্রদান করেছি।
+
+**৩. ফাইলগুলো ডাউনলোড করতে কি কোনো ফি দিতে হবে?**  
+না, Abswer.com-এর সকল স্টাডি মেটেরিয়াল এবং গাইড সম্পূর্ণ বিনামূল্যে ডাউনলোড করা যায়।
+
+**৪. আমি কি এই গাইডগুলো অফলাইনে পড়তে পারব?**  
+অবশ্যই। পিডিএফগুলো ডাউনলোড করে নিলে আপনি ইন্টারনেট ছাড়াই যেকোনো সময় স্মার্টফোন বা কম্পিউটারে পড়তে পারবেন।
+
+Abswer.com এর সাথেই থাকুন এবং নিয়মিত ভিজিট করুন। এই পোস্টটি আপনার বন্ধুদের সাথে শেয়ার করে তাদেরও পড়াশোনায় সাহায্য করুন। ধন্যবাদ!

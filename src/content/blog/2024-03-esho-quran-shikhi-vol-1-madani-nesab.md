@@ -1,0 +1,13 @@
+---
+image: "./2024-03-esho-quran-shikhi-vol-1-madani-nesab.png"
+title: "এসো কোরআন শিখি প্রথম খন্ড (মাদানী নিসাব) বই পিডিএফ - Esho Quran Shikhi Vol-1 (Madani Nesab) Book Pdf"
+description: "এসো কোরআন শিখি প্রথম খন্ড (মাদানী নিসাব) বই পিডিএফ, Esho Quran Shikhi Vol-1 (Madani Nesab) Book Pdf"
+pubDate: 2024-03-17T12:06:00.005Z
+tags: ["Madani Nesab"]
+slug: "/2024/03/esho-quran-shikhi-vol-1-madani-nesab"
+---
+<center><img alt="এসো কোরআন শিখি প্রথম খন্ড (মাদানী নিসাব) বই পিডিএফ - Esho Quran Shikhi Vol-1 (Madani Nesab) Book Pdf" border="0" data-original-height="720" data-original-width="1280" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhSV3VEWvS1V7FGxAx3n8-Ev5AW0ayI5pon8nO0krdWtgS4vs2r3Elw31fBdqmltsET-zAAhFDhHQDUO8RW8yC-ZLznHoAQ_qMntBTYli-d6N3KxjmSRBa5c7ax-H1-N6ZDbnvhlIF6pUIeJdyfNfiVSlw1h13fmm_5OIoPvANwzqUD1KyRfzuGWWOrb-4/s1600/Esho%20Quran%20Shikhi%20Vol-1%20%28Madani%20Nesab%29%20Book%20Post%20Cover.png" title="এসো কোরআন শিখি প্রথম খন্ড (মাদানী নিসাব) বই পিডিএফ - Esho Quran Shikhi Vol-1 (Madani Nesab) Book Pdf"><h2 style="background: rgb(255, 255, 255); border-left: 10px solid rgb(255, 0, 119); border-radius: 55px; border-right: 10px solid rgb(255, 0, 119); box-shadow: rgb(202, 201, 201) 0px 2px 10px 0px; color: black; font-size: 18px; font-weight: 600; line-height: 1.7em; padding: 5px; text-align: center; user-select: none;">এসো কোরআন শিখি প্রথম খন্ড (মাদানী নিসাব) বই</h2><h4>এসো কোরআন শিখি প্রথম খন্ড (মাদানী নিসাব) বই পিডিএফ - Esho Quran Shikhi Vol-1 (Madani Nesab) Book Pdf</h4></center>
+
+<table style="width:90%"><tbody><tr><td>বইয়ের নামঃ</td><td>এসো কোরআন শিখি প্রথম খন্ড</td></tr><tr><td>বিষয়ঃ</td><td>কুরআন তরজমা</td></tr><tr><td>লেখক / অনুবাদকঃ</td><td>আবু তাহের মিসবাহ</td></tr><tr><td>প্রকাশনীঃ</td><td>দারুল কলম</td></tr><tr><td>সাইজঃ</td><td>৭ এমবি</td></tr></tbody></table>
+
+<center><div id="wrap"><a href="//drive.google.com/file/d/10h4ZP_1iszPfl5zAcAnfU99k34xKXdvD/view" class="btn-slide"><span class="circle"><i class="fa fa-book"></i></span><span class="title">Read</span> <span class="title-hover">Click here</span> </a><a href="//drive.google.com/u/0/uc?id=10h4ZP_1iszPfl5zAcAnfU99k34xKXdvD&amp;export=download" class="btn-slide2"><span class="circle2"><i class="fa fa-cloud-download"></i></span><span class="title2">Download</span> <span class="title-hover2">Click here</span></a></div><br><iframe height="600px" span="" src="//drive.google.com/file/d/10h4ZP_1iszPfl5zAcAnfU99k34xKXdvD/preview?usp=sharing" width="100%"></iframe><div><hr></div></center>

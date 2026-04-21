@@ -1,0 +1,26 @@
+---
+interface Props {
+	title: string;
+	description: string;
+}
+
+const { title, description } = Astro.props;
+---
+
+<header id="header" class="header-rounded">
+	<div class="header-inner">
+		<h1 id="blog-title" class="m-0 p-[10px_30px_5px] text-[200%] leading-[1.2em]">
+			<a href="/" class="text-white hover:text-white no-underline">{title}</a>
+		</h1>
+		<p id="description" class="m-0 p-[5px_30px_10px] text-[94%] leading-[1.5em] text-white/90">
+			{description}
+		</p>
+	</div>
+</header>
+
+<style>
+	/* Replicating the "Rounders" specific header spacing */
+	#blog-title {
+		font-weight: bold;
+	}
+</style>

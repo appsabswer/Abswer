@@ -1,0 +1,9 @@
+---
+image: "./2022-04-sahoj-sharhe-miate-amel-easy.png"
+title: "সহজ শরহে মিয়াতে আ’মেল বই (সহজ অনুবাদ, তারকীব ও ব্যাখ্যা বাংলা পিডিএফ) - Sahoj Sharhe Miate Amel Bangla (Easy Translation, Interpretation and Interpretation Bangla Pdf)"
+description: "সহজ শরহে মিয়াতে আ’মেল বই (সহজ অনুবাদ, তারকীব ও ব্যাখ্যা বাংলা পিডিএফ), Sahoj Sharhe Miate Amel Bangla (Easy Translation, Interpretation)"
+pubDate: 2024-03-10T01:09:00.001Z
+tags: ["Nahubemir Jamaat"]
+slug: "/2022/04/sahoj-sharhe-miate-amel-easy"
+---
+<center><img alt="সহজ শরহে মিয়াতে আ’মেল বই (সহজ অনুবাদ, তারকীব ও ব্যাখ্যা বাংলা পিডিএফ) - Sahoj Sharhe Miate Amel Bangla (Easy Translation, Interpretation and Interpretation Bangla Pdf)" border="0" data-original-height="720" data-original-width="1280" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgb_eLbZtdtFSN3DugYvymbs-BGLvEYpqyHAfXSf8Nl-v6aIiimo0gVSnSSKUb8GqdLn64VM9KwyNOvAjKyUv_cutWYTAAS834MkZzChesuHPEtDOOC1V1z_WBB79lLQgonXLaUOHegqsW4huWwPwqM7OO8mtgo5VyXX9KCe82saBIyZwP4Rg_X7BpO9vg/s1600/Sharhe%20Miate%20Amel%20Post%20Cover.png"><h2 class="bhead">সহজ শরহে মিয়াতে আ’মেল</h2><h4 class="ahead">সহজ শরহে মিয়াতে আ’মেল বই (সহজ অনুবাদ, তারকীব ও ব্যাখ্যা বাংলা পিডিএফ) - Sahoj Sharhe Miate Amel Bangla (Easy Translation, Interpretation and Interpretation Bangla Pdf)</h4><div id="wrap"><a href="//drive.google.com/file/d/1tJbNuE-sEzAXXH-hjFfA5NAIgIixbuhJ/view" class="btn-slide"><span class="circle"><i class="fa fa-book"></i></span><span class="title">Read</span> <span class="title-hover">Click here</span> </a><a href="//drive.google.com/u/0/uc?id=1tJbNuE-sEzAXXH-hjFfA5NAIgIixbuhJ&amp;export=download" class="btn-slide2"><span class="circle2"><i class="fa fa-cloud-download"></i></span><span class="title2">Download</span> <span class="title-hover2">Click here</span></a></div><br><iframe height="600px" span="" src="https://drive.google.com/file/d/1tJbNuE-sEzAXXH-hjFfA5NAIgIixbuhJ/preview?usp=sharing" width="100%"></iframe><div><hr></div></center>

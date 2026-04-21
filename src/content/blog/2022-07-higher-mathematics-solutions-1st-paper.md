@@ -1,0 +1,11 @@
+---
+image: "./2022-07-higher-mathematics-solutions-1st-paper.jpg"
+title: "উচ্চতর গণিত ১ম পত্র সমাধান - একাদশ-দ্বাদশ, এইচএসসি  ও আলিম শ্রেণির বই | Higher Mathematics Solutions 1st Paper - Class XI-XII, HSC and Alim Class Book PDF"
+description: "উচ্চতর গণিত ১ম পত্র সমাধান - একাদশ-দ্বাদশ, এইচএসসি  ও আলিম শ্রেণির বই | Higher Mathematics Solutions 1st Paper - Class XI-XII, HSC and Alim Class Book"
+pubDate: 2022-07-22T03:06:00.019Z
+tags: ["HSC Science", "Class Alim"]
+slug: "/2022/07/higher-mathematics-solutions-1st-paper"
+---
+<center><img alt="উচ্চতর গণিত ১ম পত্র সমাধান - একাদশ-দ্বাদশ, এইচএসসি  ও আলিম শ্রেণির বই | Higher Mathematics Solutions 1st Paper - Class XI-XII, HSC and Alim Class Book PDF" border="0" data-original-height="2500" data-original-width="3500" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjUnb_t59TaYg11cwYw_kGFqT9Fn9vDC27WYMubT2vOmOLn14j23OSqNYVQtyCH9bXA6SofP-cRb-t8fJqEx17JUKJXpSb9oANSEGm0EoPG92ZRUVDaQpChxWkHhwv4vTnD1A_5m2EA0HwMpmhRVaJpDhrLvWLipSj7HUmhtR7VPgqoCHGKjr64soIC/s16000/Higher%20Math%201st%20Paper%20Solution%20(HSC-Alim).jpg" title="উচ্চতর গণিত ১ম পত্র সমাধান - একাদশ-দ্বাদশ, এইচএসসি  ও আলিম শ্রেণির বই | Higher Mathematics Solutions 1st Paper - Class XI-XII, HSC and Alim Class Book PDF"><span></span><h2 class="bhead">উচ্চতর গণিত (প্রথম পত্র) সমাধান - মোঃ কেতাব উদ্দীন | একাদশ-দ্বাদশ, এইচএসসি ও আলিম শ্রেণির বই | Higher Mathematics Solutions 1st Paper - Class XI-XII, HSC and Alim Class Book PDF</h2></center>
+
+<center><div id="wrap"><a href="//drive.google.com/file/d/1-75YS8sbO-9rHo0uCEtXCyEryhRVeLom/view" class="btn-slide"><span class="circle"><i class="fa fa-book"></i></span><span class="title">Read</span> <span class="title-hover">Click here</span> </a><a href="//drive.google.com/u/0/uc?id=1-75YS8sbO-9rHo0uCEtXCyEryhRVeLom&amp;export=download" class="btn-slide2"><span class="circle2"><i class="fa fa-cloud-download"></i></span><span class="title2">Download</span> <span class="title-hover2">Click here</span></a></div><br><iframe height="600px" span="" src="//drive.google.com/file/d/1-75YS8sbO-9rHo0uCEtXCyEryhRVeLom/preview?usp=sharing" width="100%"></iframe><div><hr><span></span></div></center>

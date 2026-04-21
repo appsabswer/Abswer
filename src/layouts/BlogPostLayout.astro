@@ -1,0 +1,85 @@
+---
+import { Image } from 'astro:assets';
+import BaseLayout from './BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Sidebar from '../components/Sidebar.astro';
+import Footer from '../components/Footer.astro';
+
+interface Props {
+	title: string;
+	description?: string;
+	pubDate?: Date;
+	image?: any;
+}
+
+const { title, description, pubDate, image } = Astro.props;
+
+// Blog Info from current metadata
+const blogTitle = "Abswer.com - The Largest e-Learning Platform";
+const blogDescription = "The Largest e-Learning Platform in Bangladesh";
+---
+
+<BaseLayout title={`${title} | ${blogTitle}`} description={description}>
+	<Header title={blogTitle} description={blogDescription} />
+
+	<div class="flex flex-col md:flex-row gap-0 mt-[15px]">
+		<!-- Main Content Area -->
+		<main id="main" class="w-full md:w-[485px] bg-white rounded-t-[10px] pb-3 shadow-sm">
+			<div class="bg-white rounded-t-[10px] p-[10px_0_0]">
+				<div class="p-[0_13px_10px]">
+					<article class="post mt-1 px-[13px] border-y border-dotted border-[#bbb]">
+						{pubDate && (
+							<header class="date-header text-[85%] leading-[2em] uppercase tracking-widest text-[#357] mt-4">
+								{pubDate.toLocaleDateString('en-BD', { day: 'numeric', month: 'long', year: 'numeric' })}
+							</header>
+						)}
+						<h1 class="post-title m-0 text-[135%] leading-[1.5em] text-[#333] border-x border-b border-dotted border-[#bbb] p-[2px_14px_2px_29px] bg-[url('https://resources.blogblog.com/blogblog/data/rounders/icon_arrow.gif')] bg-no-repeat bg-[10px_.5em]">
+							{title}
+						</h1>
+
+						{image && (
+							<div class="post-thumbnail mt-4 px-[29px]">
+								<img src={image.startsWith('./') ? image.replace('./', `/src/content/blog/`) : image} alt={title} width="450" class="rounded-lg shadow-sm border border-gray-200 h-auto" loading="lazy" />
+							</div>
+						)}
+						
+						<div class="post-body border-x border-dotted border-[#bbb] border-b-white p-[10px_14px_1px_29px] leading-relaxed text-[16px]">
+							<slot />
+						</div>
+
+						<footer class="post-footer bg-[#ded] m-0 p-[2px_14px_2px_29px] border border-dotted border-[#bbb] border-b-[#eee] text-right text-[100%] leading-[1.5em] text-[#666]">
+							<em>Posted by Admin</em>
+						</footer>
+					</article>
+				</div>
+			</div>
+		</main>
+
+		<!-- Sidebar Area -->
+		<Sidebar />
+	</div>
+
+	<Footer />
+</BaseLayout>
+
+<style is:global>
+	/* Styles to support original Blogger HTML content classes */
+	.post-body p {
+		margin-bottom: 0.75rem;
+	}
+	.post-body img {
+		display: block;
+		margin: 0.5rem auto;
+		padding: 4px;
+		border: 1px solid #ccc;
+		max-width: 100%;
+		height: auto;
+	}
+	.post-body blockquote {
+		margin: 1rem 0;
+		padding: 0.25rem 1rem;
+		border-top: 1px dotted #ccc;
+		border-bottom: 1px dotted #ccc;
+		color: #666;
+	}
+</style>

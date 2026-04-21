@@ -1,0 +1,9 @@
+---
+image: "./2022-04-al-ifadat-sharhe-mirkat-arabic-bangla.png"
+title: "আল ইফাদাত শরহে মিরকাত বই (আরবি-বাংলা পিডিএফ) | Al-Ifadat Sharhe Mirkat Book (Arabic-Bangla Pdf)"
+description: "আল ইফাদাত শরহে মিরকাত বই (আরবি-বাংলা পিডিএফ), Al-Ifadat Sharhe Mirkat Book (Arabic-Bangla Pdf)"
+pubDate: 2024-03-09T15:09:00.001Z
+tags: ["Kafia Jamaat"]
+slug: "/2022/04/al-ifadat-sharhe-mirkat-arabic-bangla"
+---
+<center><img alt="আল ইফাদাত শরহে মিরকাত বই (আরবি-বাংলা পিডিএফ) | Al-Ifadat Sharhe Mirkat Book (Arabic-Bangla Pdf)" border="0" data-original-height="720" data-original-width="1280" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiOcCKRk0xL25Z95WJeAWFHJxfnvXd_ZH6v3IV1mHfGNF85aGcFR4Bw07-mgaM8sKsJRWTWzXBARi9MR2hOx7l9eOakfdjrc7UN91KL9ty2HVtZBsRHelpa9oRZDT0kcnPpXCqGqWhY_Q6xihQ4an_HeFFSoUrb7X8qd45Xf0jzXJqJbCeZ7_mmkgcHMFE/s1600/Sharhe%20Mirkat.png" title="আল ইফাদাত শরহে মিরকাত বই (আরবি-বাংলা পিডিএফ) | Al-Ifadat Sharhe Mirkat Book (Arabic-Bangla Pdf)"><h2 class="bhead">আল ইফাদাত শরহে মিরকাত</h2><h4 class="ahead">আল ইফাদাত শরহে মিরকাত বই (আরবি-বাংলা পিডিএফ) | Al-Ifadat Sharhe Mirkat Book (Arabic-Bangla Pdf)</h4><div id="wrap"><a href="//drive.google.com/file/d/1nk585AXKgFSuhCmd-p1NazJfWqHG6Twb/view" class="btn-slide"><span class="circle"><i class="fa fa-book"></i></span><span class="title">Read</span> <span class="title-hover">Click here</span> </a><a href="//drive.google.com/u/0/uc?id=1nk585AXKgFSuhCmd-p1NazJfWqHG6Twb&amp;export=download" class="btn-slide2"><span class="circle2"><i class="fa fa-cloud-download"></i></span><span class="title2">Download</span> <span class="title-hover2">Click here</span></a></div><br><iframe height="600px" span="" src="https://drive.google.com/file/d/1nk585AXKgFSuhCmd-p1NazJfWqHG6Twb/preview?usp=sharing" width="100%"></iframe><div><hr></div></center>
