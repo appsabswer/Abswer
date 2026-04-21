@@ -1,0 +1,107 @@
+blog_publishing_mode,blog_admin_permission,blog_author_permission,blog_reader_permission,blog_by_post_archiving,blog_name,blog_description,blog_send_email,blog_adult_content,blog_analytics_account_number,blog_archive_date_format,blog_date_format,blog_time_stamp_format,blog_archive_frequency,blog_locale,blog_time_zone,blog_read_access_mode,blog_use_lightbox,blog_per_post_feed,blog_post_feed,blog_convert_line_breaks,blog_ideas_panel_opt_out,blog_feed_redirect_url,blog_subdomain,blog_float_alignment,blog_searchable,blog_email_post_links,blog_max_num,blog_max_unit,blog_show_url,blog_quick_editing,blog_comment_access,blog_comment_captcha,blog_comment_email,blog_comment_feed,blog_comment_form_location,blog_comment_moderation,blog_comment_moderation_delay,blog_comment_moderation_email,blog_comment_profile_images,blog_comments_allowed,blog_comments_time_stamp_format,blog_default_comments_mode,blog_comment_message,blog_custom_ads_txt,blog_custom_ads_txt_enabled,blog_custom_page_not_found,blog_custom_robots_txt,blog_custom_robots_txt_enabled,blog_meta_description,blog_meta_description_enabled,blog_post_feed_footer,blog_post_template,blog_jump_text,email_for_posting,publish_email_posts,visible_on_profile_page,stats_timeframe,navbar_type,web_fonts,current_layout_type,show_mobile_view,mobile_skin,mobile_skin_variant,adsense_prefs
+HOSTED,abswerit@gmail.com,,,true,Abswer.com - The Largest e-Learning Platform,"Abswer.com is a leading educational platform in Bangladesh providing study guides, exam preparation resources, and learning materials for school, madrasa and university students.",,false,G-JKQLK8EWF7,9,12,15,MONTHLY,en,Asia/Dhaka,PUBLIC,true,FULL,FULL,,,,abswer,true,true,false,8,POSTS,true,false,BLOGGER,true,,FULL,EMBEDDED_IFRAME,ENABLED,14,abswer@yahoo.com,true,false,15,DEFAULT_HAVE_COMMENTS,"Assalamu Alaikum Wa Rahmatullah
+Greetings!
+Provide your feedback.","google.com, pub-6432548070923873, DIRECT, f08c47fec0942fa0",true,,"# all user agents
+User-agent: *
+
+Disallow: /search
+Disallow: /search/label/
+Disallow: /search*updated-max=*
+Disallow: /search*max-results=*
+Disallow: /search?q=*
+
+# include everything else
+Allow: /
+
+# sitemaps
+Sitemap: https://www.abswer.com/sitemap.xml
+Sitemap: https://www.abswer.com/sitemap-pages.xml
+Sitemap: https://www.abswer.com/feeds/posts/default?orderby=updated",true,"Free to Any E-Books, Questions and answers, General Knowledge, School and Madrasha Textbooks, Guide books, Note books, Suggestions, Assignments",true,,"<center>
+<div hidden aria-hidden='true'>
+
+</div>
+<h2 class=""bhead""> Title </h2>
+</center>
+<span><!--more--></span>
+<h3 class=""ahead""> <i class=""fas fa-edit""></i> Title </h3>
+<table>
+  <tbody>
+      <tr><td>বইয়ের নামঃ </td><td>   </td></tr>
+      <tr><td>বিষয়ঃ </td><td>  </td></tr>
+      <tr><td>লেখক / অনুবাদকঃ </td><td>  </td></tr>
+      <tr><td>প্রকাশনীঃ  </td><td>  </td></tr>
+      <tr><td>সাইজঃ </td><td>  এমবি</td></tr>
+  </tbody>
+</table>
+
+<p dir='rtl' style='font-family: Noto Nastaliq Urdu;'>
+
+</p>
+
+
+<ul>
+<li> list </li>
+</ul>
+
+  <span><!--more--></span>
+<center>
+<div id=""wrap"">
+<a href=""//drive.google.com/file/d/link_id/view"" class=""btn-slide"">
+  <span class=""circle""><i class='fa fa-file-pdf-o'></i></span>
+  <span class=""title"">Read</span>
+  <span class=""title-hover"">Click here</span>
+</a>
+<a href=""//drive.google.com/u/0/uc?id=link_id&amp;export=download"" class=""btn-slide2"">
+  <span class=""circle2""><i class=""fa fa-cloud-download""></i></span>
+  <span class=""title2"">Download</span>
+  <span class=""title-hover2"">Click here</span>
+</a>
+</div>
+<br/>
+<iframe height=""600px"" span="""" src=""//drive.google.com/file/d/link_id/preview?usp=sharing"" width=""100%"" allow=""autoplay"" sandbox=""allow-forms allow-scripts allow-same-origin allow-downloads""></iframe>
+</center>
+  <span><!--more--></span>",Latest Posts»,,false,true,DAY,DISABLED,"web_fonts {
+  font_name: ""Tiro Bangla""
+}
+web_fonts {
+  font_name: ""Rubik""
+}
+web_fonts {
+  font_name: ""Noto Nastaliq Urdu""
+}
+web_fonts {
+  font_name: ""Amiri""
+}
+web_fonts {
+  font_name: ""Kanit""
+}
+web_fonts {
+  font_name: ""Lato""
+}
+web_fonts {
+  font_name: ""IBM Plex Sans Arabic""
+}
+web_fonts {
+  font_name: ""Alexandria""
+}
+web_fonts {
+  font_name: ""Markazi Text""
+}
+web_fonts {
+  font_name: ""Katibeh""
+}
+web_fonts {
+  font_name: ""Lateef""
+}
+web_fonts {
+  font_name: ""Noto Sans Arabic""
+}
+web_fonts {
+  font_name: ""Hind Siliguri""
+}
+web_fonts {
+  font_name: ""Cabin""
+}
+",LAYOUTS,true,default,default,"account_id: ""pub-6432548070923873""
+auto_ads_enabled: true
+"
